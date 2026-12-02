@@ -10,13 +10,14 @@ tocar son archivos de texto con un patrón que se repite.
 ```
 sorpresa-para-ella/
 ├── index.html                 -> portada (el corazón que late)
-├── calendario.html             -> el calendario de 134 días
+├── calendario.html             -> el calendario de 400 días
 ├── style.css                   -> todo el diseño visual
 ├── comun.js                    -> fondo estrellado + efecto de partículas
 ├── reproductor.js              -> el reproductor de música (no lo edites)
 │
 ├── contenido-portada.js        -> ⭐ el mensaje del corazón inicial
-├── contenido-calendario.js     -> ⭐ los 134 días (lo que más vas a editar)
+├── contenido-calendario.js     -> ⭐ días 1–365
+├── dias-extra-366-400.js       -> ⭐ expansión original, días 366–400
 ├── catalogo-canciones.js       -> ⭐ las canciones, por categoría
 │
 ├── script-portada.js           -> lógica de la portada (no lo edites)
@@ -31,7 +32,7 @@ frecuencia. Los demás ya están listos y funcionando.
 
 ## 2. Qué cambió en esta versión
 
-- El calendario pasó de 90 a **134 días** (le agregué contenido nuevo).
+- El calendario pasó de 90 a **400 días** (le agregué contenido nuevo).
 - Mezclado entre los días dulces de siempre, ahora hay dos sabores
   nuevos repartidos al azar mientras la va abriendo:
   - **30 días "hot"**: sugerentes, con doble sentido, pensados para
@@ -167,7 +168,7 @@ tono.
    corazones y chispas, empieza a sonar música de fondo, y se abre la
    carta de bienvenida (editable en `contenido-portada.js`). El texto
    aparece de a poco. Puede tocar "Otro mensaje" para versitos al azar.
-3. Toca "Abrir calendario" → llega a la cuadrícula de **134 días**.
+3. Toca "Abrir calendario" → llega a la cuadrícula de **400 días**.
 4. Solo el día activo está desbloqueado, el resto tiene candado 🔒.
 5. Al tocar el día activo: estalla un efecto con el ícono de ese día,
    cambia la música según el tono del día, y se abre la tarjeta con
@@ -182,7 +183,7 @@ tono.
 
 ## 6. Cómo agregar/editar un día del calendario
 
-Abre `contenido-calendario.js`. Cada día es un bloque como este:
+Los días 1–365 están en `contenido-calendario.js`; los días 366–400 están en `dias-extra-366-400.js`. Cada día sigue un bloque como este:
 
 ```js
 {
@@ -204,10 +205,10 @@ Puedes editar cualquier texto con libertad. **No cambies el número
 de `dia`.** El campo `tono` acepta `"amor"`, `"filosofica"` o `"hot"`
 — cambia la música que suena ese día.
 
-### Agregar el día 135 en adelante
+### Agregar días nuevos después del día 400
 
 Copia un bloque completo, cámbiale el número `dia` al siguiente
-disponible, ajusta el `tono` y agrégalo antes del cierre `];`.
+disponible, ajusta el `tono` y agrégalo al arreglo `DIAS_EXTRA` en `dias-extra-366-400.js`, antes del cierre `];`, y actualiza la secuencia para mantener números únicos.
 
 ### Agregar una imagen a un día
 
