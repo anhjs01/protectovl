@@ -143,8 +143,8 @@
   function reproducirDia(dia) {
     if (!dia) return;
     const url = typeof dia.cancionUrl === "string" ? dia.cancionUrl : "";
-    const coincidencia = url.match(/[?&]v=([A-Za-z0-9_-]{11})|youtu\\.be\\/([A-Za-z0-9_-]{11})/);
-    const videoId = coincidencia && (coincidencia[1] || coincidencia[2]);
+    const coincidencia = url.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+    const videoId = coincidencia && coincidencia[1];
 
     if (!videoId) {
       reproducirCategoria(dia.tono || "amor");
