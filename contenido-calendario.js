@@ -2356,7 +2356,7 @@ const CALENDARIO = [
     buenosDias: "Buenos días. Afuera el día apenas se estira, y aquí ya estoy yo, pensando en ti antes que en cualquier otra cosa. Estilo alternativo con una vibra nocturna increíble.",
     poema: [
       "Quiero ser tu abrigo y tu refugio favorito,",
-      "el lugar al que siempre quieras volver."
+      "la calma a la que mi corazón reconoce el camino."
     ],
     detalle: "Que el día fluya sin errores ni complicaciones.",
     buenasNoches: "Las cobijas ya están listas, y en un rato, cuando cierre los ojos, sé exactamente en quién voy a pensar. Descansa la vista de las pantallas.",
@@ -2782,7 +2782,7 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. El teléfono marcó la hora y, en automático, pensé en ti antes de pensar en cualquier pendiente del día. Ritmo fresco para un día lleno de actividades y pendientes.",
     poema: [
-      "Tus ojos lindos mirando hacia el frente",
+      "Tu mirada encuentra horizontes donde otros solo ven caminos",
       "son la mejor vista que podría desear."
     ],
     detalle: "Ponla en tu reproductor y que suene de fondo mientras trabajas.",
