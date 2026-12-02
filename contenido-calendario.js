@@ -1,7 +1,8 @@
 /* =======================================================================
    CONTENIDO-CALENDARIO.JS
    -----------------------------------------------------------------------
-   Aquí viven los 365 días del calendario. Cada día es un objeto con:
+   Aquí viven los días 1–365. Los días 366–400 están en
+   dias-extra-366-400.js, cargado inmediatamente después. Cada día es un objeto con:
 
      dia          -> número del día (1 a 365, no lo cambies de orden)
      categoria    -> etiqueta corta que se muestra arriba (ej: "Girasol")
@@ -22,9 +23,9 @@
      notaImagen   -> [PARA TI] idea de imagen. Nunca se muestra en pantalla.
      notaCancion  -> [PARA TI] nota sobre música. Nunca se muestra en pantalla.
 
-   Para agregar más días en el futuro, copia un bloque completo, cámbiale
-   el número "dia" al siguiente disponible y agrégalo antes del cierre
-   "];". El calendario se ajusta solo.
+   Para agregar más días en el futuro, añade los objetos nuevos al arreglo
+   DIAS_EXTRA en dias-extra-366-400.js y mantén la secuencia sin saltos.
+   El calendario calcula el total a partir de CALENDARIO.length.
    ======================================================================= */
 
 const CALENDARIO = [
