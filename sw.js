@@ -1,4 +1,4 @@
-const CACHE_NAME = "para-ti-pwa-v1";
+const CACHE_NAME = "para-ti-pwa-v2";
 const CORE = ["/", "/index.html", "/calendario.html", "/style.css", "/icon-512.svg", "/app.webmanifest"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
