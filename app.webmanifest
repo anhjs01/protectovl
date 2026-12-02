@@ -1,15 +1,15 @@
 {
-  "id": "/",
-  "name": "Para ti",
-  "short_name": "Para ti",
-  "description": "Una pequeña sorpresa, hecha con amor.",
+  "id": "/calendario.html",
+  "name": "Nuestro calendario",
+  "short_name": "Calendario",
+  "description": "400 días de mensajes, poemas, canciones y pequeñas sorpresas.",
   "lang": "es",
-  "start_url": "/index.html",
+  "start_url": "/calendario.html",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#07030b",
-  "theme_color": "#07030b",
+  "background_color": "#10091f",
+  "theme_color": "#10091f",
   "icons": [
     {
       "src": "/icon-512.svg",
