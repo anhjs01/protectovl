@@ -21,7 +21,7 @@
 
   let player = null;
   let apiLista = false;
-  let pendiente = null; // videoId en espera si se pidió reproducir antes de tiempo
+  let pendiente = null; // solicitud pendiente: videoId + estado de silencio
   let precargada = null; // cancion cargada en silencio de antemano, lista para sonar
   let cancionActual = null;
   let sonando = false;
@@ -63,8 +63,9 @@
           apiLista = true;
           player.mute();
           if (pendiente) {
-            reproducirId(pendiente, true);
+            const solicitud = pendiente;
             pendiente = null;
+            reproducirId(solicitud.videoId, solicitud.silencioso);
           } else {
             precargarPorAdelantado();
           }
@@ -103,7 +104,7 @@
   function reproducirId(videoId, silencioso) {
     if (!videoId || !player) return;
     if (!apiLista || !player.loadVideoById) {
-      pendiente = videoId;
+      pendiente = { videoId: videoId, silencioso: !!silencioso };
       return;
     }
     player.loadVideoById(videoId);
