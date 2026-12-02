@@ -3,15 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nuestro calendario</title><meta name="theme-color" content="#07030b"><meta name="color-scheme" content="dark">
-<meta name="description" content="Un calendario de 400 días, hecho con amor.">
+<title>Nuestro calendario · 400 días</title>
+<meta name="theme-color" content="#10091f"><meta name="color-scheme" content="dark">
+<meta name="description" content="400 días de mensajes, poemas, canciones y pequeñas sorpresas.">
 <link rel="manifest" href="/app.webmanifest"><link rel="icon" type="image/svg+xml" href="/icon-512.svg"><link rel="apple-touch-icon" href="/icon-512.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
-</head><body>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 <div class="sky" aria-hidden="true"><div class="glow glow--1"></div><div class="glow glow--2"></div><div class="glow glow--3"></div><div id="stars" class="stars"></div></div>
-<main class="calendario-scene"><div class="calendario-header"><h1 class="titulo-grande calendario-titulo">Nuestro calendario</h1><p class="calendario-progreso" id="textoProgreso">Día 1 de 400</p><div class="barra-progreso"><div class="barra-progreso__relleno" id="barraRelleno"></div></div></div>
-<div class="dias-grid" id="diasGrid"></div><p class="calendario-footer"><a href="index.html">← Volver al inicio</a>&nbsp;·&nbsp;<a id="reiniciarLink">Reiniciar progreso</a>&nbsp;·&nbsp;<a class="btn-lienzo" href="studio/index.html">Lienzo</a></p></main>
+<main class="calendario-scene">
+  <header class="calendario-header">
+    <p class="calendario-kicker">✦ Un universo de pequeños momentos ✦</p>
+    <div class="calendario-heading-row">
+      <div>
+        <h1 class="titulo-grande calendario-titulo">Nuestro calendario</h1>
+        <p class="calendario-subtitulo">Cuatrocientos días para descubrir, sonreír, recordar y seguir escribiendo algo bonito.</p>
+        <p class="calendario-progreso" id="textoProgreso">Día 1 de 400</p>
+        <div class="barra-progreso" aria-label="Progreso del calendario"><div class="barra-progreso__relleno" id="barraRelleno"></div></div>
+      </div>
+      <div class="calendario-acciones">
+        <a class="btn-lienzo" href="studio/index.html"><span aria-hidden="true">✎</span> Abrir Lienzo</a>
+        <button type="button" class="btn-instalar" id="installHelpBtn"><span aria-hidden="true">▣</span> Instalar en mi teléfono</button>
+      </div>
+    </div>
+  </header>
+  <div class="calendario-toolbar">
+    <p>Una puerta a la vez. Cada día guarda una sorpresa.</p>
+    <div class="calendario-leyenda" aria-label="Leyenda del calendario">
+      <span><i class="leyenda-punto"></i> Hoy</span><span><i class="leyenda-punto completado"></i> Abierto</span><span><i class="leyenda-punto bloqueado"></i> Por descubrir</span>
+    </div>
+  </div>
+  <div class="dias-grid" id="diasGrid" aria-label="Calendario de 400 días"></div>
+  <footer class="calendario-footer">
+    <a href="index.html">← Volver al inicio</a>
+    <a id="reiniciarLink">Reiniciar progreso</a>
+    <a class="btn-lienzo" href="studio/index.html">✦ Lienzo</a>
+  </footer>
+</main>
 <div id="modalOverlay" class="modal-overlay" aria-hidden="true"><div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><span class="paso-decoracion" id="pasoDecoracion" aria-hidden="true"></span><button type="button" class="modal-close" id="modalClose" aria-label="Cerrar">✕</button><div class="modal-steps" id="modalSteps"></div><span class="modal-icon" id="modalIcon"></span><p class="modal-chip" id="modalChip"></p><h2 class="modal-title" id="modalTitle"></h2><div id="pasoContenido"></div><div class="modal-actions"><button type="button" class="btn btn--ghost" id="btnAnterior">← Anterior</button><button type="button" class="btn" id="btnSiguiente">Siguiente →</button></div></div></div>
-<script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script src="comun.js"></script><script src="script-calendario.js"></script>
+<div id="installOverlay" class="install-overlay" aria-hidden="true">
+  <section class="install-card" role="dialog" aria-modal="true" aria-labelledby="installTitle">
+    <button type="button" class="install-close" id="installClose" aria-label="Cerrar">✕</button>
+    <div class="install-mark" aria-hidden="true">♡</div>
+    <p class="install-eyebrow">Llévalo contigo</p>
+    <h2 class="install-title" id="installTitle">Pon el calendario en tu pantalla de inicio</h2>
+    <p class="install-intro" id="installIntro">Puedes crear un acceso directo con su propio ícono morado. Así abrirás el calendario como si fuera una aplicación.</p>
+    <div class="install-platforms">
+      <article class="install-platform" id="installIOS">
+        <h3> iPhone / iPad</h3>
+        <ol><li>Abre esta página en <strong>Safari</strong>.</li><li>Toca el botón <strong>Compartir</strong> (el cuadrado con la flecha hacia arriba).</li><li>Desliza las opciones y elige <strong>Agregar a pantalla de inicio</strong>.</li><li>Deja el nombre «Nuestro calendario» y toca <strong>Agregar</strong>.</li></ol>
+      </article>
+      <article class="install-platform" id="installAndroid">
+        <h3>◈ Android</h3>
+        <ol><li>Abre esta página en <strong>Chrome</strong>.</li><li>Toca el menú de los tres puntos <strong>⋮</strong>.</li><li>Elige <strong>Instalar aplicación</strong> o <strong>Agregar a pantalla principal</strong>.</li><li>Confirma con <strong>Instalar</strong> o <strong>Agregar</strong>.</li></ol>
+      </article>
+    </div>
+    <p class="install-tip" id="installTip">El ícono morado aparecerá junto a tus aplicaciones. Si no ves la opción, comprueba que abriste el enlace en el navegador indicado.</p>
+    <div class="install-actions"><button type="button" class="btn btn--ghost" id="installLater">Ahora no</button><button type="button" class="btn" id="installDone">¡Entendido!</button></div>
+  </section>
+</div>
+<script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script src="comun.js"></script><script src="instalacion.js"></script><script src="script-calendario.js"></script>
 </body></html>
