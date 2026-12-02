@@ -1,7 +1,7 @@
 
 ## Estado actual del catálogo
 
-El proyecto parte actualmente de **111 entradas de YouTube verificadas a nivel de título/artista/ID**, con 109 IDs únicos. La prueba definitiva de reproducción se debe hacer en GitHub Pages, que es el entorno real del proyecto.
+El proyecto parte actualmente de **130 entradas de YouTube verificadas a nivel de título/artista/ID**, con 128 IDs únicos. La prueba definitiva de reproducción se debe hacer en GitHub Pages, que es el entorno real del proyecto.
 
 # GUÍA — ACTUALIZACIÓN DEL REPRODUCTOR DE YOUTUBE
 
