@@ -1,5 +1,5 @@
 /* =======================================================================
-   CATALOGO-CANCIONES.JS — CATALOGO REPRODUCIBLE 365 DIAS
+   CATALOGO-CANCIONES.JS — CATALOGO REPRODUCIBLE PARA 400 DIAS
    -----------------------------------------------------------------------
    IMPORTANTE: este archivo contiene SOLO canciones con youtubeId valido.
    No hay placeholders ni entradas con ID vacio dentro de las categorias.
