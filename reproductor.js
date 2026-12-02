@@ -140,6 +140,36 @@
     actualizarUI();
   }
 
+  function reproducirDia(dia) {
+    if (!dia) return;
+    const url = typeof dia.cancionUrl === "string" ? dia.cancionUrl : "";
+    const coincidencia = url.match(/[?&]v=([A-Za-z0-9_-]{11})|youtu\\.be\\/([A-Za-z0-9_-]{11})/);
+    const videoId = coincidencia && (coincidencia[1] || coincidencia[2]);
+
+    if (!videoId) {
+      reproducirCategoria(dia.tono || "amor");
+      return;
+    }
+
+    const catalogo = typeof CATALOGO_CANCIONES !== "undefined"
+      ? Object.keys(CATALOGO_CANCIONES).reduce((acumulado, categoria) => acumulado.concat(CATALOGO_CANCIONES[categoria] || []), [])
+      : [];
+    const encontrada = catalogo.find((c) => c.youtubeId === videoId);
+    cancionActual = encontrada
+      ? Object.assign({}, encontrada, { categoria: dia.tono || "amor" })
+      : { titulo: "Canción del día", artista: "", youtubeId: videoId, categoria: dia.tono || "amor" };
+
+    if (precargada && player && precargada.youtubeId === videoId) {
+      player.unMute();
+      player.playVideo();
+    } else {
+      reproducirId(videoId, false);
+    }
+    precargada = null;
+    sonando = true;
+    actualizarUI();
+  }
+
   function pausarOReanudar() {
     if (!player) return;
     if (sonando) {
@@ -193,6 +223,7 @@
 
   window.SorpresaReproductor = {
     reproducirCategoria: reproducirCategoria,
+    reproducirDia: reproducirDia,
     estaSonando: function () { return sonando; },
     haIniciado: function () { return !!cancionActual; },
   };
