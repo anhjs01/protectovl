@@ -20,7 +20,7 @@
   if (typeof CALENDARIO === "undefined" || !Array.isArray(CALENDARIO) || CALENDARIO.length === 0) {
     mostrarErrorCarga(
       "No se pudo leer el contenido del calendario.",
-      "Revisa que el archivo <code>contenido-calendario.js</code> esté en la misma carpeta que <code>calendario.html</code>, que no lo hayas renombrado, y que se haya copiado completo (son 365 bloques, el archivo es largo)."
+      "Revisa que el archivo <code>contenido-calendario.js</code> esté en la misma carpeta que <code>calendario.html</code>, que no lo hayas renombrado, y que se haya copiado completo (el contenido base y el archivo de expansión estén cargados completos)."
     );
     return;
   }
