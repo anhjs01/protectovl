@@ -48,7 +48,7 @@
   }
   crearFondo();
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(err => console.warn("No se pudo activar el modo instalable:", err)));
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(err => console.warn("No se pudo activar el modo instalable:", err)));
   }
   window.SorpresaComun = { crearFondo, estallarParticulas };
 })();
