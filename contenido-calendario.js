@@ -4315,7 +4315,7 @@ const CALENDARIO = [
     icono: "🌟",
     tono: "amor",
     color: { principal: "#d4af37", suave: "#f7e8b0", oscuro: "#241c04" },
-    buenosDias: "Buenos días. Hay mañanas que parecen prometer algo bueno desde el primer minuto, y esta es una de esas. Hoy quiero recordarte que no hace falta una fecha especial para que aparezca la ternura.",
+    buenosDias: "Buenos días. Hoy te dejo una idea sencilla: no tienes que estar alegre todo el tiempo para merecer ternura. También hay belleza en los días tranquilos y en los que solo toca respirar.",
     poema: [
       "La ternura no siempre llega en forma de abrazo; a veces se parece a guardar el último pedazo, preguntar si llegaste bien o recordar una frase que dijiste hace semanas.",
       "Me gusta que este cariño aparezca en lo cotidiano, sin necesitar una fecha marcada para hacerse sentir."
@@ -4332,7 +4332,7 @@ const CALENDARIO = [
     icono: "🎶",
     tono: "filosofica",
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
-    buenosDias: "Buenos días. Todavía no me tomo el café completo y ya voy por la mitad de este mensaje. Una canción dedicada a lo increíble que es alguien tal cual como es.",
+    buenosDias: "Buenos días. Hoy la música es una pausa, no una tarea. Quiero que encuentres una melodía que te acompañe sin pedirte nada más que escuchar.",
     poema: [
       "No tienes que convertirte en otra persona para merecer una canción bonita;",
       "me gusta esa forma tuya de existir, incluso cuando no te das cuenta de lo mucho que iluminas."
@@ -4366,7 +4366,7 @@ const CALENDARIO = [
     icono: "🎼",
     tono: "amor",
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
-    buenosDias: "Buenos días. Hay mañanas que se sienten como una hoja en blanco, y hoy decidí empezar la mía escribiéndote a ti. Vibras relajadas y letras con sentido para empezar bien el día.",
+    buenosDias: "Buenos días. Hoy quiero dejarte una página en blanco, pero no para que la llenes de obligaciones: para que imagines qué historia te gustaría vivir, aunque todavía no tenga título.",
     poema: [
       "Hay canciones que acompañan un viaje sin pedir que lleguemos pronto;",
       "dejan que el paisaje cambie mientras la conversación encuentra su propio camino."
@@ -4383,7 +4383,7 @@ const CALENDARIO = [
     icono: "💃",
     tono: "amor",
     color: { principal: "#c23fd1", suave: "#f2c9ff", oscuro: "#210a26" },
-    buenosDias: "Buenos días. El aire todavía huele a noche cuando empiezo a escribirte esto. Hoy quiero hablar de los detalles, los que a veces pasan desapercibidos pero hacen toda la diferencia.",
+    buenosDias: "Buenos días. A veces la noche deja preguntas que la mañana puede mirar con otra luz. Hoy te invito a empezar despacio y escuchar lo que necesitas.",
     poema: [
       "A veces un detalle parece insignificante para quien lo hace, pero para quien lo recibe se convierte en una señal de que alguien estaba prestando atención.",
       "Quiero aprender cuáles son los tuyos y seguir encontrando maneras de hacerte sentir vista, no solo sorprendida."
@@ -4417,7 +4417,7 @@ const CALENDARIO = [
     icono: "🌸",
     tono: "filosofica",
     color: { principal: "#d1476b", suave: "#ffc7d6", oscuro: "#230410" },
-    buenosDias: "Buenos días. Hay una energía distinta en los días que empiezan escribiéndote, no sabría explicar bien por qué. Hoy va dedicado a lo constante, como el clavel, que dura y dura.",
+    buenosDias: "Buenos días. Hoy quiero recordarte que el cariño no debe apretar para ser profundo; también puede acercarse con delicadeza y respetar el espacio de cada uno.",
     poema: [
       "El clavel no necesita ser la flor más nombrada para permanecer hermoso; tiene una firmeza discreta que resiste el paso de los días.",
       "Me gusta esa idea de un cariño que no necesita hacer ruido para ser profundo, pero que tampoco deja de expresarse y cuidarse."
@@ -4451,7 +4451,7 @@ const CALENDARIO = [
     icono: "🐻",
     tono: "amor",
     color: { principal: "#c98a4f", suave: "#f0d8b8", oscuro: "#20140a" },
-    buenosDias: "Buenos días. El café todavía está humeando cuando ya estoy pensando en qué decirte hoy. Hoy va dedicado, otra vez, a lo simple: lo que no necesita explicación para sentirse bien.",
+    buenosDias: "Buenos días. Hoy quiero recordarte que no hace falta que pase algo extraordinario para que el día merezca la pena. A veces basta una conversación o una pausa.",
     poema: [
       "Contigo lo simple no se siente poco, se siente suficiente.",
       "Prefiero mil días simples contigo que uno complicado sin ti."
@@ -4485,7 +4485,7 @@ const CALENDARIO = [
     icono: "🎸",
     tono: "filosofica",
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
-    buenosDias: "Buenos días. El día apenas empieza a definirse, pero ya sé que una parte de él va a estar dedicada a pensar en ti. Acordes acústicos que hablan de quedarse cuando todo lo demás se mueve.",
+    buenosDias: "Buenos días. Si hoy el día viene pesado, no tienes que ganarle una carrera. Haz una cosa a la vez y date permiso de descansar entre una y otra.",
     poema: [
       "Hay canciones que parecen acompañar una caminata larga: no quitan el peso de la mochila, pero hacen que el paso encuentre otro ritmo.",
       "Me gusta esa idea de tener algo que nos acompañe sin exigirnos estar bien de inmediato."
@@ -4502,7 +4502,7 @@ const CALENDARIO = [
     icono: "🖤",
     tono: "filosofica",
     color: { principal: "#5c1f3d", suave: "#d9a7bd", oscuro: "#12040a" },
-    buenosDias: "Buenos días. El cielo todavía tiene ese color raro de las mañanas que no se deciden entre gris y celeste. Hoy no quiero escribirte bonito, quiero escribirte real.",
+    buenosDias: "Buenos días. Hoy te propongo no esconder lo que sientes detrás de una sonrisa automática. Lo que llevas dentro también merece espacio y cuidado.",
     poema: [
       "No quiero confundir intensidad con sufrimiento ni hacer del amor una prueba que haya que superar.",
       "Me gusta sentir profundo, sí, pero quiero que esa fuerza nos dé vida: que nos mueva a hablar, a reír, a descubrir y a cuidarnos mejor."
@@ -4519,7 +4519,7 @@ const CALENDARIO = [
     icono: "🗝️",
     tono: "filosofica",
     color: { principal: "#4a1830", suave: "#d9a7bd", oscuro: "#120206" },
-    buenosDias: "Buenos días. Hay un tipo de calma particular en escribir esto antes de que el celular empiece a sonar con todo lo demás. Hoy no hay metáfora, solo la verdad simple: eres lo mejor que me ha pasado en mucho tiempo.",
+    buenosDias: "Buenos días. Hoy quiero hablarte de la verdad que se dice con cariño: la que no busca ganar una discusión, sino entender mejor al otro y a uno mismo.",
     poema: [
       "A veces la poesía sobra y lo único que hace falta es decir la verdad sin adornos.",
       "Y la verdad es que no me imagino explicando estos meses sin ti en el centro de la historia."
@@ -4570,7 +4570,7 @@ const CALENDARIO = [
     icono: "🎶",
     tono: "amor",
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
-    buenosDias: "Buenos días. El sol todavía no calienta del todo, pero algo aquí adentro ya empezó a hacerlo. Llegamos al día 267 con buena música sonando de fondo.",
+    buenosDias: "Buenos días. Hoy te mando un abrazo en forma de palabras; no para exigirte energía, sino para recordarte que puedes empezar el día a tu propio ritmo.",
     poema: [
       "Hay días en que una melodía consigue reunir lo que llevábamos disperso por dentro;",
       "uno escucha, respira y de pronto recuerda que todavía hay belleza esperando su turno."
@@ -4604,7 +4604,7 @@ const CALENDARIO = [
     icono: "🐱",
     tono: "amor",
     color: { principal: "#ff9ecb", suave: "#ffe6f2", oscuro: "#33091c" },
-    buenosDias: "Buenos días. Hay mañanas silenciosas y mañanas ruidosas, y esta, por suerte, es de las tranquilas. A veces pienso en cómo era mi rutina antes de ti, y ya casi ni la recuerdo bien.",
+    buenosDias: "Buenos días. Hoy quiero mirar contigo la idea de los cambios: no todos llegan de golpe, algunos aparecen cuando un día descubrimos que ya no somos los mismos.",
     poema: [
       "No hubo una sola puerta que se abriera de golpe; fueron pequeños instantes los que fueron cambiando el paisaje.",
       "Me gusta mirar atrás y reconocer cuánto puede transformar una vida la suma de conversaciones, descubrimientos y momentos compartidos."
@@ -4655,7 +4655,7 @@ const CALENDARIO = [
     icono: "🎸",
     tono: "filosofica",
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
-    buenosDias: "Buenos días. El ruido de la calle todavía no arranca del todo, y en ese pequeño espacio de calma te escribo esto. Un toque de rock alternativo para sacudir la rutina matutina.",
+    buenosDias: "Buenos días. Hoy te dejo una canción que puede acompañar esos días en que el ánimo necesita una mano amiga. No tienes que estar bien para merecer compañía.",
     poema: [
       "A veces la vida no cambia de golpe; solo aparece alguien con quien las cosas empiezan a sentirse un poco menos pesadas.",
       "La complicidad tiene algo de eso: no resuelve cada problema, pero nos recuerda que podemos compartir la carga y también reírnos en medio del camino."
@@ -4672,7 +4672,7 @@ const CALENDARIO = [
     icono: "🫧",
     tono: "amor",
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
-    buenosDias: "Buenos días. Hay mañanas donde uno se siente con ganas de todo, y esta parece ser una de esas. Hoy quiero hablarte de una canción bachatera bien tierna, de esas que parecen escritas para decir cosas imposibles de forma bonita.",
+    buenosDias: "Buenos días. Hoy la bachata nos presta imágenes para hablar del deseo de estar cerca, aunque a veces la distancia ponga su propio compás.",
     poema: [
       "Hay canciones que convierten el deseo de estar cerca en imágenes imposibles: volverse agua, corriente o parte del paisaje con tal de acompañar a alguien.",
       "Me gusta esa imaginación desbordada, aunque en la vida real prefiero algo más sencillo: poder caminar a tu lado y compartir el mismo aire."
@@ -4689,7 +4689,7 @@ const CALENDARIO = [
     icono: "🎵",
     tono: "amor",
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
-    buenosDias: "Buenos días. El despertador sonó dos veces antes de que lograra levantarme, y en el medio, sin darme cuenta, ya estaba pensando en ti. Empezar la jornada con acordes luminosos cambia por completo la energía.",
+    buenosDias: "Buenos días. Hoy quiero que la música te acompañe mientras haces tus cosas; no para llenar el silencio, sino para darle un ritmo más amable a la jornada.",
     poema: [
       "No llegaste a borrar todas mis sombras,",
       "pero trajiste una luz con la que aprendí a mirarlas sin miedo."
@@ -4723,7 +4723,7 @@ const CALENDARIO = [
     icono: "🩹",
     tono: "filosofica",
     color: { principal: "#6b2142", suave: "#e3b8c9", oscuro: "#180509" },
-    buenosDias: "Buenos días. Hoy el despertar fue lento, de esos donde uno se queda un rato más en la cama solo pensando. No vengo a prometerte un amor perfecto, vengo a prometerte uno real.",
+    buenosDias: "Buenos días. Hoy te propongo mirar los errores con un poquito más de ternura. No para justificarlos, sino para aprender sin convertirlos en una condena.",
     poema: [
       "Voy a fallar a veces. Voy a decir cosas mal, voy a necesitar aprender cosas que todavía no sé.",
       "Pero lo que siento por ti no tiene nada de fallido, eso lo tengo claro incluso en mis peores días."
@@ -4740,7 +4740,7 @@ const CALENDARIO = [
     icono: "🎤",
     tono: "amor",
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
-    buenosDias: "Buenos días. Todavía hace frío afuera, pero aquí adentro algo ya se siente tibio desde temprano. Hoy quiero hablarte de una canción sobre el orgullo de la propia tierra y las ganas de celebrar la vida.",
+    buenosDias: "Buenos días. Hoy la ciudad tiene ritmo de salsa. Ojalá encuentres un momento para moverte, aunque sea un poquito, y dejar que la música te saque una sonrisa.",
     poema: [
       "Hay una canción de Grupo Niche que habla del orgullo por el lugar de donde uno viene, y de las ganas de celebrarlo bailando.",
       "Me gustaría bailarla contigo algún día, en serio."
@@ -4758,7 +4758,7 @@ const CALENDARIO = [
     icono: "🎀",
     tono: "amor",
     color: { principal: "#ff9ecb", suave: "#ffe6f2", oscuro: "#33091c" },
-    buenosDias: "Buenos días. El primer pensamiento coherente del día, antes que cualquier lista de pendientes, fue sobre ti. Hoy no hay nada elaborado que decir, solo que contigo lo simple ya es suficiente.",
+    buenosDias: "Buenos días. Hoy quiero celebrar lo sencillo: una comida rica, una conversación sin afán o la tranquilidad de estar donde te sientes bien.",
     poema: [
       "No necesito grandes planes ni ocasiones especiales, contigo hasta lo simple se siente completo.",
       "Ojalá sigamos teniendo muchos días simples así."
@@ -4775,7 +4775,7 @@ const CALENDARIO = [
     icono: "🧸",
     tono: "amor",
     color: { principal: "#d9a066", suave: "#f5dfc0", oscuro: "#241708" },
-    buenosDias: "Buenos días. Afuera el día apenas se estira, y aquí ya estoy yo, pensando en ti antes que en cualquier otra cosa. No importa cómo esté el día, siempre quiero volver a ti al final.",
+    buenosDias: "Buenos días. Hoy te propongo pensar en ese lugar al que volverías cuando necesitas respirar profundo. Quizá algún día podamos conocerlo juntos.",
     poema: [
       "Volver no siempre significa regresar a un sitio; a veces es encontrar de nuevo una voz, una risa o una conversación donde uno puede bajar los hombros.",
       "Me gusta la idea de que podamos ser un lugar amable el uno para el otro, sin dejar de tener nuestros propios caminos."
@@ -4792,7 +4792,7 @@ const CALENDARIO = [
     icono: "🍇",
     tono: "amor",
     color: { principal: "#7b4fd1", suave: "#dccafc", oscuro: "#160a2b" },
-    buenosDias: "Buenos días. Hay una calma particular en las primeras horas, antes de que el ruido del día se meta por todos lados. Hoy quiero celebrar algo pequeño contigo, no hace falta que sea grande.",
+    buenosDias: "Buenos días. Hoy quiero que reconozcas una victoria tuya, incluso si nadie más la vio. Los pasos pequeños también construyen caminos enormes.",
     poema: [
       "Hay victorias que nadie ve: levantarse cuando costaba, terminar algo pendiente, poner un límite o simplemente atravesar un día difícil sin rendirse.",
       "No quiero esperar a que consigas algo enorme para celebrar tu esfuerzo; también merecen reconocimiento los pasos pequeños que te acercan a ti misma."
@@ -4826,7 +4826,7 @@ const CALENDARIO = [
     icono: "📻",
     tono: "amor",
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
-    buenosDias: "Buenos días. Hay una quietud bonita en las mañanas de entre semana que casi nadie aprovecha, y hoy la usé para esto. Baladas intensas para los momentos donde se extraña de verdad.",
+    buenosDias: "Buenos días. Hoy te dejo una canción para pensar en lo que merece cuidado: no solo las grandes promesas, también los gestos que sostienen lo cotidiano.",
     poema: [
       "Quiero quererte con las manos abiertas,",
       "sin llevar cuentas, sin esconder lo que siento, sin pedirte que dejes de ser tú."
@@ -4843,7 +4843,7 @@ const CALENDARIO = [
     icono: "🌌",
     tono: "filosofica",
     color: { principal: "#4f3fa8", suave: "#c9c2f2", oscuro: "#120a2b" },
-    buenosDias: "Buenos días. Hoy me desperté antes de la alarma, y en ese ratito extra, sin planearlo, ya estaba pensando en ti. Hoy quiero que en algún momento mires el cielo, de día o de noche.",
+    buenosDias: "Buenos días. Hoy quiero que mires un momento hacia el cielo. No importa si está despejado o nublado; siempre hay algo inmenso que nos recuerda que el mundo sigue abierto.",
     poema: [
       "Aunque cada quien mire desde una ventana distinta, el cielo sigue siendo el mismo techo inmenso sobre los dos.",
       "Me gusta esa idea: que por un instante podamos estar lejos y, aun así, compartir la misma luna, las mismas nubes o una estrella que aparece sin avisar."
@@ -4860,7 +4860,7 @@ const CALENDARIO = [
     icono: "🎶",
     tono: "amor",
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
-    buenosDias: "Buenos días. Hay una luz particular en las mañanas de esta semana, de esas que entran de lado y hacen que todo se vea un poco más honesto. Un clásico melancólico que invita a pensar bonito.",
+    buenosDias: "Buenos días. Hay preguntas que no se resuelven con prisa. Hoy te invito a pensar una de ellas sin miedo a cambiar de opinión.",
     poema: [
       "Hay canciones que no explican el universo, pero consiguen que una emoción parezca menos confusa.",
       "Me gusta cuando una melodía acompaña lo que no sabemos ordenar todavía; no hace falta tener todas las respuestas para compartir un momento bonito."
@@ -4928,7 +4928,7 @@ const CALENDARIO = [
     icono: "🌅",
     tono: "filosofica",
     color: { principal: "#2a8f8f", suave: "#b8ecec", oscuro: "#041a1a" },
-    buenosDias: "Buenos días. Todavía no termino el café y ya te estoy escribiendo, para que veas el orden de prioridades que manejo. Hoy pensé en lo importante que es saber dar segundas oportunidades, incluso en los detalles pequeños.",
+    buenosDias: "Buenos días. Hoy quiero hablarte de algo que vale mucho más que una frase bonita: la paciencia para reconocer un error, conversar y volver a intentarlo de una manera más cuidadosa.",
     poema: [
       "Una segunda oportunidad no borra lo que pasó; abre la posibilidad de hacerlo distinto, con más conciencia y menos orgullo.",
       "Agradezco la paciencia que hemos podido tener, pero también quiero recordar que perdonar no significa callar lo que duele: significa hablarlo y ver si podemos repararlo juntos."
@@ -4962,7 +4962,7 @@ const CALENDARIO = [
     icono: "💿",
     tono: "amor",
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
-    buenosDias: "Buenos días. Hay algo reconfortante en empezar el día sabiendo exactamente a quién le voy a escribir primero. Un toque de rock clásico para despertar con fuerza.",
+    buenosDias: "Buenos días. A veces una fotografía guarda más que una imagen: conserva la luz, el instante y hasta la emoción que teníamos cuando la tomamos. Hoy quiero que pensemos en esos recuerdos pequeños.",
     poema: [
       "En medio de tanta gente y tanto ruido, a veces basta una voz conocida para volver a sentirse en casa.",
       "Me gusta pensar que una canción puede hacer eso: recordarnos que no estamos tan lejos de quienes nos importan."
