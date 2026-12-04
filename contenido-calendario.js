@@ -348,7 +348,7 @@ const CALENDARIO = [
       "una razón más para sonreír."
     ],
     detalle: "Pequeño reto musical: escucha el tema y adivina qué emoción quiso dejarte primero. Después dime si acerté al elegirlo para este día o si tú le encontraste un sentido completamente distinto.",
-    buenasNoches: "Hay noches donde el cansancio gana rápido, y aun así encontré energía para pensarte un rato más. Duerme rico, te pienso un montón.",
+    buenasNoches: "Que la última nota de hoy te deje una emoción bonita, aunque todavía no sepas ponerle nombre. Descansa y deja que la música termine de hablar.",
     notaImagen: "[MÚSICA] Canción: Contigo",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -365,7 +365,7 @@ const CALENDARIO = [
       "Pero incluso ahí puede esconderse algo extraordinario: una risa inesperada, una conversación que se alarga o saber que alguien pensó en ti sin necesitar una fecha en el calendario."
     ],
     detalle: "Hoy no hay tarea ni celebración que cumplir. Si aparece un momento bonito, aunque sea pequeño, guárdalo. Me encantará que al final del día me cuentes cuál fue.",
-    buenasNoches: "La luz de la lámpara es lo único encendido ya en este cuarto, y sigo aquí, pensando en cómo cerrar bien el día contigo en mente. Buenas noches, en un día cualquiera que terminó siendo bonito.",
+    buenasNoches: "Hoy no necesitábamos una fecha especial para encontrar algo bonito. Ojalá mañana también aparezca un instante pequeño que merezca quedarse.",
     notaImagen: "[PARA TI] otra foto o póster de alguna película favorita.",
     notaCancion: "[PARA TI] otra banda sonora que le guste."
   },
@@ -400,7 +400,7 @@ const CALENDARIO = [
       "Hay días grises que no se pueden cambiar, pero a veces una canción, una mano extendida y un poquito de ritmo consiguen abrirles una ventana."
     ],
     detalle: "Se llama 'Vivir Mi Vida', de Marc Anthony. Si te apetece, ponla un momento y baila aunque sea desde la silla. Me debes una versión juntos, sin coreografía y sin importar quién lleve el ritmo.",
-    buenasNoches: "Hay una versión más honesta de mí que solo sale de noche, y esa versión también te quiere mucho. Buenas noches, agradecido de vivir mi vida contigo cerca.",
+    buenasNoches: "Si hoy bailaste aunque fuera un poquito, guarda esa alegría para mañana. Y cuando nos toque bailar juntos, prometo seguirte el ritmo como pueda.",
     cancionUrl: "https://www.youtube.com/watch?v=YXnjy5YlDwk",
     notaImagen: "[MÚSICA] Canción: Vivir Mi Vida",
     notaCancion: "[PARA TI] canción real, con link real puesto para que suene ese día."
@@ -452,7 +452,7 @@ const CALENDARIO = [
       "Así entiendo el cariño que vale la pena: no como una llamarada que consume, sino como una luz que se aprende a cuidar entre dos."
     ],
     detalle: "Si tuvieras que elegir una imagen para describir un cariño que permanece, ¿sería una fogata, una vela, una ventana encendida o algo distinto? Me gustaría conocer la tuya.",
-    buenasNoches: "El día se despide con la misma certeza de siempre: que quiero que mañana empiece igual, pensando en ti primero. Buenas noches, con la brasa todavía encendida.",
+    buenasNoches: "Que el cariño que te rodea hoy se parezca a una brasa: cálido, constante y sin necesidad de hacer ruido. Buenas noches.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
   },
@@ -469,7 +469,7 @@ const CALENDARIO = [
       "Si alguna vez me faltan palabras, ojalá mis actos sepan hablar con paciencia; y si tampoco alcanzan, quiero seguir aprendiendo a escucharte y a decirlo mejor."
     ],
     detalle: "Si algún día no encuentro las palabras correctas, ten paciencia, sigo intentando decírtelo bien.",
-    buenasNoches: "Hay un silencio particular a esta hora que hace que las palabras pesen distinto, más sinceras. Buenas noches, con más sentido del que logré poner en palabras hoy.",
+    buenasNoches: "No siempre encuentro la frase exacta, pero sí quiero seguir aprendiendo a decir lo que siento con más claridad. Que descanses.",
     notaImagen: "[PARA TI] otro póster o foto de cine.",
     notaCancion: "[PARA TI] algo cinematográfico."
   },
@@ -486,7 +486,7 @@ const CALENDARIO = [
       "Esta canción me recuerda que el cariño también se demuestra haciendo sentir a alguien acompañado, sin pedirle que deje de ser quien es."
     ],
     detalle: "Se llama 'Make You Feel My Love'. La versión de Adele es preciosa, la original es de Bob Dylan.",
-    buenasNoches: "Hay algo tranquilizador en saber que, sin importar cómo estuvo el día, esto de escribirte de noche no cambia. Buenas noches, esperando que hayas sentido, aunque sea un poco, todo esto.",
+    buenasNoches: "Ojalá hoy te hayas sentido querida de una forma que puedas reconocer, no solo imaginar. Descansa con el corazón tranquilo.",
     notaImagen: "[MÚSICA] Canción: Make You Feel My Love",
     notaCancion: "[PARA TI] canción real: 'Make You Feel My Love' - Adele (o Bob Dylan, la original)."
   },
@@ -503,7 +503,7 @@ const CALENDARIO = [
       "Crecer juntos no significa caminar al mismo paso todo el tiempo; significa aprender a esperarnos, acompañarnos y celebrar también el camino propio del otro."
     ],
     detalle: "Piensa en algo de ti que haya cambiado para bien y que hoy te gustaría celebrar. No tiene que ser enorme; a veces el crecimiento más valiente ocurre en silencio.",
-    buenasNoches: "El silencio de la noche siempre hace que las cosas simples, como decir buenas noches, se sientan un poco más importantes. Buenas noches, un poco más grande que ayer, gracias a ti.",
+    buenasNoches: "Que esta noche puedas mirar cuánto has crecido sin exigirte haber llegado a ninguna parte. Mañana también habrá espacio para aprender.",
     notaImagen: "[PARA TI] algo que la haga sentir fuerte y orgullosa.",
     notaCancion: "[PARA TI] algo con energía, empoderador."
   },
@@ -538,7 +538,7 @@ const CALENDARIO = [
       "Me gusta pensar que alguna melodía puede acompañarte hoy y hacerte sentir, aunque sea por un instante, que estoy un poquito más cerca."
     ],
     detalle: "Escúchala de camino a algo o mientras haces una tarea sencilla. Si hay una frase que te atrapa, guárdala; quizá termine convirtiéndose en una de esas canciones que nos recuerdan una época.",
-    buenasNoches: "Hay algo bonito en cerrar el día pensando en la misma persona con la que se abrió, y hoy fue así otra vez. Que descanses, te pienso un montón.",
+    buenasNoches: "Si alguna canción de hoy se quedó contigo, guárdala. Quizá dentro de un tiempo vuelva a sonar y nos devuelva a esta etapa.",
     notaImagen: "[MÚSICA] Canción: Sigo Extrañándote",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -572,7 +572,7 @@ const CALENDARIO = [
       "Vamos armando esa lista, poco a poco."
     ],
     detalle: "Revisa el botón de música: ahí te voy dejando canciones que me hacen pensar en ti.",
-    buenasNoches: "El día ya cumplió su ciclo completo, y como siempre, terminó pensando en la misma persona con la que empezó. Buenas noches, que la última canción que escuches hoy sea una bonita.",
+    buenasNoches: "Que la última canción de hoy te encuentre en paz. Mañana habrá otra melodía para seguir llenando este pequeño recorrido.",
     notaImagen: "[PARA TI] una foto de algún concierto o momento musical juntos.",
     notaCancion: "[PARA TI] la canción que sientan que ya es 'de los dos'."
   },
@@ -623,7 +623,7 @@ const CALENDARIO = [
       "Que puedas ir a descubrir el mundo y volver a contarme lo que viste; que el cariño sea refugio, nunca frontera."
     ],
     detalle: "Si te gusta la canción, guárdala en tu lista. Y si algún día la escuchamos juntos, quiero que me digas qué parte te hizo pensar en alguien o en algún momento.",
-    buenasNoches: "Las luces de la calle ya se encendieron hace rato, y aquí sigo, pensando en ti antes de dormir. Que tengas una noche muy placentera.",
+    buenasNoches: "Si hoy descubriste una canción nueva, que sea el comienzo de una lista que todavía no sabemos cómo va a sonar. Buenas noches.",
     notaImagen: "[MÚSICA] Canción: I Wanna Be Yours",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -640,7 +640,7 @@ const CALENDARIO = [
       "No siempre hace falta llenar todo con palabras."
     ],
     detalle: "Gracias por los silencios cómodos que hemos tenido.",
-    buenasNoches: "Afuera ya no se escucha casi nada, solo el silencio típico de esta hora, cómodo, tranquilo. Buenas noches, en un silencio bonito, pensando en ti.",
+    buenasNoches: "Que esta noche el silencio sea de esos que descansan y no de los que pesan. Ojalá mañana podamos compartir otro momento así.",
     notaImagen: "[PARA TI] otra foto de sus libros o de una biblioteca bonita.",
     notaCancion: "[PARA TI] algo con más intensidad, tipo banda sonora dramática."
   },
@@ -674,7 +674,7 @@ const CALENDARIO = [
       "Si algo quiero cuidar contigo es esa libertad de encontrarnos de nuevo, incluso después de un día torcido, sin fingir que nunca nos equivocamos."
     ],
     detalle: "Si hoy pudieras regalarte un comienzo pequeño, ¿cuál sería? Puede ser ordenar un rincón, retomar algo que extrañas o simplemente darte permiso de descansar. No hace falta resolver la vida en una mañana.",
-    buenasNoches: "El ruido de afuera bajó por completo, y en ese silencio hay espacio de sobra para pensar en ti con calma. Buenas noches, listo para empezar de nuevo mañana.",
+    buenasNoches: "No hace falta empezar de cero cada mañana; a veces basta con dar un paso distinto. Que descanses y te trates con paciencia.",
     notaImagen: "[PARA TI] otra foto de orquídeas.",
     notaCancion: "[PARA TI] algo elegante, tipo bolero."
   },
@@ -691,7 +691,7 @@ const CALENDARIO = [
       "una silla vacía, una hora lenta, una canción que de pronto lleva tu nombre."
     ],
     detalle: "Si hoy la mañana se te hace larga, haz una pausa, respira hondo y piensa que te mando un abrazo de esos que empiezan en los hombros y terminan aflojando todas las preocupaciones.",
-    buenasNoches: "El cielo ya está completamente oscuro, y en algún lugar de ahí arriba hay una estrella que, según decidí hoy, es tuya. Descansa rico, nos leemos mañana.",
+    buenasNoches: "Que la lluvia, si aparece, te encuentre bajo techo y con algo que te haga sentir acompañada. Buenas noches.",
     notaImagen: "[MÚSICA] Canción: Colapso",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -725,7 +725,7 @@ const CALENDARIO = [
       "yo igual me quedo con el brillo tranquilo de tus ojos."
     ],
     detalle: "En medio de tus vueltas, regálate diez minutos sin pantalla ni pendientes. No tienes que ganarte el descanso: también lo mereces en mitad del día.",
-    buenasNoches: "Las cobijas ya están listas, y en un rato, cuando cierre los ojos, sé exactamente en quién voy a pensar. Que descanses profundamente.",
+    buenasNoches: "Deja los pendientes donde están por hoy. Tu descanso no tiene que esperar a que todo esté terminado.",
     notaImagen: "[MÚSICA] Canción: Ojitos Lindos",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -742,7 +742,7 @@ const CALENDARIO = [
       "Ojalá nunca olvides que tu luz no depende de que todos los días salgan bien. También eres valiosa cuando estás cansada, callada o simplemente no tienes ganas de brillar."
     ],
     detalle: "Si hoy te provoca, ponte un detalle dorado: unos aretes, un anillo o algo pequeño que te guste. Y cuando lo veas, acuérdate de que no tienes que hacer nada extraordinario para merecer que te miren con cariño.",
-    buenasNoches: "Las cosas del día ya quedaron atrás, y lo único que sigue presente, como siempre, eres tú. Buenas noches, que sigas brillando hasta en sueños.",
+    buenasNoches: "Que el dorado de hoy te recuerde que puedes brillar sin esforzarte para demostrar nada. Descansa, reina de tu propio mundo.",
     notaImagen: "[PARA TI] algo dorado que le guste: joyería, ropa, detalles.",
     notaCancion: "[PARA TI] algo con brillo, animado."
   },
@@ -759,7 +759,7 @@ const CALENDARIO = [
       "y detrás de cada una, una canción, una risa o una forma nueva de decir: aquí estoy."
     ],
     detalle: "Hoy elige una de las canciones que ya escuchaste en este recorrido y cuéntame qué recuerdo o imagen te despierta. Quiero saber cuáles se te quedan viviendo por dentro.",
-    buenasNoches: "El día terminó, con sus cosas buenas y sus cosas normales, pero contigo en la mente el balance siempre sale bien. Descansa profundamente, amor.",
+    buenasNoches: "Doscientos cuarenta y tres días de canciones y todavía quedan melodías por descubrir. Que esta noche te acompañe una de tus favoritas.",
     notaImagen: "[MÚSICA] Canción: Colapso",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -776,7 +776,7 @@ const CALENDARIO = [
       "Me gusta imaginar que lo nuestro pueda parecerse a ese café que uno prepara sin pensarlo, pero disfruta de verdad cada vez que lo tiene entre las manos."
     ],
     detalle: "Cuéntame una costumbre pequeña que te dé paz: una canción al llegar a casa, cierta forma de tomar el café o ese ratito en que por fin puedes respirar. Quiero conocer esos rituales que hacen tu mundo más tuyo.",
-    buenasNoches: "El silencio de la casa a esta hora es distinto a cualquier otro momento del día, más íntimo, más real. Buenas noches, con la costumbre de pensarte intacta.",
+    buenasNoches: "Ojalá esta noche puedas disfrutar de una de esas costumbres que te hacen bien. Las pequeñas rutinas también merecen cariño.",
     notaImagen: "[PARA TI] una foto de un cielo bonito, nubes, un atardecer.",
     notaCancion: "[PARA TI] algo soñador, tranquilo."
   },
@@ -810,7 +810,7 @@ const CALENDARIO = [
       "Prefiero que se parezca a una luz encendida al volver a casa: discreta, fiel y presente, incluso cuando nadie está mirando."
     ],
     detalle: "Hoy piensa en un gesto sencillo que te haga sentir acompañada. Puede ser una llamada, que recuerden algo que dijiste o que te dejen descansar. Esas pequeñas formas de estar también merecen celebrarse.",
-    buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte esto. Buenas noches, constante, como cada noche.",
+    buenasNoches: "Que hoy hayas sentido la tranquilidad de lo que permanece. Mañana seguimos cuidando esos detalles que a veces parecen pequeños.",
     notaImagen: "[PARA TI] otra foto de rosas.",
     notaCancion: "[PARA TI] algo romántico, clásico."
   },
@@ -861,7 +861,7 @@ const CALENDARIO = [
       "Me gusta pensar que el cariño también tiene su propio compás: a veces avanza, a veces descansa, pero sigue encontrando maneras de acercarnos."
     ],
     detalle: "La canción de hoy tiene una mezcla de raíces y frescura que invita a escucharla con calma. Cuando la pongas, fíjate qué parte te hace detenerte; me gustaría conocer qué escuchaste tú ahí.",
-    buenasNoches: "Hay una calma particular en las últimas horas del día que hace que todo se sienta más simple, más claro. Que la noche te abrace bonito.",
+    buenasNoches: "Deja que la canción de hoy se quede un rato más en tu memoria. Si mañana recuerdas una parte, quizá sea la que necesitabas escuchar.",
     notaImagen: "[MÚSICA] Canción: Tú Sí Sabes Quererme",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
@@ -895,7 +895,7 @@ const CALENDARIO = [
       "También quiero guardar la luz que entró por una ventana, una comida improvisada, una risa que salió borrosa en la foto y esos días que parecían no tener nada especial hasta que se volvieron nuestros."
     ],
     detalle: "Hoy guarda una foto de algo pequeño que te haya gustado: una sombra bonita, el cielo, tu café o cualquier tontería que te haya hecho detenerte. Si quieres, la sumamos a nuestra colección de cosas que merecen quedarse.",
-    buenasNoches: "El ruido del día por fin bajó de volumen, y en ese silencio es más fácil sentir las cosas con claridad. Buenas noches, otro recuerdo más guardado.",
+    buenasNoches: "Guarda el recuerdo de hoy sin intentar hacerlo perfecto. A veces una foto borrosa también conserva una tarde entera.",
     notaImagen: "[PARA TI] una foto de ustedes dos o de un recuerdo bonito.",
     notaCancion: "[PARA TI] algo nostálgico."
   },
@@ -1151,7 +1151,7 @@ const CALENDARIO = [
       "Lo bonito es cuando esos mundos se cruzan y aparece una melodía nueva, una que ninguno habría podido tocar por separado."
     ],
     detalle: "La canción de hoy se llama 'La Mitad'. Escúchala pensando en lo que significa compartir la vida sin dejar de ser uno mismo; esa es la clase de compañía que quiero seguir construyendo.",
-    buenasNoches: "Hay noches que se sienten largas y noches que se sienten cortas, y esta, contigo en la cabeza, se sintió de las buenas. Descansa profundamente, amor.",
+    buenasNoches: "Que esta noche la distancia no te quite la calma. Descansa sabiendo que compartir el camino también significa respetar el mundo propio de cada uno.",
     notaImagen: "[MÚSICA] Canción: La Mitad",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
   },
