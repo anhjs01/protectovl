@@ -36,13 +36,13 @@ const CALENDARIO = [
     icono: "🐶",
     tono: "amor",
     color: { principal: "#f4c453", suave: "#fff0c9", oscuro: "#241a05" },
-    buenosDias: "Buenos días. Hay una luz particular en las mañanas de esta semana, de esas que entran de lado y hacen que todo se vea un poco más honesto. Hoy empieza algo que llevaba tiempo queriendo hacerte.",
+    buenosDias: "Buenos días. Ojalá hoy la mañana te trate con cariño, que encuentres un motivo pequeño para sonreír y que, incluso si el día viene con prisas, no se te olvide lo bonito que es tenerte en este mundo.",
     poema: [
       "Como ese amigo que nunca se cansa de estar cerca, quiero ser tu lugar seguro en los días buenos y también en los raros.",
-      "Este es el primero de 400 días pensados para ti."
+      "Y si alguna vez el mundo pesa un poquito más de la cuenta, recuerda que mereces un cariño que se quede, que escuche y que te abrace sin pedir explicaciones."
     ],
-    detalle: "Cada día vas a encontrar algo distinto, prometido.",
-    buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte esto. Buenas noches. Que descanses sabiendo que ya empezamos esto juntos.",
+    detalle: "Guarda un ratito para ti hoy. A veces también es una forma de quererse.",
+    buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte un pensamiento bonito: ojalá descanses en paz, con el corazón tranquilo y sabiendo que hay alguien que desea verte bien, incluso en los días más normales.",
     notaImagen: "[PARA TI] una foto tierna de un perrito, o algo que te recuerde a Snoopy.",
     notaCancion: "[PARA TI] algo suave y hogareño para abrir el calendario."
   },
