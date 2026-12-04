@@ -144,7 +144,7 @@ const CALENDARIO = [
       "Ojalá conmigo siempre encuentres un rincón donde puedas bajar la guardia y seguir siendo tú, incluso en tus días despeinados."
     ],
     detalle: "Hoy te propongo algo pequeño: escoge una cosa que te dé ternura —una canción, un dibujo, un recuerdo o hasta un sticker absurdo— y guárdala para compartirla conmigo. Quiero conocer también esas pequeñas cosas que te alegran sin pedir permiso.",
-    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, dulzura. Que sueñes bonito.",
+    buenasNoches: "Que esta noche te encuentre cómoda, sin tener que ser fuerte ni estar de buen ánimo para nadie. Descansa; mañana también mereces un día amable.",
     notaImagen: "[PARA TI] algo rosado, tierno, tipo Hello Kitty.",
     notaCancion: "[PARA TI] algo dulce, tipo pop suave."
   },
@@ -959,8 +959,8 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. Hay mañanas que parecen prometer algo bueno desde el primer minuto, y esta es una de esas. Hoy quiero hablarte de una canción bien simple: la de ser el favorito de alguien.",
     poema: [
-      "Hay una canción de Camilo que habla de eso, de ser la persona favorita de alguien, sin necesidad de más explicación.",
-      "Tú eres mi favorita, así de simple, así de claro."
+      "Hay canciones que hablan de ser el favorito de alguien, pero a mí me gusta más pensar en lo bonito que es elegirse sin competir con nadie.",
+      "Me encanta tener un lugar especial en tu vida, y también quiero que tú sientas que el tuyo está cuidado."
     ],
     detalle: "Se llama 'Favorito', de Camilo. Me gusta la idea de elegirnos con cariño y libertad, sin convertirlo en una competencia ni pedir respuestas por compromiso. Si esta canción te hace pensar en alguien, me encantará saber qué significa para ti.",
     buenasNoches: "Que la última canción del día sea una que te haga sonreír. Y si hoy alguien te hizo sentir especial, ojalá hayas podido recibirlo sin restarle importancia.",
@@ -1782,7 +1782,7 @@ const CALENDARIO = [
       "Quiero acercarme a ti con curiosidad, no con exigencias; que lo que compartamos nazca de las ganas de ambos."
     ],
     detalle: "Se llama 'Todo de Ti', de Rauw Alejandro. Y sí, hay recuerdos de tu piel junto a la mía que aparecen en mitad del día y me hacen perder el hilo de lo que estaba haciendo. No necesito contarlo todo por aquí; prefiero guardar un poco de esa sonrisa para cuando estemos cerca y los dos queramos.",
-    buenasNoches: "Buenas noches, con ganas de seguir dándolo todo, y de recibirlo también.",
+    buenasNoches: "Que descanses sin sentir que tienes que darlo todo ni demostrar nada. Me gusta lo que compartimos cuando nace de las ganas de los dos.",
     notaImagen: "[MÚSICA] Canción: Todo de Ti",
     notaCancion: "[PARA TI] canción real: 'Todo de Ti' - Rauw Alejandro."
   },
@@ -4217,7 +4217,7 @@ const CALENDARIO = [
       "Me gusta esa idea cuando no significa exigirlo todo, sino ofrecer un cariño donde podamos ser sinceros, imperfectos y libres de mostrarnos a nuestro ritmo."
     ],
     detalle: "Se llama 'All of Me', de John Legend. Quiero compartir contigo lo que soy, también lo que me cuesta, y conocer lo que tú quieras mostrarme. No tienes que entregarlo todo de golpe; la confianza también merece su tiempo.",
-    buenasNoches: "Hay una calma particular en las últimas horas del día que hace que todo se sienta más simple, más claro. Buenas noches, completo, con todas mis partes puestas en esto.",
+    buenasNoches: "Que descanses con la tranquilidad de que no tienes que mostrar cada parte de ti de golpe. La confianza se construye a su tiempo, y me gusta poder cuidarla contigo.",
     cancionUrl: "https://www.youtube.com/watch?v=450p7goxZqg",
     notaImagen: "[MÚSICA] Canción: All of Me",
     notaCancion: "[PARA TI] canción real, con link real puesto para que suene ese día."
