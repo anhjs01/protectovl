@@ -25,6 +25,7 @@ const CATALOGO_CANCIONES = {
     { titulo: "Hecha Pa' Mí", artista: "Grupo Frontera", youtubeId: "IbE7peGTpmc", nota: "ya se la han compartido antes 💛" },
     { titulo: "Pero No Te Enamores", artista: "Fuerza Regida", youtubeId: "qGTBrBTFKOM", nota: "otra que ya se han compartido" },
     { titulo: "Perfecta", artista: "Camilo", youtubeId: "8BRXjKvWrtQ" },
+    { titulo: "Vida de Rico", artista: "Camilo", youtubeId: "qKp1f7Vn9dM", nota: "video oficial de Camilo" },
     { titulo: "Favorito", artista: "Camilo", youtubeId: "2mY7AFTtYwQ" },
     { titulo: "Vivir Mi Vida", artista: "Marc Anthony", youtubeId: "YXnjy5YlDwk", nota: "salsa, para los días más alegres" },
     { titulo: "Cali Pachanguero", artista: "Grupo Niche", youtubeId: "7KxkMLAZlzw", nota: "salsa clásica, para bailar" },
@@ -70,7 +71,7 @@ const CATALOGO_CANCIONES = {
     { titulo: "Mi Corazoncito", artista: "Aventura", youtubeId: "z2pt4CN4rhc", nota: "bachata romántica; video oficial completo" },
     { titulo: "Inmortal", artista: "Aventura", youtubeId: "XlmaJ-yU46U", nota: "bachata; video oficial completo" },
     { titulo: "Dile al Amor", artista: "Aventura", youtubeId: "ebakGrBkTog", nota: "bachata; video completo" },
-    { titulo: "Una Aventura", artista: "Grupo Niche", youtubeId: "JBUMs9Sil1s", nota: "salsa romántica; audio oficial" },
+    { titulo: "Una Aventura", artista: "Grupo Niche", youtubeId: "70CUzLOurVw", nota: "video oficial de Grupo Niche" },
     { titulo: "Gotas de Lluvia", artista: "Grupo Niche", youtubeId: "Kg15fQkXR98", nota: "salsa romántica; audio oficial" },
     { titulo: "Cásate Conmigo", artista: "Silvestre Dangond & Nicky Jam", youtubeId: "cpN78ZjnCZY", nota: "vallenato/pop; video oficial completo" },
     { titulo: "Las Locuras Mías", artista: "Silvestre Dangond", youtubeId: "LqKscPDW8Y0", nota: "vallenato romántico; video oficial completo" },
@@ -114,6 +115,7 @@ const CATALOGO_CANCIONES = {
     { titulo: "Pensando en Ti", artista: "Canserbero", youtubeId: "kSk0kbHMGxw" },
     { titulo: "Good News", artista: "Mac Miller", youtubeId: "dLWV58BhE7Q" },
     { titulo: "Yellow", artista: "Coldplay", youtubeId: "yKNxeF4KMsY" },
+    { titulo: "Viva La Vida", artista: "Coldplay", youtubeId: "dvgZkm1xWPE", nota: "video oficial de Coldplay" },
     { titulo: "505", artista: "Arctic Monkeys", youtubeId: "CKI8iQTgZKU" },
     { titulo: "The Reason", artista: "Hoobastank", youtubeId: "qQ0zxuWFxrY", nota: "audio oficial de YouTube Music" },
     { titulo: "Chasing Cars", artista: "Snow Patrol", youtubeId: "GemKqzILV4w", nota: "video oficial completo" },
@@ -136,6 +138,7 @@ const CATALOGO_CANCIONES = {
 
   hot: [
     { titulo: "Often", artista: "The Weeknd", youtubeId: "JPIhUaONiLU" },
+    { titulo: "Blinding Lights", artista: "The Weeknd", youtubeId: "4NRXx6U8ABQ", nota: "video oficial de The Weeknd" },
     { titulo: "Wicked Games", artista: "The Weeknd", youtubeId: "O1OTWCd40bc" },
     { titulo: "Bellacoso", artista: "Residente & Bad Bunny", youtubeId: "46rJ4y2kdow" },
     { titulo: "Propuesta Indecente", artista: "Romeo Santos", youtubeId: "QFs3PIZb3js" },
