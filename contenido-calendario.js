@@ -4674,10 +4674,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Hay mañanas donde uno se siente con ganas de todo, y esta parece ser una de esas. Hoy quiero hablarte de una canción bachatera bien tierna, de esas que parecen escritas para decir cosas imposibles de forma bonita.",
     poema: [
-      "Hay una canción de Juan Luis Guerra donde el cantante desea convertirse en cosas pequeñas -una gota, una ola, un pez- solo para estar cerca de la persona que ama.",
-      "A mí también se me ocurren ideas así de exageradas cuando pienso en formas de estar más cerca tuyo."
+      "Hay canciones que convierten el deseo de estar cerca en imágenes imposibles: volverse agua, corriente o parte del paisaje con tal de acompañar a alguien.",
+      "Me gusta esa imaginación desbordada, aunque en la vida real prefiero algo más sencillo: poder caminar a tu lado y compartir el mismo aire."
     ],
-    detalle: "Se llama 'Burbujas de Amor', de Juan Luis Guerra. Un clásico de la bachata dominicana.",
+    detalle: "Se llama 'Burbujas de Amor', de Juan Luis Guerra. Un clásico de la bachata dominicana. Escúchala y dime qué imagen de la canción te parece más bonita.",
     buenasNoches: "El día ya cumplió su ciclo completo, y como siempre, terminó pensando en la misma persona con la que empezó. Buenas noches, convertido en algo pequeño y cerca tuyo, aunque sea solo en la imaginación.",
     notaImagen: "[MÚSICA] Canción: Burbujas de Amor",
     notaCancion: "[PARA TI] canción real: 'Burbujas de Amor' - Juan Luis Guerra."
@@ -4777,10 +4777,10 @@ const CALENDARIO = [
     color: { principal: "#d9a066", suave: "#f5dfc0", oscuro: "#241708" },
     buenosDias: "Buenos días. Afuera el día apenas se estira, y aquí ya estoy yo, pensando en ti antes que en cualquier otra cosa. No importa cómo esté el día, siempre quiero volver a ti al final.",
     poema: [
-      "Hay lugares a los que uno vuelve porque se siente bien, y tú eres de esos lugares para mí.",
-      "Sin importar qué tan complicado esté el día, siempre quiero volver aquí."
+      "Volver no siempre significa regresar a un sitio; a veces es encontrar de nuevo una voz, una risa o una conversación donde uno puede bajar los hombros.",
+      "Me gusta la idea de que podamos ser un lugar amable el uno para el otro, sin dejar de tener nuestros propios caminos."
     ],
-    detalle: "Gracias por ser un lugar al que siempre quiero volver.",
+    detalle: "Hoy piensa en ese lugar o momento al que te gusta volver cuando necesitas recargar. Me gustaría conocerlo y, si algún día se puede, compartirlo contigo.",
     buenasNoches: "Las cobijas ya están listas, y en un rato, cuando cierre los ojos, sé exactamente en quién voy a pensar. Buenas noches, de vuelta donde quiero estar.",
     notaImagen: "[PARA TI] otra foto tierna de peluches.",
     notaCancion: "[PARA TI] algo tierno y calmado."
@@ -4794,10 +4794,10 @@ const CALENDARIO = [
     color: { principal: "#7b4fd1", suave: "#dccafc", oscuro: "#160a2b" },
     buenosDias: "Buenos días. Hay una calma particular en las primeras horas, antes de que el ruido del día se meta por todos lados. Hoy quiero celebrar algo pequeño contigo, no hace falta que sea grande.",
     poema: [
-      "No todas las victorias necesitan aplausos, algunas solo necesitan que alguien las note.",
-      "Hoy noto las tuyas, aunque sean pequeñas."
+      "Hay victorias que nadie ve: levantarse cuando costaba, terminar algo pendiente, poner un límite o simplemente atravesar un día difícil sin rendirse.",
+      "No quiero esperar a que consigas algo enorme para celebrar tu esfuerzo; también merecen reconocimiento los pasos pequeños que te acercan a ti misma."
     ],
-    detalle: "Cuéntame una victoria pequeña que hayas tenido esta semana, quiero celebrarla contigo.",
+    detalle: "Cuéntame una pequeña victoria de esta semana, incluso si parece insignificante. Quiero celebrarla contigo y recordarte que avanzar también puede ser hacerlo despacio.",
     buenasNoches: "Las cosas del día ya quedaron atrás, y lo único que sigue presente, como siempre, eres tú. Buenas noches, orgulloso de tus pequeñas victorias de hoy.",
     notaImagen: "[PARA TI] otra foto en tonos morados.",
     notaCancion: "[PARA TI] algo con ese mismo vibe, suave pero con carácter."
