@@ -144,7 +144,7 @@ const CALENDARIO = [
       "Quiero seguir siendo tu lugar suave."
     ],
     detalle: "Hoy es un día para lo tierno, lo simple, lo que no necesita esfuerzo.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, dulzura. Que sueñes bonito.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, dulzura. Que sueñes bonito.",
     notaImagen: "[PARA TI] algo rosado, tierno, tipo Hello Kitty.",
     notaCancion: "[PARA TI] algo dulce, tipo pop suave."
   },
@@ -225,10 +225,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Todavía no me tomo el café completo y ya voy por la mitad de este mensaje. Letras crudas y sinceras para un día de reflexión y tranquilidad.",
     poema: [
-      "Querer querernos sin excusas ni atajos,",
-      "sabiendo que somos el refugio del otro."
+      "Que querernos no sea una promesa dicha por costumbre,",
+      "sino la calma de encontrarnos incluso cuando el mundo hace ruido."
     ],
-    detalle: "Tómate las cosas con calma hoy y disfruta de la música.",
+    detalle: "Cuando suene la canción, quédate con una frase que te guste. A veces una voz consigue decir con sencillez algo que uno llevaba tiempo sintiendo.",
     buenasNoches: "Hay un tipo de sueño que llega mejor cuando el último pensamiento del día fue bueno, y hoy lo fue, gracias a ti. Que tengas una noche sumamente tranquila.",
     notaImagen: "[MÚSICA] Canción: Querer Querernos",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -687,10 +687,10 @@ const CALENDARIO = [
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
     buenosDias: "Buenos días. El primer pensamiento coherente del día, antes que cualquier lista de pendientes, fue sobre ti. Letras nostálgicas y hermosas para empezar la mañana con calma.",
     poema: [
-      "Y cuando la distancia pesa en el pecho,",
-      "tu recuerdo se vuelve la mejor canción."
+      "La distancia tiene sus maneras de hacerse notar:",
+      "una silla vacía, una hora lenta, una canción que de pronto lleva tu nombre."
     ],
-    detalle: "Te mando un abrazo gigante para arrancar el día.",
+    detalle: "Si hoy la mañana se te hace larga, haz una pausa, respira hondo y piensa que te mando un abrazo de esos que empiezan en los hombros y terminan aflojando todas las preocupaciones.",
     buenasNoches: "El cielo ya está completamente oscuro, y en algún lugar de ahí arriba hay una estrella que, según decidí hoy, es tuya. Descansa rico, nos leemos mañana.",
     notaImagen: "[MÚSICA] Canción: Colapso",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -721,10 +721,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Afuera el día apenas se estira, y aquí ya estoy yo, pensando en ti antes que en cualquier otra cosa. Ritmo urbano para mantener arriba la energía en la recta final.",
     poema: [
-      "Tus ojos lindos mirando hacia el frente",
-      "son el mejor paisaje para cualquier día."
+      "Si el camino se llena de luces y de ruido,",
+      "yo igual me quedo con el brillo tranquilo de tus ojos."
     ],
-    detalle: "Guarda un ratito para descansar entre pendientes.",
+    detalle: "En medio de tus vueltas, regálate diez minutos sin pantalla ni pendientes. No tienes que ganarte el descanso: también lo mereces en mitad del día.",
     buenasNoches: "Las cobijas ya están listas, y en un rato, cuando cierre los ojos, sé exactamente en quién voy a pensar. Que descanses profundamente.",
     notaImagen: "[MÚSICA] Canción: Ojitos Lindos",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -755,10 +755,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Hay una quietud bonita en las mañanas de entre semana que casi nadie aprovecha, y hoy la usé para esto. ¡Llegamos al día 43 de este primer calendario! Y lo celebramos con buena música.",
     poema: [
-      "Sumando 43 días de historias y canciones,",
-      "comprobando que cada detalle vale oro."
+      "Cuarenta y tres pequeñas puertas abiertas,",
+      "y detrás de cada una, una canción, una risa o una forma nueva de decir: aquí estoy."
     ],
-    detalle: "Gracias por todo tu empeño y por hacer esto tan especial.",
+    detalle: "Hoy elige una de las canciones que ya escuchaste en este recorrido y cuéntame qué recuerdo o imagen te despierta. Quiero saber cuáles se te quedan viviendo por dentro.",
     buenasNoches: "El día terminó, con sus cosas buenas y sus cosas normales, pero contigo en la mente el balance siempre sale bien. Descansa profundamente, amor.",
     notaImagen: "[MÚSICA] Canción: Colapso",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -857,10 +857,10 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. Todavía no termino el café y ya te estoy escribiendo, para que veas el orden de prioridades que manejo. Folclor y modernidad unidos en una letra hermosa.",
     poema: [
-      "Que bonito es quererte de esta forma tan libre,",
-      "sin prisa pero sin pausa."
+      "Qué bonito quererte sin convertir el cariño en una carrera,",
+      "dejar que crezca a su ritmo y aun así caminar hacia ti."
     ],
-    detalle: "Escúchala hoy y déjate envolver por su vibra.",
+    detalle: "Escúchala cuando tengas un rato para ti. No hace falta hacer nada más: deja que la melodía te acompañe y quédate con lo que te haga sentir.",
     buenasNoches: "Hay una calma particular en las últimas horas del día que hace que todo se sienta más simple, más claro. Que la noche te abrace bonito.",
     notaImagen: "[MÚSICA] Canción: Tú Sí Sabes Quererme",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -912,7 +912,7 @@ const CALENDARIO = [
       "Contigo cerca, hasta los días tristes se sienten más livianos."
     ],
     detalle: "Se llama 'Ojitos Lindos', de Bad Bunny y Bomba Estéreo.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, con tus ojitos lindos todavía en la cabeza.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, con tus ojitos lindos todavía en la cabeza.",
     notaImagen: "[MÚSICA] Canción: Ojitos Lindos",
     notaCancion: "[PARA TI] canción real: 'Ojitos Lindos' - Bad Bunny & Bomba Estéreo."
   },
@@ -1317,7 +1317,7 @@ const CALENDARIO = [
     icono: "👑",
     tono: "amor",
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
-    buenosDias: "Buenos días. El sol todavía no calienta del todo, pero algo aquí adentro ya empezó a hacerlo. reina. Hoy quiero hablarte de una canción sobre tratar a alguien como se merece, aunque actúe como si no lo necesitara.",
+    buenosDias: "Buenos días, reina. El sol todavía no calienta del todo, pero algo aquí adentro ya empezó a hacerlo. Hoy quiero hablarte de una canción sobre tratar a alguien como se merece, incluso cuando sabe cuidarse sola.",
     poema: [
       "Hay una canción de Maluma que habla de tratar como reina a alguien que por fuera parece no necesitar a nadie, pero que por dentro sí aprecia que la consientan.",
       "Contigo quiero eso: tratarte bien, aunque sepas arreglártelas sola perfectamente."
@@ -1748,7 +1748,7 @@ const CALENDARIO = [
       "Contigo siento un poco de eso: como si ciertas partes de mi vida hubieran mejorado solo por tenerte cerca."
     ],
     detalle: "Se llama 'Volví a Nacer', de Carlos Vives.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, sintiendo que la vida mejoró, gracias a ti.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, sintiendo que la vida mejoró, gracias a ti.",
     notaImagen: "[MÚSICA] Canción: Volví a Nacer",
     notaCancion: "[PARA TI] canción real: 'Volví a Nacer' - Carlos Vives."
   },
@@ -2221,10 +2221,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Hay mañanas donde uno se siente con ganas de todo, y esta parece ser una de esas. Letras profundas que hablan de la melancolía y el amor a distancia.",
     poema: [
-      "Y aunque la noche sea larga y fría,",
-      "pensar en ti enciende cualquier hoguera."
+      "Si la noche se alarga y el frío insiste en quedarse,",
+      "me basta recordar tu voz para encender una ventana por dentro."
     ],
-    detalle: "Una canción perfecta para escuchar con audífonos antes de dormir o por la tarde.",
+    detalle: "Busca un momento sin ruido, ponte los audífonos y escucha la canción completa. Hay melodías que se disfrutan más cuando uno deja de hacer otras tres cosas al mismo tiempo.",
     buenasNoches: "El día ya cumplió su ciclo completo, y como siempre, terminó pensando en la misma persona con la que empezó. Duerme bien, soñando bonito.",
     notaImagen: "[MÚSICA] Canción: Colapso",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -2600,7 +2600,7 @@ const CALENDARIO = [
       "No sé si sea tan extremo conmigo, pero sí sé que te has vuelto parte de lo cotidiano que ya no imagino sin ti."
     ],
     detalle: "Se llama 'Vivir Sin Aire', de Maná.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, respirando con calma, gracias a ti.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, respirando con calma, gracias a ti.",
     notaImagen: "[MÚSICA] Canción: Vivir Sin Aire",
     notaCancion: "[PARA TI] canción real: 'Vivir Sin Aire' - Maná."
   },
@@ -3434,7 +3434,7 @@ const CALENDARIO = [
       "No cambio tu compañía por nada."
     ],
     detalle: "Gracias por ser tan buena compañía, hasta en los días callados.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, en buena compañía, aunque sea a la distancia.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, en buena compañía, aunque sea a la distancia.",
     notaImagen: "[PARA TI] algo de Spider-Man, o algo que los conecte a los dos.",
     notaCancion: "[PARA TI] algo con ritmo, entretenido."
   },
@@ -3480,7 +3480,7 @@ const CALENDARIO = [
     icono: "🌺",
     tono: "filosofica",
     color: { principal: "#d94fb0", suave: "#ffd6f0", oscuro: "#26071c" },
-    buenosDias: "Buenos días. Las primeras luces del día siempre me hacen pensar en empezar de cero, y hoy quise empezar pensando en ti. elegancia. Hoy va dedicado a lo especial que eres, sin que tengas que esforzarte.",
+    buenosDias: "Buenos días. Las primeras luces del día siempre me hacen pensar en empezar de cero, y hoy quise empezar pensando en ti. Hoy va dedicado a tu elegancia y a esa belleza que no necesita esforzarse para hacerse notar.",
     poema: [
       "La orquídea tiene fama de ser difícil de cuidar, pero cuando florece, no hay flor que se compare.",
       "Vale la pena todo el cuidado, contigo pasa lo mismo: vale la pena cada intento."
@@ -3686,10 +3686,10 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. El día apenas empieza a definirse, pero ya sé que una parte de él va a estar dedicada a pensar en ti. Ritmo fresco para alegrar la mañana más pesada.",
     poema: [
-      "Tus ojos lindos iluminan cualquier espacio,",
-      "borrando el cansancio en segundos."
+      "Hay miradas que no necesitan encender ninguna lámpara;",
+      "la tuya cambia la luz de todo lo que toca."
     ],
-    detalle: "Que tengas un día sumamente productivo y lleno de buena vibra.",
+    detalle: "No midas el día solo por lo que alcances a terminar. Si consigues avanzar un poco y tratarte con paciencia, también habrá sido un buen día.",
     buenasNoches: "Hay una versión más honesta de mí que solo sale de noche, y esa versión también te quiere mucho. Que la noche te regale un descanso reparador.",
     notaImagen: "[MÚSICA] Canción: Ojitos Lindos",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -3822,10 +3822,10 @@ const CALENDARIO = [
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
     buenosDias: "Buenos días. Hay mañanas silenciosas y mañanas ruidosas, y esta, por suerte, es de las tranquilas. ¡Llegamos al día 223! Y se celebra con música que marca momentos.",
     poema: [
-      "223 días de canciones, charlas y momentos,",
-      "construyendo algo que vale oro puro."
+      "Doscientos veintitrés días no caben en una canción,",
+      "pero quizá una melodía alcance para guardar todo lo que nos hizo sonreír."
     ],
-    detalle: "Celebra este hito escuchando tu canción favorita de todo el listado.",
+    detalle: "Elige la canción que más te haya acompañado hasta aquí. Si te apetece, cuéntame por qué la guardarías entre tus favoritas; me interesa la historia que le das, no solo el título.",
     buenasNoches: "El silencio de la noche siempre hace que las cosas simples, como decir buenas noches, se sientan un poco más importantes. Que descanses de la mejor manera, amor. Mañana seguimos sumando.",
     notaImagen: "[MÚSICA] Canción: La Mitad",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -4252,7 +4252,7 @@ const CALENDARIO = [
       "Contigo tengo momentos así, de esos que después pienso 'eso pasó de verdad, qué bien'."
     ],
     detalle: "Se llama 'Just Like Heaven', de The Cure. Un clásico del rock ochentero.",
-    buenasNoches: "El día se cierra, como siempre, con vos como el último pensamiento antes de apagar la luz. Buenas noches, todavía en uno de esos momentos casi de sueño.",
+    buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, todavía en uno de esos momentos casi de sueño.",
     notaImagen: "[MÚSICA] Canción: Just Like Heaven",
     notaCancion: "[PARA TI] canción real: 'Just Like Heaven' - The Cure."
   },
@@ -4691,10 +4691,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. El despertador sonó dos veces antes de que lograra levantarme, y en el medio, sin darme cuenta, ya estaba pensando en ti. Empezar la jornada con acordes luminosos cambia por completo la energía.",
     poema: [
-      "Y tú iluminaste cada rincón oscuro,",
-      "volviéndote el centro de mi universo entero."
+      "No llegaste a borrar todas mis sombras,",
+      "pero trajiste una luz con la que aprendí a mirarlas sin miedo."
     ],
-    detalle: "Dale play y deja que la canción suene de fondo mientras haces tus cosas.",
+    detalle: "Ponla de fondo mientras haces algo cotidiano. Me gusta imaginar que, por unos minutos, una canción puede acompañarte y volver más amable cualquier tarea.",
     buenasNoches: "Las luces de la calle ya se encendieron hace rato, y aquí sigo, pensando en ti antes de dormir. Que nada te arrebate la paz hoy. Descansa.",
     notaImagen: "[MÚSICA] Canción: Yellow",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -4828,10 +4828,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Hay una quietud bonita en las mañanas de entre semana que casi nadie aprovecha, y hoy la usé para esto. Baladas intensas para los momentos donde se extraña de verdad.",
     poema: [
-      "Quiero entregarte mi amor completo, sin medidas,",
-      "sin reservas y sin mirar atrás."
+      "Quiero quererte con las manos abiertas,",
+      "sin llevar cuentas, sin esconder lo que siento, sin pedirte que dejes de ser tú."
     ],
-    detalle: "Escúchala con atención y piensa en lo nuestro.",
+    detalle: "Escúchala sin prisa y piensa en una cosa concreta que te gustaría que siguiéramos cuidando. A veces el amor también se demuestra en lo que decidimos no descuidar.",
     buenasNoches: "El día terminó, con sus cosas buenas y sus cosas normales, pero contigo en la mente el balance siempre sale bien. Duerme con la tranquilidad de que te pienso un montón.",
     notaImagen: "[MÚSICA] Canción: Amor Completo",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
