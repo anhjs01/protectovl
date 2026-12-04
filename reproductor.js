@@ -171,6 +171,25 @@
     actualizarUI();
   }
 
+  function reproducirCancion(cancion) {
+    if (!cancion || !cancion.youtubeId) return;
+    cancionActual = Object.assign({ categoria: "amor" }, cancion);
+    if (!apiLista || !player || !player.loadVideoById) {
+      pendiente = { videoId: cancion.youtubeId, silencioso: false };
+      actualizarUI();
+      return;
+    }
+    if (precargada && precargada.youtubeId === cancion.youtubeId) {
+      player.unMute();
+      player.playVideo();
+    } else {
+      reproducirId(cancion.youtubeId, false);
+    }
+    precargada = null;
+    sonando = true;
+    actualizarUI();
+  }
+
   function pausarOReanudar() {
     if (!player) return;
     if (sonando) {
@@ -225,6 +244,7 @@
   window.SorpresaReproductor = {
     reproducirCategoria: reproducirCategoria,
     reproducirDia: reproducirDia,
+    reproducirCancion: reproducirCancion,
     estaSonando: function () { return sonando; },
     haIniciado: function () { return !!cancionActual; },
   };
