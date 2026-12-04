@@ -126,7 +126,7 @@ const CALENDARIO = [
       "No fue un sueño explícito, pero sí de esos que dejan una sensación clara al despertar: la certeza de tus manos en algún punto que ya no recuerdo bien.",
       "Hay cosas que se sienten más de lo que se logran contar, y esta mañana es una de esas."
     ],
-    detalle: "No te pregunto qué soñaste tú. Prefiero que me lo cuentes cuando quieras, despacio. Y si esta noche vuelve a aparecer ese recuerdo, no pienso quejarme; hay recuerdos tuyos que saben cómo desvelarme. Y te confieso algo: Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "No te pregunto qué soñaste tú. Prefiero que me lo cuentes cuando quieras, despacio. Y si esta noche vuelve a aparecer ese recuerdo, no pienso quejarme; hay recuerdos tuyos que saben cómo desvelarme. Y te confieso algo: Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos.",
     buenasNoches: "Buenas noches. Ojalá el sueño de hoy tenga la decencia de continuar donde se quedó el de ayer.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -163,7 +163,7 @@ const CALENDARIO = [
     detalle: "Prepárate para agarrarme del brazo. O yo del tuyo, lo que sea más conveniente en el momento.",
     buenasNoches: "Buenas noches, todavía con la adrenalina de una buena película de miedo.",
     notaImagen: "[PARA TI] a tu criterio.",
-    notaCancion: "[PARA TI] automática, catálogo 'hot'."
+    notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
 
   {
@@ -262,7 +262,7 @@ const CALENDARIO = [
       "No es una cifra pequeña, y aun así se siente más corta cada vez que pienso en lo que quiero hacer apenas cruces la puerta.",
       "Nada elaborado. Solo cerca. Muy cerca, sin que nadie tenga prisa por moverse de ahí."
     ],
-    detalle: "Guarda tiempo esa tarde. No planeo compartir tu atención con nada más. Y cuando por fin nos encontremos, quiero que ese abrazo dure lo suficiente para que se nos olvide todo lo demás. No ayuda que además recuerde esto: A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Guarda tiempo esa tarde. No planeo compartir tu atención con nada más. Y cuando por fin nos encontremos, quiero que ese abrazo dure lo suficiente para que se nos olvide todo lo demás. No ayuda que además recuerde esto: A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria.",
     buenasNoches: "Buenas noches. Un día menos, según mi cuenta poco confiable pero muy motivada.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -417,7 +417,7 @@ const CALENDARIO = [
       "No es el tipo de música para fondo de oficina. Es de la que baja el volumen de todo lo demás y sube el de una sola persona en la cabeza.",
       "Esa playlist sigue privada. Por ahora."
     ],
-    detalle: "El día que la escuches conmigo vas a entender por qué tiene ese nombre. La última canción de esa lista queda reservada para cuando estemos tan cerca que ya no haga falta hablar. Y por si fuera poco, Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "El día que la escuches conmigo vas a entender por qué tiene ese nombre. La última canción de esa lista queda reservada para cuando estemos tan cerca que ya no haga falta hablar. Y por si fuera poco, Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación.",
     buenasNoches: "Buenas noches. La lista sigue creciendo, para que lo sepas.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -554,7 +554,7 @@ const CALENDARIO = [
       "Al final decidí no editarla más: quiero saber si logro sacarte esa sonrisa que se te escapa cuando sabes exactamente lo que estoy pensando.",
       "No prometo comportarme el resto del mensaje."
     ],
-    detalle: "¿Funcionó? Contéstame con honestidad, no con cortesía. Tengo una versión de ese pensamiento que solo te diría al oído… y creo que te gustaría bastante. Y te confieso algo: Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "¿Funcionó? Contéstame con honestidad, no con cortesía. Tengo una versión de ese pensamiento que solo te diría al oído… y creo que te gustaría bastante. Y te confieso algo: Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti.",
     buenasNoches: "Buenas noches. La frase editada tres veces sigue guardada, por si la necesito mañana.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -588,7 +588,7 @@ const CALENDARIO = [
       "No hablo solo de oscuridad literal, hablo de esa seguridad de no necesitar ver para saber exactamente dónde está todo, cómo se siente todo.",
       "Contigo esa confianza ya la tengo, completa, sin ensayarla."
     ],
-    detalle: "Cuando quieras repetir esa clase de cercanía, aquí sigo, sin apuro. A veces basta una mirada en la penumbra para que los dos sepamos que la noche apenas está empezando. No ayuda que además recuerde esto: Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Cuando quieras repetir esa clase de cercanía, aquí sigo, sin apuro. A veces basta una mirada en la penumbra para que los dos sepamos que la noche apenas está empezando. No ayuda que además recuerde esto: Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte.",
     buenasNoches: "Buenas noches, a oscuras, pensando en formas de acercarme más la próxima vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -656,7 +656,7 @@ const CALENDARIO = [
       "Hay pensamientos que quedan fuera del resumen diario, como escenas que se cortan del final pero siguen existiendo en algún lado.",
       "Este es uno de esos: pendiente de estreno, en persona, sin apuro."
     ],
-    detalle: "Cóbrame el extra cuando quieras. Tengo buena memoria para estas cosas. El contenido extra incluye besos sin mirar el reloj y una sorpresa que prefiero no revelar por mensaje. Y por si fuera poco, No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Cóbrame el extra cuando quieras. Tengo buena memoria para estas cosas. El contenido extra incluye besos sin mirar el reloj y una sorpresa que prefiero no revelar por mensaje. Y por si fuera poco, No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas.",
     buenasNoches: "Buenas noches, con el contenido extra todavía guardado, esperando su momento.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -843,7 +843,7 @@ const CALENDARIO = [
       "No es que no confíe en el mensaje de texto, es que hay cosas que suenan mejor bajito, cerca, sin la distancia de por medio.",
       "Anota el tema pendiente. Cuando estemos solos, retomamos justo ahí."
     ],
-    detalle: "Prepárate, la lista de temas pendientes ya no es tan corta. Hay conversaciones que quiero tener con la puerta cerrada y tu sonrisa a pocos centímetros de la mía. Y te confieso algo: Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Prepárate, la lista de temas pendientes ya no es tan corta. Hay conversaciones que quiero tener con la puerta cerrada y tu sonrisa a pocos centímetros de la mía. Y te confieso algo: Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía.",
     buenasNoches: "Buenas noches, con la conversación pendiente todavía guardada bajo llave.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1099,7 +1099,7 @@ const CALENDARIO = [
       "Sabes exactamente de cuál hablo: la que se ríe distinto, la que se acerca sin avisar, la que no se comporta del todo.",
       "Esa es mi favorita, para que conste."
     ],
-    detalle: "Sácala más seguido. Tienes permiso total de mi parte. Hoy acepto cualquier travesura tuya, siempre que los dos terminemos riéndonos y queriendo repetirla. No ayuda que además recuerde esto: Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Sácala más seguido. Tienes permiso total de mi parte. Hoy acepto cualquier travesura tuya, siempre que los dos terminemos riéndonos y queriendo repetirla. No ayuda que además recuerde esto: Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida.",
     buenasNoches: "Buenas noches, traviesa. Mañana seguimos con esto, sin prisa por terminarlo.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1133,7 +1133,7 @@ const CALENDARIO = [
       "Podemos hablar de planes serios un minuto y al siguiente decir algo que solo los dos entendemos, sin que ninguno le reste valor al otro.",
       "Esa mezcla es exactamente lo que más disfruto de esto."
     ],
-    detalle: "Gracias por dejarme mostrarte todas mis versiones, no solo la presentable. Esa complicidad nuestra tiene una ventaja: a veces una sola palabra basta para cambiar por completo el ambiente. Y por si fuera poco, Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Gracias por dejarme mostrarte todas mis versiones, no solo la presentable. Esa complicidad nuestra tiene una ventaja: a veces una sola palabra basta para cambiar por completo el ambiente. Y por si fuera poco, Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse.",
     buenasNoches: "Buenas noches, cómplice, con ganas de todas esas versiones de nosotros otra vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1167,7 +1167,7 @@ const CALENDARIO = [
       "Es sobre una cita a ciegas que sale completamente distinta a lo planeado, con química que se nota desde el primer capítulo.",
       "Se llama 'Business Proposal'. Ligera, divertida, con suficiente tensión para mantener enganchado."
     ],
-    detalle: "De esas series perfectas para ver de noche, abrazados, sin planear parar en un capítulo. Podemos poner un capítulo… aunque no prometo que consiga prestar atención si te tengo tan cerca. Y te confieso algo: Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "De esas series perfectas para ver de noche, abrazados, sin planear parar en un capítulo. Podemos poner un capítulo… aunque no prometo que consiga prestar atención si te tengo tan cerca. Y te confieso algo: Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla.",
     buenasNoches: "Buenas noches, con ganas de ese maratón de capítulos, abrazados.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1201,7 +1201,7 @@ const CALENDARIO = [
       "Hay una cercanía distinta cuando dos personas escuchan lo mismo casi oído con oído, sin necesitar decir nada durante la canción entera.",
       "Quiero esa escena contigo, pronto, real, sin pantallas de por medio."
     ],
-    detalle: "Trae tus audífonos la próxima vez. Ya tengo la canción elegida. Compartir un audífono está bien; aunque sospecho que voy a terminar más pendiente de tu boca que de la canción. No ayuda que además recuerde esto: Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Trae tus audífonos la próxima vez. Ya tengo la canción elegida. Compartir un audífono está bien; aunque sospecho que voy a terminar más pendiente de tu boca que de la canción. No ayuda que además recuerde esto: Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo.",
     buenasNoches: "Buenas noches, todavía imaginando esa cercanía tan simple.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1235,7 +1235,7 @@ const CALENDARIO = [
       "Hay antojos que se calman con comida y hay otros que solo se calman con una persona específica cerca, sin sustitutos posibles.",
       "Hoy es exactamente ese segundo tipo, y no tengo intención de disimularlo."
     ],
-    detalle: "Anótalo: te debo consentirte como corresponde, sin apuro, cuando estemos cerca. Y si el antojo eres tú, ya sabes que no pienso conformarme con imaginarlo toda la noche. Y por si fuera poco, A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Anótalo: te debo consentirte como corresponde, sin apuro, cuando estemos cerca. Y si el antojo eres tú, ya sabes que no pienso conformarme con imaginarlo toda la noche. Y por si fuera poco, A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad.",
     buenasNoches: "Buenas noches, con el antojo todavía sin resolver.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1269,7 +1269,7 @@ const CALENDARIO = [
       "Hay una canción de Residente y Bad Bunny que habla del deseo de una forma bien directa, sin pena, como algo normal entre dos personas que se gustan.",
       "Hoy tenía ganas de ser así de directo también."
     ],
-    detalle: "Se llama 'Bellacoso', de Residente y Bad Bunny. El mismo Residente la describió como una canción sobre el deseo consensuado. Y espero que ese deseo también sea de los dos, no solo mío. La canción pone el ritmo; nosotros decidimos cómo convertirlo en una noche para recordar. Y te confieso algo: Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Se llama 'Bellacoso', de Residente y Bad Bunny. El mismo Residente la describió como una canción sobre el deseo consensuado. Y espero que ese deseo también sea de los dos, no solo mío. La canción pone el ritmo; nosotros decidimos cómo convertirlo en una noche para recordar. Y te confieso algo: Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan.",
     buenasNoches: "Buenas noches, directo y sin pena, como siempre debería ser esto.",
     cancionUrl: "https://www.youtube.com/watch?v=46rJ4y2kdow",
     notaImagen: "[MÚSICA] Canción: Bellacoso",
@@ -1304,7 +1304,7 @@ const CALENDARIO = [
       "Hay una canción de The Weeknd que habla de un amor tan grande que asusta un poco decirlo en voz alta, pero que se siente real de todas formas.",
       "No sé si llegaría tan lejos como dice la canción, pero la intensidad sí la entiendo."
     ],
-    detalle: "Se llama 'Die For You', de The Weeknd. Hay canciones que me hacen pensar en ti y otras que me hacen imaginarte demasiado cerca. Esta pertenece a las dos categorías. No ayuda que además recuerde esto: Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Se llama 'Die For You', de The Weeknd. Hay canciones que me hacen pensar en ti y otras que me hacen imaginarte demasiado cerca. Esta pertenece a las dos categorías. No ayuda que además recuerde esto: Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo.",
     buenasNoches: "Buenas noches, con toda esa intensidad todavía despierta.",
     cancionUrl: "https://www.youtube.com/watch?v=gSo0YiGPgHk",
     notaImagen: "[MÚSICA] Canción: Die For You",
@@ -1424,7 +1424,7 @@ const CALENDARIO = [
       "Es una colección de relatos eróticos escritos con una prosa cuidada, nada vulgar, más bien sugerente y literaria.",
       "Se llama 'Delta de Venus', de Anaïs Nin. De esos libros que se leen despacio, sin apuro."
     ],
-    detalle: "No es para leer en el bus. O tal vez sí, tú decides qué tan atrevida te sientes hoy. Podemos leer un fragmento juntos y dejar que la imaginación haga el resto, cada uno hasta donde quiera. Y por si fuera poco, Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "No es para leer en el bus. O tal vez sí, tú decides qué tan atrevida te sientes hoy. Podemos leer un fragmento juntos y dejar que la imaginación haga el resto, cada uno hasta donde quiera. Y por si fuera poco, Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar.",
     buenasNoches: "Buenas noches, con ganas de una lectura así de sugerente pronto.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1458,7 +1458,7 @@ const CALENDARIO = [
       "No voy a decir a cuál me refiero con exactitud, pero algo me dice que tú también sabes exactamente cuál.",
       "Cuando quieras el bis, aquí sigo, con toda la disposición del mundo."
     ],
-    detalle: "Pide el bis cuando quieras. No pienso hacerme rogar. Ese bis no se pide con palabras necesariamente; a veces una sonrisa y acercarse un poquito lo dicen todo. Y te confieso algo: No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Pide el bis cuando quieras. No pienso hacerme rogar. Ese bis no se pide con palabras necesariamente; a veces una sonrisa y acercarse un poquito lo dicen todo. Y te confieso algo: No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos.",
     buenasNoches: "Buenas noches, pensando en repeticiones pendientes.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1492,7 +1492,7 @@ const CALENDARIO = [
       "No hace falta que digas nada cuando me miras así. El mensaje ya llega completo, sin necesidad de palabras.",
       "Y yo, sin poder evitarlo, respondo exactamente como sabes que voy a responder."
     ],
-    detalle: "Sabes perfectamente lo que provoca esa mirada. No te hagas la inocente conmigo. Si vuelves a mirarme así, no me responsabilizo de que se me olvide lo que estaba diciendo. No ayuda que además recuerde esto: Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Sabes perfectamente lo que provoca esa mirada. No te hagas la inocente conmigo. Si vuelves a mirarme así, no me responsabilizo de que se me olvide lo que estaba diciendo. No ayuda que además recuerde esto: Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada.",
     buenasNoches: "Buenas noches, todavía pensando en esa mirada de hoy.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1594,7 +1594,7 @@ const CALENDARIO = [
       "No todo necesita volumen alto para tener peso. Algunas frases suenan mejor casi en susurro, cerca del oído, sin prisa por terminar.",
       "Así quiero decirte lo de hoy: despacio, bajito, cerca."
     ],
-    detalle: "Acércate cuando quieras que te lo repita en persona. Quiero escucharte decir mi nombre cerquita, de esa forma que hace que cualquier otra cosa pierda importancia. Y por si fuera poco, Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Acércate cuando quieras que te lo repita en persona. Quiero escucharte decir mi nombre cerquita, de esa forma que hace que cualquier otra cosa pierda importancia. Y por si fuera poco, Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado.",
     buenasNoches: "Buenas noches, con la voz todavía baja, pensando en ti.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1696,7 +1696,7 @@ const CALENDARIO = [
       "Es la historia de un despertar sexual contado sin pena, con una prosa que sorprende por lo bien construida que está incluso en las partes más atrevidas.",
       "Se llama 'Las edades de Lulú', de Almudena Grandes."
     ],
-    detalle: "Polémico en su momento, pero literariamente bien logrado. Juzga tú misma. Si el libro nos deja pensando, podemos escribir nuestra propia versión: menos páginas y mucha más complicidad. Y te confieso algo: Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Polémico en su momento, pero literariamente bien logrado. Juzga tú misma. Si el libro nos deja pensando, podemos escribir nuestra propia versión: menos páginas y mucha más complicidad. Y te confieso algo: Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante.",
     buenasNoches: "Buenas noches, con curiosidad literaria y algo más despierta.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -1730,7 +1730,7 @@ const CALENDARIO = [
       "Hay una canción de Romeo Santos que habla de pedirle a alguien una entrega total, sin compartir, sin medias tintas, un compromiso serio y apasionado a la vez.",
       "No sé si llamarlo 'indecente', pero sí sé que quiero ese nivel de entrega contigo."
     ],
-    detalle: "Se llama 'Propuesta Indecente', de Romeo Santos. Yo te ofrezco esa entrega completa, y también la espero de tu parte, sin dividir esto con nadie más. Mi propuesta tiene una condición sencilla: que las ganas sean mutuas y que ninguno tenga que fingir que no está disfrutando. No ayuda que además recuerde esto: Si pudiera repetir una escena, sería una de esas noches en que empezamos jugando y terminamos mucho más cerca, sin mirar la hora ni pensar en la siguiente partida. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Se llama 'Propuesta Indecente', de Romeo Santos. Yo te ofrezco esa entrega completa, y también la espero de tu parte, sin dividir esto con nadie más. Mi propuesta tiene una condición sencilla: que las ganas sean mutuas y que ninguno tenga que fingir que no está disfrutando. No ayuda que además recuerde esto: Si pudiera repetir una escena, sería una de esas noches en que empezamos jugando y terminamos mucho más cerca, sin mirar la hora ni pensar en la siguiente partida.",
     buenasNoches: "Buenas noches, con la propuesta todavía sobre la mesa.",
     notaImagen: "[MÚSICA] Canción: Propuesta Indecente",
     notaCancion: "[PARA TI] canción real: 'Propuesta Indecente' - Romeo Santos."
@@ -1781,7 +1781,7 @@ const CALENDARIO = [
       "Hay una canción de Rauw Alejandro que habla de querer dar todo de uno mismo y, a la vez, recibir todo de la otra persona igual, sin medias tintas.",
       "Eso es justo lo que quiero contigo: no una parte, todo."
     ],
-    detalle: "Se llama 'Todo de Ti', de Rauw Alejandro. Yo te doy todo de mí, y también quiero todo de ti, en la misma medida, sin que ninguno se quede corto. No hay una sola cosa tuya que me guste; hay demasiadas, y algunas prefiero explicártelas cuando estemos a solas. Y por si fuera poco, A veces el recuerdo de tu piel junto a la mía aparece en mitad del día y me deja intentando recuperar la concentración como si nada hubiera pasado. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Se llama 'Todo de Ti', de Rauw Alejandro. Yo te doy todo de mí, y también quiero todo de ti, en la misma medida, sin que ninguno se quede corto. No hay una sola cosa tuya que me guste; hay demasiadas, y algunas prefiero explicártelas cuando estemos a solas. Y por si fuera poco, A veces el recuerdo de tu piel junto a la mía aparece en mitad del día y me deja intentando recuperar la concentración como si nada hubiera pasado.",
     buenasNoches: "Buenas noches, con ganas de seguir dándolo todo, y de recibirlo también.",
     notaImagen: "[MÚSICA] Canción: Todo de Ti",
     notaCancion: "[PARA TI] canción real: 'Todo de Ti' - Rauw Alejandro."
@@ -1951,7 +1951,7 @@ const CALENDARIO = [
       "No es solo verte. Es todo lo que llega con verte: el abrazo que se alarga más de lo necesario, la despedida que ninguno de los dos apura.",
       "Cuento los días. Literal, con los dedos, como si eso los acortara."
     ],
-    detalle: "¿Cuántos faltan según tu cuenta? Comparemos números. La cuenta regresiva también incluye el primer beso, el segundo… y el momento en que dejemos de contar. Y te confieso algo: Me gustaba cuando te quedabas mirándome mientras estaba en el computador; esa carita tuya podía más que cualquier misión, partida o pendiente. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "¿Cuántos faltan según tu cuenta? Comparemos números. La cuenta regresiva también incluye el primer beso, el segundo… y el momento en que dejemos de contar. Y te confieso algo: Me gustaba cuando te quedabas mirándome mientras estaba en el computador; esa carita tuya podía más que cualquier misión, partida o pendiente.",
     buenasNoches: "Buenas noches, un día menos en esta cuenta poco paciente.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2002,7 +2002,7 @@ const CALENDARIO = [
       "Hay una canción de The Weeknd que habla justo de eso: de tener a alguien en la cabeza con más frecuencia de la que uno admite.",
       "Contigo me pasa eso, más seguido de lo que debería para ser una mañana cualquiera."
     ],
-    detalle: "Se llama 'Often', de The Weeknd. Espero que tú también pienses en mí más seguido de lo que admites. Esta canción se escucha mejor con audífonos, pero yo preferiría tenerte cerca para ver tu reacción. No ayuda que además recuerde esto: Hay recuerdos nuestros que prefiero guardar en privado, pero no voy a negar que volver a pensarlos me deja con ganas de repetir la noche. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Se llama 'Often', de The Weeknd. Espero que tú también pienses en mí más seguido de lo que admites. Esta canción se escucha mejor con audífonos, pero yo preferiría tenerte cerca para ver tu reacción. No ayuda que además recuerde esto: Hay recuerdos nuestros que prefiero guardar en privado, pero no voy a negar que volver a pensarlos me deja con ganas de repetir la noche.",
     buenasNoches: "Buenas noches, pensándote seguido, como siempre.",
     cancionUrl: "https://www.youtube.com/watch?v=JPIhUaONiLU",
     notaImagen: "[MÚSICA] Canción: Often",
@@ -2037,7 +2037,7 @@ const CALENDARIO = [
       "Hay una canción de Silvestre Dangond que le pide a su pareja volver a las citas, a las risas, a los gestos espontáneos de cuando todo era nuevo, en vez de dejar que el día a día apague la llama.",
       "Contigo no quiero que la rutina nos gane nunca."
     ],
-    detalle: "Se llama 'Volvamos a Ser Novios', de Silvestre Dangond. Yo pongo la iniciativa de mantener viva la chispa, pero también espero que tú la sigas alimentando conmigo, de los dos lados. Quiero volver a conquistarte con una cita… y terminar la noche recordando por qué nos seguimos gustando tanto. Y por si fuera poco, Lo mejor de aquella noche no fue ganar ni perder: fue que el juego terminó siendo la excusa perfecta para acercarnos y olvidarnos de todo lo demás. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Se llama 'Volvamos a Ser Novios', de Silvestre Dangond. Yo pongo la iniciativa de mantener viva la chispa, pero también espero que tú la sigas alimentando conmigo, de los dos lados. Quiero volver a conquistarte con una cita… y terminar la noche recordando por qué nos seguimos gustando tanto. Y por si fuera poco, Lo mejor de aquella noche no fue ganar ni perder: fue que el juego terminó siendo la excusa perfecta para acercarnos y olvidarnos de todo lo demás.",
     buenasNoches: "Buenas noches, con ganas de que sigamos siendo novios, así llevemos tiempo.",
     notaImagen: "[MÚSICA] Canción: Volvamos a Ser Novios",
     notaCancion: "[PARA TI] canción real: 'Volvamos a Ser Novios' - Silvestre Dangond."
@@ -2088,7 +2088,7 @@ const CALENDARIO = [
       "Le dicen química, pero se siente más como corriente: algo que se enciende apenas estás cerca, sin necesidad de que pase nada más.",
       "No sé cómo funciona exactamente. Solo sé que contigo nunca ha fallado."
     ],
-    detalle: "¿Sientes tú también esa corriente, o soy solo yo imaginando cosas? La química no se explica demasiado: se nota en cómo nos miramos y en esas ganas de acortar la distancia. Y te confieso algo: Hoy mi imaginación anda regresando a esas noches de juegos, besos y miradas. Si me preguntas por qué sonrío solo, probablemente ya sabes la respuesta. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "¿Sientes tú también esa corriente, o soy solo yo imaginando cosas? La química no se explica demasiado: se nota en cómo nos miramos y en esas ganas de acortar la distancia. Y te confieso algo: Hoy mi imaginación anda regresando a esas noches de juegos, besos y miradas. Si me preguntas por qué sonrío solo, probablemente ya sabes la respuesta.",
     buenasNoches: "Buenas noches, todavía con la corriente encendida, sin motivo aparente.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2156,7 +2156,7 @@ const CALENDARIO = [
       "Fresas bañadas en chocolate derretido, con una copa de algo espumoso al lado. Simple, pero de esas combinaciones que se sienten como ocasión especial aunque sea un martes cualquiera.",
       "Dicen que las fresas con chocolate tienen fama de despertar los sentidos. No sé qué tan cierto sea, pero no hace falta ciencia para disfrutarlo."
     ],
-    detalle: "Hagámoslo una noche cualquiera, sin esperar ocasión especial para consentirte. Podemos preparar algo rico, brindar y dejar que la conversación se vuelva cada vez más coqueta. No ayuda que además recuerde esto: Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Hagámoslo una noche cualquiera, sin esperar ocasión especial para consentirte. Podemos preparar algo rico, brindar y dejar que la conversación se vuelva cada vez más coqueta. No ayuda que además recuerde esto: Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos.",
     buenasNoches: "Buenas noches, con el antojo de esa combinación todavía presente.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2190,7 +2190,7 @@ const CALENDARIO = [
       "Hay una canción de Manuel Turizo sobre fijarse en alguien en medio de una fiesta y no poder dejar de pensar en esa persona el resto de la noche.",
       "A mí me sigue pasando algo parecido contigo, aunque ya no seamos un flechazo nuevo."
     ],
-    detalle: "Se llama 'La Bachata', de Manuel Turizo. Si empieza esa bachata, te voy a buscar para bailar pegados; después veremos si nos apetece seguir bailando. Y por si fuera poco, A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Se llama 'La Bachata', de Manuel Turizo. Si empieza esa bachata, te voy a buscar para bailar pegados; después veremos si nos apetece seguir bailando. Y por si fuera poco, A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria.",
     buenasNoches: "Buenas noches, todavía con ese flechazo intacto.",
     notaImagen: "[MÚSICA] Canción: La Bachata",
     notaCancion: "[PARA TI] canción real: 'La Bachata' - Manuel Turizo."
@@ -2258,7 +2258,7 @@ const CALENDARIO = [
       "Me gusta imaginar cómo se sentiría el silencio entre los dos si estuviéramos cerca justo ahora, sin necesidad de decir absolutamente nada.",
       "A veces lo que más se desea no se anuncia, se deja ahí, esperando el momento correcto para aparecer."
     ],
-    detalle: "Cuando nos veamos, no prometo portarme del todo bien. Hay detalles de tu piel que mi memoria reconoce enseguida. No necesito una foto para acordarme de lo mucho que me atraes. Y te confieso algo: Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Cuando nos veamos, no prometo portarme del todo bien. Hay detalles de tu piel que mi memoria reconoce enseguida. No necesito una foto para acordarme de lo mucho que me atraes. Y te confieso algo: Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación.",
     buenasNoches: "Buenas noches, pensando en formas de estar más cerca la próxima vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2343,7 +2343,7 @@ const CALENDARIO = [
       "Vino tinto, fruta picada, un poco de licor y tiempo para que se mezcle todo bien. Se prepara con calma, y se disfruta con más calma todavía.",
       "De esas bebidas que invitan a quedarse sentados hablando por horas."
     ],
-    detalle: "Piquemos la fruta juntos, ese paso siempre termina siendo el más entretenido. Un brindis, una canción y tú cerca: a veces el plan perfecto no necesita más ingredientes. No ayuda que además recuerde esto: Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Piquemos la fruta juntos, ese paso siempre termina siendo el más entretenido. Un brindis, una canción y tú cerca: a veces el plan perfecto no necesita más ingredientes. No ayuda que además recuerde esto: Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti.",
     buenasNoches: "Buenas noches, con ganas de esa tarde larga, sangría de por medio.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2445,7 +2445,7 @@ const CALENDARIO = [
       "Hay una versión mía más atrevida que la de todos los días, que solo aparece contigo, sin que yo se lo pida.",
       "Hoy decidió despertarse antes de tiempo."
     ],
-    detalle: "No te sorprendas si hoy hablo distinto a lo normal. Me gusta cuando tu voz cambia un poquito al hablarme cerca. Esa segunda voz tuya tiene toda mi atención. Y por si fuera poco, Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "No te sorprendas si hoy hablo distinto a lo normal. Me gusta cuando tu voz cambia un poquito al hablarme cerca. Esa segunda voz tuya tiene toda mi atención. Y por si fuera poco, Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte.",
     buenasNoches: "Buenas noches, con la segunda voz todavía despierta.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2479,7 +2479,7 @@ const CALENDARIO = [
       "Me gusta esa forma que tienes de responder cuando lees algo que no esperabas tan temprano en el día.",
       "Así que hoy no prometo comportarme, y tú tampoco tienes que hacerlo."
     ],
-    detalle: "Contéstame algo atrevido si te animas. Prometo no juzgar. Propongo un juego con una regla: cada reto se acepta solo si a los dos nos apetece. Lo demás lo pone la imaginación. Y te confieso algo: No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Contéstame algo atrevido si te animas. Prometo no juzgar. Propongo un juego con una regla: cada reto se acepta solo si a los dos nos apetece. Lo demás lo pone la imaginación. Y te confieso algo: No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas.",
     buenasNoches: "Buenas noches, traviesa. Mañana seguimos jugando, sin reglas fijas.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2582,7 +2582,7 @@ const CALENDARIO = [
       "Hay pensamientos que tengo contigo que definitivamente no son para compartir en una cena familiar.",
       "No los voy a escribir todos aquí, pero sí te aviso que existen, y que son bastante frecuentes."
     ],
-    detalle: "Si quieres saber más, vas a tener que preguntarme directamente, sin rodeos. Hoy sí quiero una confesión atrevida: hay recuerdos nuestros que vuelven a mi cabeza justo cuando menos debería distraerme. No ayuda que además recuerde esto: Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Si quieres saber más, vas a tener que preguntarme directamente, sin rodeos. Hoy sí quiero una confesión atrevida: hay recuerdos nuestros que vuelven a mi cabeza justo cuando menos debería distraerme. No ayuda que además recuerde esto: Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía.",
     buenasNoches: "Buenas noches, con la confesión ya hecha, aunque sea solo a medias.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2650,7 +2650,7 @@ const CALENDARIO = [
       "Hay cosas que se disfrutan más cuando no se dicen de una sola vez, cuando se sueltan despacio, casi por accidente.",
       "Este es uno de esos secretos: te lo cuento completo, pero solo si sabes pedirlo bien."
     ],
-    detalle: "Gánatelo. Ya sabes cómo, o deberías saberlo a estas alturas. Tenemos secretos que no necesitan explicación para nosotros dos. Algunos siguen siendo mis favoritos. Y por si fuera poco, Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Gánatelo. Ya sabes cómo, o deberías saberlo a estas alturas. Tenemos secretos que no necesitan explicación para nosotros dos. Algunos siguen siendo mis favoritos. Y por si fuera poco, Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida.",
     buenasNoches: "Buenas noches, con el secreto todavía completo, guardado.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2770,7 +2770,7 @@ const CALENDARIO = [
       "Hay recuerdos que quedan grabados con más detalle del normal, y ese es definitivamente uno de esos.",
       "Quiero que sigamos haciendo recuerdos así, seguido, sin dejar que pase tanto tiempo entre uno y otro."
     ],
-    detalle: "¿Cuándo repetimos? Pregunto completamente en serio. No quiero que la última vez sea la última; prefiero que cada encuentro nos deje una razón para buscar el siguiente. Y te confieso algo: Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "¿Cuándo repetimos? Pregunto completamente en serio. No quiero que la última vez sea la última; prefiero que cada encuentro nos deje una razón para buscar el siguiente. Y te confieso algo: Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse.",
     buenasNoches: "Buenas noches, todavía en ese recuerdo, sin ganas de salir de ahí.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2909,7 +2909,7 @@ const CALENDARIO = [
     detalle: "Prepárate, voy a exagerar con la salsa picante solo para ver tu reacción.",
     buenasNoches: "Buenas noches, con antojo de esa noche de tacos desordenada.",
     notaImagen: "[PARA TI] a tu criterio.",
-    notaCancion: "[PARA TI] automática, catálogo 'hot'."
+    notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
 
   {
@@ -2940,7 +2940,7 @@ const CALENDARIO = [
       "No hablo de una canción cualquiera. Hablo de esas que se disfrutan mejor cerca, en voz baja, sin prisa por que termine.",
       "Ya tengo varias guardadas para cuando estemos a solas."
     ],
-    detalle: "Prepárate. Tengo buen criterio para elegir esas canciones. Hay canciones que guardaría para escucharlas contigo, con la luz bajita y sin ninguna prisa por terminar la noche. No ayuda que además recuerde esto: Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Prepárate. Tengo buen criterio para elegir esas canciones. Hay canciones que guardaría para escucharlas contigo, con la luz bajita y sin ninguna prisa por terminar la noche. No ayuda que además recuerde esto: Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla.",
     buenasNoches: "Buenas noches, guardando canciones para cuando estemos solos.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3110,7 +3110,7 @@ const CALENDARIO = [
       "No hablo de rituales aburridos. Hablo de los que solo existen cuando estamos los dos, a solas, sin ningún tipo de prisa.",
       "Ya quiero empezar a construir esos rituales contigo, en serio."
     ],
-    detalle: "Piensa en cuál te gustaría que fuera el primero. Yo ya tengo un par de ideas. Me gustaría que inventáramos nuestro propio ritual: una señal, una mirada y un momento que sea solo nuestro. Y por si fuera poco, Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Piensa en cuál te gustaría que fuera el primero. Yo ya tengo un par de ideas. Me gustaría que inventáramos nuestro propio ritual: una señal, una mirada y un momento que sea solo nuestro. Y por si fuera poco, Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo.",
     buenasNoches: "Buenas noches, pensando en rituales todavía pendientes de estrenar.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3144,7 +3144,7 @@ const CALENDARIO = [
       "Hay una versión mía más calculada que uso casi siempre, y hay otra que solo aparece contigo, que actúa más por instinto que por plan.",
       "Hoy salió esa segunda versión, sin previo aviso."
     ],
-    detalle: "No pidas que me controle hoy. No va a pasar, ni lo voy a intentar. A veces me gusta imaginar que dejamos de planear tanto y simplemente nos dejamos llevar, siempre a nuestro ritmo. Y te confieso algo: A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "No pidas que me controle hoy. No va a pasar, ni lo voy a intentar. A veces me gusta imaginar que dejamos de planear tanto y simplemente nos dejamos llevar, siempre a nuestro ritmo. Y te confieso algo: A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad.",
     buenasNoches: "Buenas noches, todavía sin mucho control, la verdad.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3195,7 +3195,7 @@ const CALENDARIO = [
       "Cada vez que nos acercamos algo se enciende, y cada vez que nos separamos ese algo se queda pendiente, acumulándose despacio.",
       "Ya va siendo hora de una buena descarga, ¿no crees?"
     ],
-    detalle: "Prepárate. Hay electricidad acumulada esperando salida. Tienes una facilidad peligrosa para cambiarme el ánimo con una mirada o un roce casual. No ayuda que además recuerde esto: Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Prepárate. Hay electricidad acumulada esperando salida. Tienes una facilidad peligrosa para cambiarme el ánimo con una mirada o un roce casual. No ayuda que además recuerde esto: Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan.",
     buenasNoches: "Buenas noches, todavía cargado, esperando el momento correcto.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3280,7 +3280,7 @@ const CALENDARIO = [
       "Hay una parte de mí que solo te muestro cuando estamos a solas, y hoy esa parte amaneció con ganas de salir a saludar temprano.",
       "No te voy a contar todo lo que se me ocurrió, pero si me preguntas en persona no me voy a hacer el difícil."
     ],
-    detalle: "Pregúntame en persona qué soñé. No te vas a arrepentir de preguntar. Hoy la temperatura sube con solo imaginarte cerca. Lo demás puede esperar hasta que los dos queramos. Y por si fuera poco, Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Pregúntame en persona qué soñé. No te vas a arrepentir de preguntar. Hoy la temperatura sube con solo imaginarte cerca. Lo demás puede esperar hasta que los dos queramos. Y por si fuera poco, Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo.",
     buenasNoches: "Buenas noches, con ganas de que esta noche se repita, pero contigo de verdad presente.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3314,7 +3314,7 @@ const CALENDARIO = [
       "Hay una hora rara de la noche en la que pienso en ti de una forma nada inocente, sin que pueda evitarlo del todo.",
       "Si me ves con cara de poco dormida, ya sabes exactamente en qué estaba pensando."
     ],
-    detalle: "Pregúntame en qué pensaba, si te atreves a preguntar. La madrugada tiene sus propias ideas, y últimamente varias de las mías llevan tu nombre. Y te confieso algo: Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Pregúntame en qué pensaba, si te atreves a preguntar. La madrugada tiene sus propias ideas, y últimamente varias de las mías llevan tu nombre. Y te confieso algo: Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar.",
     buenasNoches: "Buenas noches, con la madrugada todavía rondando la cabeza.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3365,7 +3365,7 @@ const CALENDARIO = [
       "Hay conversaciones que empiezan tranquilas y terminan en un lugar completamente distinto, y contigo eso pasa más seguido de lo que suelo admitir.",
       "No me quejo. Para nada, de hecho."
     ],
-    detalle: "Si el chat se pone interesante más tarde, no pienso ser yo quien lo frene. No hace falta encender nada: hay miradas tuyas que ya hacen suficiente trabajo. No ayuda que además recuerde esto: No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Si el chat se pone interesante más tarde, no pienso ser yo quien lo frene. No hace falta encender nada: hay miradas tuyas que ya hacen suficiente trabajo. No ayuda que además recuerde esto: No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos.",
     buenasNoches: "Buenas noches, con la temperatura todavía un poco alta.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3399,7 +3399,7 @@ const CALENDARIO = [
       "Hay cosas que solo se dicen bajito, casi al oído, y hoy tengo varias guardadas para ti, esperando el momento.",
       "Cuando estemos cerca te las digo todas, una por una, sin ningún apuro."
     ],
-    detalle: "Prepárate. La lista mental se está haciendo cada vez más larga. Quiero acercarme y decirte algo bajito, solo para ver esa sonrisa tuya que aparece cuando entiendes la indirecta. Y por si fuera poco, Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Prepárate. La lista mental se está haciendo cada vez más larga. Quiero acercarme y decirte algo bajito, solo para ver esa sonrisa tuya que aparece cuando entiendes la indirecta. Y por si fuera poco, Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada.",
     buenasNoches: "Buenas noches, con un susurro pendiente todavía sin entregar.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3502,7 +3502,7 @@ const CALENDARIO = [
       "Hay días en que pienso en ti de una forma que no cabe bien en un mensaje de buenos días, de esas que se sienten primero en la piel y después en la cabeza.",
       "No te voy a contar todo lo que imagino, pero sí te digo que no es poco, y que casi siempre empieza contigo cerca."
     ],
-    detalle: "Guárdate esto para cuando estemos solos. Ahí sí te cuento el resto completo. Hay deseos que se disfrutan más cuando se comparten sin presión, con confianza y con ganas de ambos. Y te confieso algo: Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Guárdate esto para cuando estemos solos. Ahí sí te cuento el resto completo. Hay deseos que se disfrutan más cuando se comparten sin presión, con confianza y con ganas de ambos. Y te confieso algo: Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado.",
     buenasNoches: "Buenas noches. Ojalá sueñes conmigo tan cerca como yo te imagino hoy.",
     notaImagen: "[PARA TI] algo sugerente, sutil, a tu criterio.",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo 'hot'."
@@ -3706,7 +3706,7 @@ const CALENDARIO = [
       "Hay días en que la distancia se siente como un detalle menor, y hay otros, como hoy, en que se siente eterna sin razón aparente.",
       "Cuenta esto como una queja formal: te quiero cerca, ya, sin más trámite."
     ],
-    detalle: "Cuando nos veamos, no esperes que te salude con calma. No es impaciencia por llegar a ningún sitio; es que me cuesta disimular las ganas de volver a tenerte cerca. No ayuda que además recuerde esto: Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Cuando nos veamos, no esperes que te salude con calma. No es impaciencia por llegar a ningún sitio; es que me cuesta disimular las ganas de volver a tenerte cerca. No ayuda que además recuerde esto: Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante.",
     buenasNoches: "Buenas noches, con la impaciencia intacta para la próxima vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3774,7 +3774,7 @@ const CALENDARIO = [
       "Hay una sonrisa tuya que solo aparece cuando sabes que estoy pensando en ti de cierta forma, y hoy la quiero provocar a propósito.",
       "Si funcionó, avísame apenas la notes."
     ],
-    detalle: "¿Ya se te salió la sonrisa? Esa era exactamente la idea. A veces un roce accidental se queda dando vueltas en la memoria mucho después de que la mano se aparta. Y por si fuera poco, Si pudiera repetir una escena, sería una de esas noches en que empezamos jugando y terminamos mucho más cerca, sin mirar la hora ni pensar en la siguiente partida. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "¿Ya se te salió la sonrisa? Esa era exactamente la idea. A veces un roce accidental se queda dando vueltas en la memoria mucho después de que la mano se aparta. Y por si fuera poco, Si pudiera repetir una escena, sería una de esas noches en que empezamos jugando y terminamos mucho más cerca, sin mirar la hora ni pensar en la siguiente partida.",
     buenasNoches: "Buenas noches, con esa sonrisa todavía dando vueltas en la cabeza.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3876,7 +3876,7 @@ const CALENDARIO = [
       "Se me pone la piel de gallina de solo imaginar tu mano en algún punto que ya sabemos los dos.",
       "No es casualidad. Es puntería exacta. Sabes perfectamente el efecto que tienes en mí."
     ],
-    detalle: "Cuando te vea, prepárate, porque yo ya estoy preparado desde ahora mismo. Me encanta esa sensación de que una mirada tuya me recorra entero sin que hayas dicho una sola palabra. Y te confieso algo: A veces el recuerdo de tu piel junto a la mía aparece en mitad del día y me deja intentando recuperar la concentración como si nada hubiera pasado. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Cuando te vea, prepárate, porque yo ya estoy preparado desde ahora mismo. Me encanta esa sensación de que una mirada tuya me recorra entero sin que hayas dicho una sola palabra. Y te confieso algo: A veces el recuerdo de tu piel junto a la mía aparece en mitad del día y me deja intentando recuperar la concentración como si nada hubiera pasado.",
     buenasNoches: "Buenas noches, con la piel todavía sensible de solo pensarte tanto.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3910,7 +3910,7 @@ const CALENDARIO = [
       "Masajes, jacuzzi, algo de calma después de semanas ocupadas. A veces hace falta parar del todo, sin celular, sin pendientes, solo nosotros.",
       "Hay varios lugares en la ciudad con planes en pareja que valen completamente la pena."
     ],
-    detalle: "Busquemos fecha para este plan, lo necesitamos más de lo que creemos. Un masaje, música tranquila y teléfonos lejos. Lo demás lo decidimos juntos, sin convertir el plan en una obligación. No ayuda que además recuerde esto: Me gustaba cuando te quedabas mirándome mientras estaba en el computador; esa carita tuya podía más que cualquier misión, partida o pendiente. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Busquemos fecha para este plan, lo necesitamos más de lo que creemos. Un masaje, música tranquila y teléfonos lejos. Lo demás lo decidimos juntos, sin convertir el plan en una obligación. No ayuda que además recuerde esto: Me gustaba cuando te quedabas mirándome mientras estaba en el computador; esa carita tuya podía más que cualquier misión, partida o pendiente.",
     buenasNoches: "Buenas noches, ya relajándome solo de imaginar ese plan.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -3944,7 +3944,7 @@ const CALENDARIO = [
       "No es normal pensar tanto en alguien en momentos tan al azar, y aun así no logro evitarlo contigo, ni lo intento en serio.",
       "Considérate oficialmente mi manía favorita de este año."
     ],
-    detalle: "Si me ves distraído algún día de estos, ya sabes exactamente por qué. Tengo algunas manías contigo: buscar tu mirada, acercarme cuando te ríes y encontrar cualquier excusa para besarte. Y por si fuera poco, Hay recuerdos nuestros que prefiero guardar en privado, pero no voy a negar que volver a pensarlos me deja con ganas de repetir la noche. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Si me ves distraído algún día de estos, ya sabes exactamente por qué. Tengo algunas manías contigo: buscar tu mirada, acercarme cuando te ríes y encontrar cualquier excusa para besarte. Y por si fuera poco, Hay recuerdos nuestros que prefiero guardar en privado, pero no voy a negar que volver a pensarlos me deja con ganas de repetir la noche.",
     buenasNoches: "Buenas noches, todavía con la manía completamente activa.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4012,7 +4012,7 @@ const CALENDARIO = [
       "Hay una forma de abrazar que no es solo cariño, también es ganas puras, y hoy tengo bastante de las dos cosas.",
       "Cuando te vea, prepárate para que no te suelte tan rápido como de costumbre."
     ],
-    detalle: "Aparta tiempo para mí la próxima vez que nos veamos. Todo el que puedas, en serio. Quiero un abrazo de esos que empiezan con cariño y terminan con los dos preguntándose por qué se separaron. Y te confieso algo: Lo mejor de aquella noche no fue ganar ni perder: fue que el juego terminó siendo la excusa perfecta para acercarnos y olvidarnos de todo lo demás. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Aparta tiempo para mí la próxima vez que nos veamos. Todo el que puedas, en serio. Quiero un abrazo de esos que empiezan con cariño y terminan con los dos preguntándose por qué se separaron. Y te confieso algo: Lo mejor de aquella noche no fue ganar ni perder: fue que el juego terminó siendo la excusa perfecta para acercarnos y olvidarnos de todo lo demás.",
     buenasNoches: "Buenas noches, contando los días para estar cerca otra vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4046,7 +4046,7 @@ const CALENDARIO = [
       "A veces separamos el cariño del deseo como si uno fuera más válido o más limpio que el otro, y honestamente no creo que sea así.",
       "Contigo los dos van siempre juntos, sin ninguna pena de por medio."
     ],
-    detalle: "No tengo que elegir entre quererte y desearte. Te tengo las dos cosas, completas. Sin filtro: me atraes muchísimo, y me encanta que podamos hablar de eso con confianza, humor y complicidad. No ayuda que además recuerde esto: Hoy mi imaginación anda regresando a esas noches de juegos, besos y miradas. Si me preguntas por qué sonrío solo, probablemente ya sabes la respuesta. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "No tengo que elegir entre quererte y desearte. Te tengo las dos cosas, completas. Sin filtro: me atraes muchísimo, y me encanta que podamos hablar de eso con confianza, humor y complicidad. No ayuda que además recuerde esto: Hoy mi imaginación anda regresando a esas noches de juegos, besos y miradas. Si me preguntas por qué sonrío solo, probablemente ya sabes la respuesta.",
     buenasNoches: "Buenas noches, con las dos cosas intactas, como siempre han estado.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4558,7 +4558,7 @@ const CALENDARIO = [
       "Hay una distancia justa que me gusta contigo, y hoy la quiero bastante más corta que de costumbre.",
       "Cuando te vea, prepárate para que no respete demasiado el espacio personal."
     ],
-    detalle: "Aparta un buen rato para estar cerca la próxima vez que se pueda. Quiero encontrar contigo ese ritmo en el que una mirada, una caricia y un beso dicen más que cualquier explicación. Y por si fuera poco, Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Aparta un buen rato para estar cerca la próxima vez que se pueda. Quiero encontrar contigo ese ritmo en el que una mirada, una caricia y un beso dicen más que cualquier explicación. Y por si fuera poco, Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos.",
     buenasNoches: "Buenas noches, deseando estar en tu mismo compás pronto.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4592,7 +4592,7 @@ const CALENDARIO = [
       "No sé si es la falta de verte o las ganas normales de siempre, pero hoy pienso en ti de una forma bastante poco inocente.",
       "No pienso disculparme por eso, para que quede claro."
     ],
-    detalle: "Dime qué se te ocurre a ti hoy. Tengo curiosidad real. Hoy la tentación tiene tu nombre. Si tú también estás en ese ánimo, ya tenemos una buena excusa para acercarnos. Y te confieso algo: A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Dime qué se te ocurre a ti hoy. Tengo curiosidad real. Hoy la tentación tiene tu nombre. Si tú también estás en ese ánimo, ya tenemos una buena excusa para acercarnos. Y te confieso algo: A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria.",
     buenasNoches: "Buenas noches, con la tentación todavía completamente despierta.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4643,7 +4643,7 @@ const CALENDARIO = [
       "No todo lo que pienso de ti es para compartir en cualquier momento del día. Algunas cosas son solo para cuando estemos a solas.",
       "Este es uno de esos pensamientos, guardado bajo llave por ahora."
     ],
-    detalle: "La llave la tienes tú. Solo tienes que pedirla cuando quieras. Hay un pensamiento que no voy a escribir aquí; prefiero guardarlo para cuando pueda decírtelo mirándote a los ojos. No ayuda que además recuerde esto: Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "La llave la tienes tú. Solo tienes que pedirla cuando quieras. Hay un pensamiento que no voy a escribir aquí; prefiero guardarlo para cuando pueda decírtelo mirándote a los ojos. No ayuda que además recuerde esto: Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación.",
     buenasNoches: "Buenas noches, con el pensamiento todavía bajo llave, esperando.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4814,7 +4814,7 @@ const CALENDARIO = [
       "No hablo de dinero. Hablo de apuestas más interesantes, de esas que se cobran en persona, con calma.",
       "Prepárate para perder, porque no pienso dejarte ganar fácil."
     ],
-    detalle: "Elige el juego. Yo elijo qué se apuesta. Elige el juego y yo preparo los premios. Eso sí: las reglas y los límites los ponemos entre los dos. Y por si fuera poco, Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Elige el juego. Yo elijo qué se apuesta. Elige el juego y yo preparo los premios. Eso sí: las reglas y los límites los ponemos entre los dos. Y por si fuera poco, Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti.",
     buenasNoches: "Buenas noches, pensando en esa apuesta pendiente todavía sin cobrar.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4916,7 +4916,7 @@ const CALENDARIO = [
       "Hay besos que se piensan más de lo que se dan, y el que me debes lleva un rato viviendo cómodamente en mi cabeza.",
       "No tengo apuro, pero cuando lo cobre vas a entender exactamente por qué me tomé mi tiempo pensándolo tanto."
     ],
-    detalle: "Esto es una promesa, no una amenaza. Bueno, un poco de las dos cosas. Me gusta la anticipación: saber que nos veremos y pasar el día imaginando ese primer beso cuando por fin estemos frente a frente. Y te confieso algo: Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Esto es una promesa, no una amenaza. Bueno, un poco de las dos cosas. Me gusta la anticipación: saber que nos veremos y pasar el día imaginando ese primer beso cuando por fin estemos frente a frente. Y te confieso algo: Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte.",
     buenasNoches: "Buenas noches, con ese beso pendiente todavía en deuda.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4950,7 +4950,7 @@ const CALENDARIO = [
       "Hay momentos que se disfrutan mucho mejor lento, sin correr a ningún lado, sin mirar el reloj cada rato.",
       "Contigo quiero exactamente ese ritmo lento, en todos los sentidos posibles."
     ],
-    detalle: "No hay afán. Vamos despacio, como debería ser esta vez. Quiero ir despacio, disfrutar cada pausa y no saltarme ni uno de esos momentos que hacen especial estar contigo. No ayuda que además recuerde esto: No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "No hay afán. Vamos despacio, como debería ser esta vez. Quiero ir despacio, disfrutar cada pausa y no saltarme ni uno de esos momentos que hacen especial estar contigo. No ayuda que además recuerde esto: No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas.",
     buenasNoches: "Buenas noches, en ritmo lento, pensando en ti sin apuro.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5001,7 +5001,7 @@ const CALENDARIO = [
       "Hay una hora de la noche en la que los pensamientos se vuelven un poco menos inocentes, y contigo esa hora llega bastante seguido.",
       "No pido perdón por eso. Solo aviso, para que no te tome por sorpresa."
     ],
-    detalle: "Si te escribo tarde alguna de estas noches, ya sabes exactamente por qué. Cuando cae la noche me acuerdo de tu voz, de tus besos y de esos recuerdos que todavía consiguen sacarme una sonrisa. Y por si fuera poco, Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Si te escribo tarde alguna de estas noches, ya sabes exactamente por qué. Cuando cae la noche me acuerdo de tu voz, de tus besos y de esos recuerdos que todavía consiguen sacarme una sonrisa. Y por si fuera poco, Tenemos recuerdos en esas fotos y videos que son solo nuestros; a veces me basta imaginar uno de esos momentos para volver a sentir tu cercanía.",
     buenasNoches: "Buenas noches, con la noche apenas empezando en mi cabeza.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5018,7 +5018,7 @@ const CALENDARIO = [
       "No se me ha olvidado, para nada. Sigue en la lista de pendientes más deseados que tengo por ahí.",
       "Cuando quieras cobrarlo, aquí estoy, completamente disponible."
     ],
-    detalle: "Cóbrame ese bis cuando quieras, en serio, sin avisar. El bis sigue pendiente, pero no quiero cobrarlo por cobrarlo: quiero que los dos tengamos las mismas ganas de repetir. Y te confieso algo: Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Cóbrame ese bis cuando quieras, en serio, sin avisar. El bis sigue pendiente, pero no quiero cobrarlo por cobrarlo: quiero que los dos tengamos las mismas ganas de repetir. Y te confieso algo: Me acuerdo de esa noche en que el plan era jugar, pero entre miradas, besos y ganas terminamos olvidándonos por completo de la partida.",
     buenasNoches: "Buenas noches, con el bis todavía en deuda pendiente.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5035,7 +5035,7 @@ const CALENDARIO = [
       "Hay una frecuencia que solo se sintoniza bien cuando estamos cerca de verdad, sin distancia que la corte.",
       "Hoy tengo muchas ganas de esa buena señal contigo, completa."
     ],
-    detalle: "Avísame cuándo podemos sintonizar esa frecuencia otra vez, en persona. Cuando estamos en la misma frecuencia, hasta el silencio se vuelve una invitación a acercarnos. No ayuda que además recuerde esto: Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Avísame cuándo podemos sintonizar esa frecuencia otra vez, en persona. Cuando estamos en la misma frecuencia, hasta el silencio se vuelve una invitación a acercarnos. No ayuda que además recuerde esto: Si hoy me ves distraído, ya sabes: mi cabeza se fue a una de esas noches nuestras en las que el reloj avanzaba y ninguno tenía prisa por separarse.",
     buenasNoches: "Buenas noches, buscando buena señal contigo, como siempre.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5052,7 +5052,7 @@ const CALENDARIO = [
       "Hay músicas que uno guarda para momentos muy específicos, y esta se ganó ese lugar apenas la escuché una vez.",
       "No te digo cuál es todavía. Prefiero que la descubras conmigo, en el momento correcto."
     ],
-    detalle: "Cuando estemos cerca, te la pongo. Ahí vas a entender por qué la guardé. Esta pista sonora tiene una condición: la escuchamos juntos y dejamos que la noche encuentre su propio ritmo. Y por si fuera poco, Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Cuando estemos cerca, te la pongo. Ahí vas a entender por qué la guardé. Esta pista sonora tiene una condición: la escuchamos juntos y dejamos que la noche encuentre su propio ritmo. Y por si fuera poco, Todavía me acuerdo de tu expresión cuando levantabas la mirada mientras yo jugaba en el computador. Qué difícil era fingir que seguía pendiente de la pantalla.",
     buenasNoches: "Buenas noches, con esa canción todavía sonando en mi cabeza.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5190,7 +5190,7 @@ const CALENDARIO = [
       "Hay algo peligroso en acostumbrarse a la belleza de alguien, porque uno empieza a creer que verla todos los días la vuelve normal.",
       "Contigo me pasa al revés: mientras más te conozco, más detalles encuentro que me distraen."
     ],
-    detalle: "Mensaje sugerente: si algún día te arreglas frente al espejo, acuérdate de que hay alguien que podría quedarse mirándote mucho más tiempo del prudente. Hay fotos tuyas que me hacen detenerme un segundo más de la cuenta. Y sí, también guardo con cariño esos recuerdos que son solo nuestros. Y te confieso algo: Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Mensaje sugerente: si algún día te arreglas frente al espejo, acuérdate de que hay alguien que podría quedarse mirándote mucho más tiempo del prudente. Hay fotos tuyas que me hacen detenerme un segundo más de la cuenta. Y sí, también guardo con cariño esos recuerdos que son solo nuestros. Y te confieso algo: Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo.",
     buenasNoches: "Buenas noches. Me quedo con una imagen tuya frente al espejo y esa sensación de querer acercarme solo para comprobar si de cerca eres todavía más bonita. Sí, probablemente lo eres.",
     notaImagen: "[PARA TI] espejo, luz tenue, perfume o detalle elegante; sin desnudez explícita.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -5343,7 +5343,7 @@ const CALENDARIO = [
       "Hay una distancia exacta que deja de sentirse cómoda cuando te deseo cerca: la suficiente para escucharte respirar, demasiado lejos para no querer acortarla.",
       "Y sí, me gusta imaginar ese momento más de lo que debería admitir a esta hora."
     ],
-    detalle: "Mensaje sugerente: cuando estemos juntos, quiero un rato sin teléfonos, sin ruido y con esa clase de cercanía que hace que las palabras empiecen a sobrar. Si te acercas así, voy a olvidar el discurso que tenía preparado. Mejor dicho: probablemente ni quiera recuperarlo. No ayuda que además recuerde esto: A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Mensaje sugerente: cuando estemos juntos, quiero un rato sin teléfonos, sin ruido y con esa clase de cercanía que hace que las palabras empiecen a sobrar. Si te acercas así, voy a olvidar el discurso que tenía preparado. Mejor dicho: probablemente ni quiera recuperarlo. No ayuda que además recuerde esto: A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad.",
     buenasNoches: "Buenas noches. Hoy me voy a dormir con una idea muy concreta: tú cerca, mi voz bajita y ninguna prisa por separarnos.",
     notaImagen: "[PARA TI] luz cálida, dos siluetas cercanas; sin desnudez explícita.",
     notaCancion: "[MÚSICA] Wicked Games — The Weeknd."
@@ -5479,7 +5479,7 @@ const CALENDARIO = [
       "No necesito que pase nada extraordinario para querer tenerte cerca.",
       "A veces el deseo empieza precisamente ahí: en saber que tenemos un espacio solo nuestro y que nadie nos está esperando."
     ],
-    detalle: "Mensaje sugerente: quiero una tarde de cercanía, besos, miradas largas y esa clase de silencio que solo aparece cuando ya no hace falta hablar tanto. Me gusta imaginar una tarde solo para nosotros, con la puerta cerrada, los teléfonos lejos y libertad para decidir qué nos apetece. Y por si fuera poco, Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Mensaje sugerente: quiero una tarde de cercanía, besos, miradas largas y esa clase de silencio que solo aparece cuando ya no hace falta hablar tanto. Me gusta imaginar una tarde solo para nosotros, con la puerta cerrada, los teléfonos lejos y libertad para decidir qué nos apetece. Y por si fuera poco, Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan.",
     buenasNoches: "Buenas noches. Hoy me quedo con ganas de esa puerta cerrada, de la luz baja y de tenerte suficientemente cerca como para olvidarme de mirar la hora.",
     notaImagen: "[PARA TI] puerta entreabierta y luz cálida; sugerente, no explícito.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
@@ -5547,7 +5547,7 @@ const CALENDARIO = [
       "Hay besos que son saludo y hay otros que hacen que uno olvide por unos segundos qué iba a decir.",
       "El mío contigo tiene una tendencia peligrosa a pertenecer a la segunda categoría."
     ],
-    detalle: "Mensaje sugerente: cuando nos veamos, no me reclames si me quedo un segundo de más cerca de ti. Ya estás avisada. Ese beso pendiente ya tiene demasiadas horas de espera. Cuando llegue, quiero que sea porque los dos lo estábamos deseando. Y te confieso algo: Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Mensaje sugerente: cuando nos veamos, no me reclames si me quedo un segundo de más cerca de ti. Ya estás avisada. Ese beso pendiente ya tiene demasiadas horas de espera. Cuando llegue, quiero que sea porque los dos lo estábamos deseando. Y te confieso algo: Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo.",
     buenasNoches: "Buenas noches. Me voy a dormir con ese beso pendiente rondándome la cabeza. No sé cuándo nos veremos, pero ya sé exactamente dónde quiero que empiece.",
     notaImagen: "[PARA TI] labios y luz cálida, sin contenido explícito.",
     notaCancion: "[MÚSICA] Bellacoso — Residente & Bad Bunny."
@@ -5632,7 +5632,7 @@ const CALENDARIO = [
       "Quizá por eso me gusta tanto estar cerca de ti: porque no solo te veo; también te reconozco por detalles que nadie más podría explicar.",
       "Hay una clase de deseo que empieza mucho antes del contacto, en la anticipación de saber que esa persona está cerca."
     ],
-    detalle: "Mensaje sugerente: algún día ponte tu perfume favorito y acércate sin decirme nada. Quiero ver cuánto tardo en sonreír. Tu perfume se me queda en la memoria; a veces basta recordarlo para imaginarte entrando y acercándote a mí. No ayuda que además recuerde esto: Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Mensaje sugerente: algún día ponte tu perfume favorito y acércate sin decirme nada. Quiero ver cuánto tardo en sonreír. Tu perfume se me queda en la memoria; a veces basta recordarlo para imaginarte entrando y acercándote a mí. No ayuda que además recuerde esto: Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar.",
     buenasNoches: "Buenas noches. Hoy me quedo pensando en esa mezcla de memoria y deseo que puede provocar un simple aroma. Tú tienes demasiados detalles capaces de distraerme.",
     notaImagen: "[PARA TI] frasco de perfume y luz cálida; elegante, no explícito.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -5769,7 +5769,7 @@ const CALENDARIO = [
       "Hay miradas que preguntan y miradas que responden.",
       "La tuya a veces me deja exactamente en ese punto donde una conversación podría seguir, pero ninguno tiene muchas ganas de usar palabras."
     ],
-    detalle: "Mensaje sugerente: cuando estemos juntos, quiero una de esas pausas largas en las que solo nos miramos y sonreímos antes de acercarnos. Hay miradas que son una invitación discreta. La tuya tiene la mala costumbre de hacerme olvidar cualquier plan. Y por si fuera poco, No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Mensaje sugerente: cuando estemos juntos, quiero una de esas pausas largas en las que solo nos miramos y sonreímos antes de acercarnos. Hay miradas que son una invitación discreta. La tuya tiene la mala costumbre de hacerme olvidar cualquier plan. Y por si fuera poco, No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos.",
     buenasNoches: "Buenas noches. Me voy a dormir pensando en esa mirada tuya que dura un segundo más de lo necesario. Sí, ese segundo me gusta demasiado.",
     notaImagen: "[PARA TI] dos personas mirándose con luz tenue; sugerente, sin desnudez.",
     notaCancion: "[MÚSICA] Wicked Games — The Weeknd."
@@ -5922,7 +5922,7 @@ const CALENDARIO = [
       "Hay deseos que no necesitan convertirse en una escena para sentirse intensos.",
       "A veces basta pensar en tu cuerpo cerca del mío, en tu mirada y en ese segundo antes de tocarnos, para que el resto del día cambie de temperatura."
     ],
-    detalle: "Mensaje sugerente: si hoy me dices 'ven', probablemente no necesites repetirlo dos veces. Si me dices «ven», quiero que sea para acercarme, besarte y descubrir juntos qué ganas tenemos ese día. Y te confieso algo: Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada. La próxima vez quiero que el único plan sea disfrutarlo juntos, sin prisas y con las mismas ganas de los dos.",
+    detalle: "Mensaje sugerente: si hoy me dices 'ven', probablemente no necesites repetirlo dos veces. Si me dices «ven», quiero que sea para acercarme, besarte y descubrir juntos qué ganas tenemos ese día. Y te confieso algo: Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada.",
     buenasNoches: "Buenas noches. Me voy a dormir con ganas de tenerte cerca, de esas ganas que no hacen ruido pero se quedan dando vueltas hasta que cierro los ojos.",
     notaImagen: "[PARA TI] silueta de pareja muy cercana, luz tenue, sin desnudez.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
@@ -6075,7 +6075,7 @@ const CALENDARIO = [
       "Me gusta tu cuerpo, sí, pero todavía más me gusta cómo se siente el deseo cuando está mezclado con confianza.",
       "Esa mezcla de querer acercarme y saber que puedo hacerlo despacio, sin convertir el momento en una carrera, me parece mucho más intensa."
     ],
-    detalle: "Mensaje sugerente: una noche con luz baja, música suave, besos largos y la libertad de parar cuando cualquiera quiera. La intimidad también es confianza. También me gusta volver a nuestros recuerdos privados: esas fotos y videos que nos sacan una sonrisa y nos recuerdan nuestra complicidad. No ayuda que además recuerde esto: Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado. Hay recuerdos que merecen repetirse, siempre que ambos tengamos ganas de volver a escribirlos.",
+    detalle: "Mensaje sugerente: una noche con luz baja, música suave, besos largos y la libertad de parar cuando cualquiera quiera. La intimidad también es confianza. También me gusta volver a nuestros recuerdos privados: esas fotos y videos que nos sacan una sonrisa y nos recuerdan nuestra complicidad. No ayuda que además recuerde esto: Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado.",
     buenasNoches: "Buenas noches. Hoy me voy a dormir con ganas de verte y con esa imaginación peligrosa que aparece cuando uno quiere a alguien y además le atrae muchísimo.",
     notaImagen: "[PARA TI] ambiente íntimo con luz cálida y sombras; sin desnudez.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -6228,7 +6228,7 @@ const CALENDARIO = [
       "Me gusta tu forma de ser, tu voz, tu risa y sí, también me encanta tu cuerpo y la manera en que me distraes cuando estás cerca.",
       "Después de tantos días, el deseo no desapareció entre las costumbres; aprendió a convivir con ellas y a hacerse más tranquilo, más seguro, más nuestro."
     ],
-    detalle: "Mensaje sugerente: mañana será el cierre del calendario, pero no pienso dejar que eso sea el cierre de las ganas de seguir conquistándote. Después de todo este recorrido, todavía me dan ganas de sorprenderte, provocarte una sonrisa y hacer que vuelvas a sentir mariposas… y algo más. Y por si fuera poco, Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante. No hace falta contarlo todo por mensaje; algunas sonrisas y miradas se entienden mucho mejor en persona.",
+    detalle: "Mensaje sugerente: mañana será el cierre del calendario, pero no pienso dejar que eso sea el cierre de las ganas de seguir conquistándote. Después de todo este recorrido, todavía me dan ganas de sorprenderte, provocarte una sonrisa y hacer que vuelvas a sentir mariposas… y algo más. Y por si fuera poco, Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante.",
     buenasNoches: "Buenas noches. Mañana termina una lista de días, no las ganas de buscarte, abrazarte, besarte y seguir descubriendo todo lo que todavía me atrae de ti.",
     notaImagen: "[PARA TI] luz nocturna, dos copas o dos vasos, ambiente íntimo y elegante.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
