@@ -5064,14 +5064,14 @@ const CALENDARIO = [
     icono: "🎉",
     tono: "amor",
     color: { principal: "#ff5d8f", suave: "#ffd7e6", oscuro: "#2a0f1c" },
-    buenosDias: "Buenos días. Hoy cerramos el primer gran tramo del calendario: el día 296. Todavía quedan 69 días nuevos por descubrir, pero quería detenerme aquí un segundo para agradecerte por haber llegado hasta este punto.",
+    buenosDias: "Buenos días. Hoy llegamos al día 296, y me gustaría que por un momento miráramos todo lo que cabe detrás de ese número: ideas, canciones, recuerdos, planes y muchas horas imaginando cómo hacerte sonreír.",
     poema: [
-      "Empezamos con un Snoopy y una promesa de acompañarte todos los días que pudiera, y aquí seguimos, muchos días después.",
-      "Gracias por darle clic a cada corazón, por leer cada poema, por dejarme decirte de mil formas distintas siempre lo mismo: que te amo, que pienso en ti, que quiero estar.",
-      "Esto no se termina aquí. Este es solo el primer capítulo de algo que planeo seguir construyendo contigo, un día a la vez."
+      "Empezamos con un Snoopy y una pequeña intención: dejarte algo bonito cada día.",
+      "Con el tiempo, esa intención se llenó de poemas, juegos, canciones, planes, recuerdos y palabras que a veces me costó encontrar, pero que siempre quise escribir con cariño.",
+      "No quiero que este recorrido se mida por cuántas tarjetas abriste, sino por la emoción que alguna consiguió dejarte. Y todavía quedan páginas por descubrir."
     ],
-    detalle: "Gracias por estos 296 días. Esto lo hice completo, pensando solo en ti. Y todavía faltan 69 días para cerrar el año.",
-    buenasNoches: "Buenas noches, mi persona favorita. Fin del primer capítulo, no de la historia.",
+    detalle: "Gracias por acompañar este tramo. Si tuvieras que guardar una sola tarjeta de las primeras 296, ¿cuál elegirías y qué te hizo sentir? Me gustaría conocer tu recuerdo favorito de este primer capítulo.",
+    buenasNoches: "Buenas noches. Hoy no cierro una cuenta: celebro todo el cariño, la imaginación y la dedicación que fueron tomando forma en este pequeño universo. Mañana todavía nos espera otra historia.",
     notaImagen: "[PARA TI] tu foto favorita de los dos, para cerrar este primer tramo con algo especial.",
     notaCancion: "[PARA TI] la canción que sientas que representa esta etapa de ustedes."
   }
