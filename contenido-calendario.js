@@ -372,19 +372,20 @@ const CALENDARIO = [
 
   {
     dia: 21,
-    categoria: "Tormenta",
-    icono: "⛈️",
-    tono: "filosofica",
-    color: { principal: "#43225c", suave: "#cdb8e8", oscuro: "#0d0716" },
-    buenosDias: "Buenos días. Antes de revisar cualquier otra cosa en el teléfono, ya estaba escribiéndote esto. No todos los días son sol contigo, y aun así, hasta tus tormentas prefiero a la calma de otra persona.",
+    categoria: "Navidad",
+    icono: "🎄",
+    tono: "amor",
+    color: { principal: "#a83d59", suave: "#f2c9d2", oscuro: "#210b16" },
+    buenosDias: "Buenos días. Hoy el día tiene un brillo distinto: es Nochebuena. Ojalá puedas despertar con el corazón tranquilo, rodeada de cariño y con motivos sencillos para sonreír. Que nunca te falten razones para sentirte querida.",
     poema: [
-      "Prefiero discutir contigo y hacer las paces, que tener paz forzada con alguien más.",
-      "Porque hasta en tormenta, sigues siendo el lugar al que quiero volver."
+      "Que esta Navidad te abrace bonito, incluso en los momentos en que las palabras no alcancen.",
+      "Que la luz de diciembre te recuerde lo valiosa que eres y que los deseos más lindos también pueden empezar en los detalles pequeños.",
+      "Y si pudiera pedir algo esta noche, sería que la vida te regale mucha paz, salud, alegría y personas que te quieran de verdad."
     ],
-    detalle: "Gracias por pelear por esto también en los días difíciles.",
-    buenasNoches: "Hay noches que se sienten largas y noches que se sienten cortas, y esta, contigo en la cabeza, se sintió de las buenas. Buenas noches, después de la tormenta, todavía aquí.",
-    notaImagen: "[PARA TI] a tu criterio.",
-    notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
+    detalle: "Un deseo para esta Nochebuena: que encuentres magia en lo sencillo y que el próximo año llegue cargado de momentos que merezcan quedarse en la memoria.",
+    buenasNoches: "Feliz Nochebuena. Que descanses con el corazón llenito, que la noche te trate con dulzura y que mañana tengas todavía más razones para sonreír. Que nunca se apague esa luz tan tuya. 🎄",
+    notaImagen: "[FECHA ESPECIAL] Navidad: luces cálidas, árbol y una atmósfera acogedora.",
+    notaCancion: "[MÚSICA] Una canción navideña cálida."
   },
 
   {
@@ -509,19 +510,20 @@ const CALENDARIO = [
 
   {
     dia: 29,
-    categoria: "Deadpool",
-    icono: "🩹",
+    categoria: "Un nuevo comienzo",
+    icono: "✨",
     tono: "amor",
-    color: { principal: "#c81d4a", suave: "#f7c0d0", oscuro: "#1a0308" },
-    buenosDias: "Buenos días. Hoy toca algo para reírnos sin culpa, de esas películas que no se toman en serio a propósito.",
+    color: { principal: "#c18a42", suave: "#f6e2b8", oscuro: "#211507" },
+    buenosDias: "Buenos días. Hoy empieza un año nuevo, y con él llegan otras páginas en blanco, oportunidades inesperadas y motivos para volver a ilusionarnos. Ojalá este primero de enero te encuentre con esperanza y el corazón en calma.",
     poema: [
-      "Es sobre un antihéroe imperfecto que, en medio de tanto chiste, tiene una historia de amor bastante sincera de fondo.",
-      "Se llama 'Deadpool'. Humor absurdo, corazón real."
+      "Que este año te acerque a todo eso que sueñas, incluso a lo que todavía no te atreves a decir en voz alta.",
+      "Que tengas fuerza para los días difíciles, tiempo para disfrutar los buenos y personas que hagan más bonito el camino.",
+      "No hace falta tener todo resuelto hoy; basta con empezar, paso a paso, y no dejar de creer en las cosas lindas que pueden venir."
     ],
-    detalle: "Ideal para un día que necesite reírse sin pensar mucho.",
-    buenasNoches: "Buenas noches, con ganas de reírnos juntos pronto.",
-    notaImagen: "[PARA TI] a tu criterio.",
-    notaCancion: "[PARA TI] automática, catálogo 'amor'."
+    detalle: "Un brindis por lo que viene, por lo aprendido y por todas esas pequeñas historias que todavía nos quedan por vivir.",
+    buenasNoches: "Que este primer día del año termine con una sonrisa y que los próximos meses te sorprendan para bien. Feliz Año Nuevo: que sea un año generoso contigo, lleno de salud, tranquilidad, amor y sueños cumplidos. ✨",
+    notaImagen: "[FECHA ESPECIAL] Amanecer de Año Nuevo, destellos dorados y esperanza.",
+    notaCancion: "[MÚSICA] Una canción luminosa para comenzar el año."
   },
 
   {
@@ -3439,19 +3441,20 @@ const CALENDARIO = [
 
   {
     dia: 201,
-    categoria: "Cerro de Guadalupe",
-    icono: "🗻",
+    categoria: "El cumpleaños de Valentina",
+    icono: "🎂",
     tono: "amor",
-    color: { principal: "#4fa66b", suave: "#c8ecd4", oscuro: "#0a2013" },
-    buenosDias: "Buenos días. Hoy quiero proponerte una alternativa menos conocida a Monserrate, con vistas igual de buenas.",
+    color: { principal: "#c45b91", suave: "#f5cde0", oscuro: "#260d1c" },
+    buenosDias: "¡Feliz cumpleaños, Valentina! 🥳 Hoy el calendario se detiene un poquito para celebrar que existes. Ojalá desde que abras los ojos encuentres motivos para sonreír y sientas lo especial que es este día.",
     poema: [
-      "El Cerro de Guadalupe queda un poco más lejos y menos gente lo visita, así que se siente más tranquilo, casi como si fuera solo nuestro.",
-      "La vista desde arriba compite perfectamente con la del cerro más famoso."
+      "Que la vida te regale caminos bonitos, sueños que se cumplan y valentía para perseguir los que todavía esperan por ti.",
+      "Que nunca te falten abrazos sinceros, personas que celebren tus logros y momentos que te hagan reír hasta que te duela la barriga.",
+      "Hoy no se trata solo de sumar un año, sino de celebrar todo lo que eres y todo lo maravilloso que todavía puedes llegar a ser."
     ],
-    detalle: "Un plan menos turístico, más para nosotros dos solos.",
-    buenasNoches: "Buenas noches, pensando en vistas tranquilas, lejos del ruido.",
-    notaImagen: "[PARA TI] a tu criterio.",
-    notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
+    detalle: "Deseo que este nuevo capítulo venga lleno de salud, tranquilidad, aventuras bonitas y muchas razones para sentirte orgullosa de ti. ¡Que te consientan muchísimo!",
+    buenasNoches: "Espero que hayas tenido un cumpleaños precioso, Valentina, de esos que se guardan con una sonrisa. Que lo bonito de hoy te acompañe durante todo el año y que cada deseo que pediste encuentre su camino. ¡Feliz vuelta al sol! 🎂",
+    notaImagen: "[FECHA ESPECIAL] Celebración de cumpleaños delicada y alegre, con pastel y velas.",
+    notaCancion: "[MÚSICA] Una canción alegre de cumpleaños."
   },
 
   {
@@ -5671,19 +5674,20 @@ const CALENDARIO = [
 
   {
     dia: 332,
-    categoria: "Una pregunta incómoda",
-    icono: "🖤",
-    tono: "filosofica",
-    color: { principal: "#3a1f5c", suave: "#c9b8e6", oscuro: "#0c0716" },
-    buenosDias: "Buenos días. Hoy toca una pregunta incómoda pero útil: ¿qué cosa pequeña podría hacer yo para hacerte sentir más querida cuando estés teniendo un día malo?",
+    categoria: "Cinco años de aquel encuentro",
+    icono: "🤍",
+    tono: "amor",
+    color: { principal: "#9a6b9f", suave: "#e7d3e9", oscuro: "#1b1020" },
+    buenosDias: "Buenos días. Hoy no es una fecha cualquiera: un 31 de octubre de hace cinco años nuestros caminos se cruzaron. Cinco años desde aquel día en que, sin saberlo, empezó un recuerdo que todavía merece ser celebrado.",
     poema: [
-      "Amar a alguien también es aprender su manual de emergencia, esas pequeñas cosas que ayudan cuando no hay soluciones grandes.",
-      "Quiero conocer el tuyo, no para arreglarte, sino para acompañarte mejor."
+      "A veces la vida escribe sus historias sin avisar: pone a dos personas en el mismo lugar y deja que el tiempo haga lo suyo.",
+      "Han pasado cinco años desde que nos conocimos, y hoy quiero guardar un momento para agradecer aquel encuentro, las conversaciones, las risas y todo lo que el tiempo ha ido dejando.",
+      "Qué bonito que una fecha pueda llevarnos de vuelta al comienzo y recordarnos que algunos encuentros, por sencillos que parezcan, terminan teniendo un lugar especial."
     ],
-    detalle: "Cada uno completa: 'Cuando estoy mal, no necesito que me arregles; me ayuda que…'",
-    buenasNoches: "Buenas noches. Gracias por enseñarme un poquito más sobre cómo cuidarte. Quiero aprender a quererte también en los días difíciles.",
-    notaImagen: "[PARA TI] dos notas escritas con formas de acompañarse.",
-    notaCancion: "[MÚSICA] Good News — Mac Miller."
+    detalle: "31 de octubre de 2022 — 31 de octubre de 2027. Cinco años desde que nos conocimos. Una fecha para mirar atrás con cariño y sonreír por la historia que comenzó aquel día.",
+    buenasNoches: "Que hoy quede guardado como un recuerdo bonito. Feliz aniversario de aquel día en que nos conocimos. Cinco años después, me sigue pareciendo especial que nuestros caminos se hayan cruzado. 🤍",
+    notaImagen: "[FECHA ESPECIAL] Recuerdo de un 31 de octubre, luces cálidas de otoño y dos caminos que se encuentran.",
+    notaCancion: "[MÚSICA] Una canción significativa para recordar aquel encuentro."
   },
 
   {
