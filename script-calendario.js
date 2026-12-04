@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  const CLAVE_PROGRESO = "sorpresa_calendario_progreso_v2";
+  const CLAVE_PROGRESO = "sorpresa_calendario_progreso_v3";
 
   /* -----------------------------------------------------------------
      0) VERIFICACIÓN DE SEGURIDAD
@@ -95,7 +95,7 @@
   // horaria configurada en cada teléfono o computador.
   const FECHA_INICIO = Date.UTC(2026, 11, 4); // 4 de diciembre de 2026 = Día 1
 
-  function diaActualDesbloqueado() {
+  function diaActualDesbloqueado(progreso) {
     const partes = new Intl.DateTimeFormat("en-CA", {
       timeZone: "America/Bogota",
       year: "numeric",
@@ -105,8 +105,20 @@
 
     const obtener = (tipo) => Number(partes.find((p) => p.type === tipo).value);
     const hoyBogota = Date.UTC(obtener("year"), obtener("month") - 1, obtener("day"));
-    const diasTranscurridos = Math.floor((hoyBogota - FECHA_INICIO) / 86400000) + 1;
-    return Math.max(1, Math.min(diasTranscurridos, TOTAL_DIAS));
+    const diasPorFecha = Math.floor((hoyBogota - FECHA_INICIO) / 86400000) + 1;
+
+    // Completar un día abre inmediatamente el siguiente, sin obligar a
+    // esperar hasta mañana. La fecha de Bogotá sigue abriendo los días
+    // que ya deberían estar disponibles aunque no se hayan completado.
+    const completados = new Set(
+      progreso && Array.isArray(progreso.completados) ? progreso.completados : []
+    );
+    let siguientePorCompletar = 1;
+    while (siguientePorCompletar <= TOTAL_DIAS && completados.has(siguientePorCompletar)) {
+      siguientePorCompletar++;
+    }
+
+    return Math.max(1, Math.min(Math.max(diasPorFecha, siguientePorCompletar), TOTAL_DIAS));
   }
 
   /* -----------------------------------------------------------------
