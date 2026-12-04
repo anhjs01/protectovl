@@ -588,7 +588,7 @@ const CALENDARIO = [
       "No hablo solo de oscuridad literal, hablo de esa seguridad de no necesitar ver para saber exactamente dónde está todo, cómo se siente todo.",
       "Contigo esa confianza ya la tengo, completa, sin ensayarla."
     ],
-    detalle: "Cuando quieras repetir esa clase de cercanía, aquí sigo, sin apuro. A veces basta una mirada en la penumbra para que los dos sepamos que la noche apenas está empezando. No ayuda que además recuerde esto: Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte.",
+    detalle: "Cuando quieras repetir esa clase de cercanía, aquí sigo, sin apuro. A veces basta una mirada en la penumbra para que los dos sepamos que la noche apenas está empezando. Todavía recuerdo aquella vez en que el videojuego quedó en pausa porque tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte. Hay recuerdos que vuelven con solo cerrar los ojos.",
     buenasNoches: "Buenas noches, a oscuras, pensando en formas de acercarme más la próxima vez.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -5190,7 +5190,7 @@ const CALENDARIO = [
       "Hay algo peligroso en acostumbrarse a la belleza de alguien, porque uno empieza a creer que verla todos los días la vuelve normal.",
       "Contigo me pasa al revés: mientras más te conozco, más detalles encuentro que me distraen."
     ],
-    detalle: "Mensaje sugerente: si algún día te arreglas frente al espejo, acuérdate de que hay alguien que podría quedarse mirándote mucho más tiempo del prudente. Hay fotos tuyas que me hacen detenerme un segundo más de la cuenta. Y sí, también guardo con cariño esos recuerdos que son solo nuestros. Y te confieso algo: Hay recuerdos que se quedan guardados con más detalle que cualquier partida: tu sonrisa, tu piel junto a la mía y ese momento en que decidimos cerrar la puerta al resto del mundo.",
+    detalle: "Mensaje sugerente: si algún día te arreglas frente al espejo, acuérdate de que hay alguien que podría quedarse mirándote mucho más tiempo del prudente. Hay fotos tuyas que me hacen detenerme un segundo más de la cuenta, y también guardo con cariño esos recuerdos que son solo nuestros. Todavía tengo muy presente tu sonrisa, tu piel junto a la mía y aquella sensación de que el resto del mundo podía esperar detrás de la puerta.",
     buenasNoches: "Buenas noches. Me quedo con una imagen tuya frente al espejo y esa sensación de querer acercarme solo para comprobar si de cerca eres todavía más bonita. Sí, probablemente lo eres.",
     notaImagen: "[PARA TI] espejo, luz tenue, perfume o detalle elegante; sin desnudez explícita.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -5343,7 +5343,7 @@ const CALENDARIO = [
       "Hay una distancia exacta que deja de sentirse cómoda cuando te deseo cerca: la suficiente para escucharte respirar, demasiado lejos para no querer acortarla.",
       "Y sí, me gusta imaginar ese momento más de lo que debería admitir a esta hora."
     ],
-    detalle: "Mensaje sugerente: cuando estemos juntos, quiero un rato sin teléfonos, sin ruido y con esa clase de cercanía que hace que las palabras empiecen a sobrar. Si te acercas así, voy a olvidar el discurso que tenía preparado. Mejor dicho: probablemente ni quiera recuperarlo. No ayuda que además recuerde esto: A veces vuelvo mentalmente a nuestros videos y fotografías, no por la imagen solamente, sino por todo lo que está detrás: la confianza, las risas y la complicidad.",
+    detalle: "Mensaje sugerente: cuando estemos juntos, quiero un rato sin teléfonos, sin ruido y con esa clase de cercanía que hace que las palabras empiecen a sobrar. Si te acercas así, voy a olvidar el discurso que tenía preparado; probablemente ni quiera recuperarlo. También me gusta volver a nuestros videos y fotografías, no solo por la imagen, sino por todo lo que guardan detrás: la confianza, las risas y esa complicidad que sigue siendo nuestra.",
     buenasNoches: "Buenas noches. Hoy me voy a dormir con una idea muy concreta: tú cerca, mi voz bajita y ninguna prisa por separarnos.",
     notaImagen: "[PARA TI] luz cálida, dos siluetas cercanas; sin desnudez explícita.",
     notaCancion: "[MÚSICA] Wicked Games — The Weeknd."
@@ -5479,7 +5479,7 @@ const CALENDARIO = [
       "No necesito que pase nada extraordinario para querer tenerte cerca.",
       "A veces el deseo empieza precisamente ahí: en saber que tenemos un espacio solo nuestro y que nadie nos está esperando."
     ],
-    detalle: "Mensaje sugerente: quiero una tarde de cercanía, besos, miradas largas y esa clase de silencio que solo aparece cuando ya no hace falta hablar tanto. Me gusta imaginar una tarde solo para nosotros, con la puerta cerrada, los teléfonos lejos y libertad para decidir qué nos apetece. Y por si fuera poco, Una partida contigo nunca fue solamente una partida. Siempre aparecía una mirada, una provocación o un beso que cambiaba por completo el plan.",
+    detalle: "Mensaje sugerente: quiero una tarde de cercanía, besos, miradas largas y esa clase de silencio que solo aparece cuando ya no hace falta hablar tanto. Me gusta imaginar una tarde solo para nosotros, con la puerta cerrada, los teléfonos lejos y libertad para decidir qué nos apetece. Todavía recuerdo que una partida contigo nunca fue solamente una partida: aparecía una mirada, una provocación o un beso y el plan cambiaba por completo.",
     buenasNoches: "Buenas noches. Hoy me quedo con ganas de esa puerta cerrada, de la luz baja y de tenerte suficientemente cerca como para olvidarme de mirar la hora.",
     notaImagen: "[PARA TI] puerta entreabierta y luz cálida; sugerente, no explícito.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
@@ -5547,7 +5547,7 @@ const CALENDARIO = [
       "Hay besos que son saludo y hay otros que hacen que uno olvide por unos segundos qué iba a decir.",
       "El mío contigo tiene una tendencia peligrosa a pertenecer a la segunda categoría."
     ],
-    detalle: "Mensaje sugerente: cuando nos veamos, no me reclames si me quedo un segundo de más cerca de ti. Ya estás avisada. Ese beso pendiente ya tiene demasiadas horas de espera. Cuando llegue, quiero que sea porque los dos lo estábamos deseando. Y te confieso algo: Me acuerdo de cómo se te veía la carita de noche. Yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo.",
+    detalle: "Mensaje sugerente: cuando nos veamos, no me reclames si me quedo un segundo de más cerca de ti. Ese beso pendiente ya tiene demasiadas horas de espera, pero quiero que llegue porque los dos lo estamos deseando. Y recuerdo cómo se te veía la carita de noche: yo podía tener mil cosas abiertas en el PC, pero ninguna conseguía competir contigo. Todavía me distrae pensar en esa mirada.",
     buenasNoches: "Buenas noches. Me voy a dormir con ese beso pendiente rondándome la cabeza. No sé cuándo nos veremos, pero ya sé exactamente dónde quiero que empiece.",
     notaImagen: "[PARA TI] labios y luz cálida, sin contenido explícito.",
     notaCancion: "[MÚSICA] Bellacoso — Residente & Bad Bunny."
@@ -5632,7 +5632,7 @@ const CALENDARIO = [
       "Quizá por eso me gusta tanto estar cerca de ti: porque no solo te veo; también te reconozco por detalles que nadie más podría explicar.",
       "Hay una clase de deseo que empieza mucho antes del contacto, en la anticipación de saber que esa persona está cerca."
     ],
-    detalle: "Mensaje sugerente: algún día ponte tu perfume favorito y acércate sin decirme nada. Quiero ver cuánto tardo en sonreír. Tu perfume se me queda en la memoria; a veces basta recordarlo para imaginarte entrando y acercándote a mí. No ayuda que además recuerde esto: Hay noches que se me repiten en la cabeza: la música bajita, el juego olvidado, tus besos y esa sensación de que no hacía falta estar en ningún otro lugar.",
+    detalle: "Mensaje sugerente: algún día ponte tu perfume favorito y acércate sin decirme nada. Quiero ver cuánto tardo en sonreír. Tu aroma se me queda en la memoria; a veces basta recordarlo para imaginarte entrando y acercándote a mí. Y vuelvo a una de esas noches de música bajita, el juego olvidado y tus besos, cuando parecía que no hacía falta estar en ningún otro lugar.",
     buenasNoches: "Buenas noches. Hoy me quedo pensando en esa mezcla de memoria y deseo que puede provocar un simple aroma. Tú tienes demasiados detalles capaces de distraerme.",
     notaImagen: "[PARA TI] frasco de perfume y luz cálida; elegante, no explícito.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -5769,7 +5769,7 @@ const CALENDARIO = [
       "Hay miradas que preguntan y miradas que responden.",
       "La tuya a veces me deja exactamente en ese punto donde una conversación podría seguir, pero ninguno tiene muchas ganas de usar palabras."
     ],
-    detalle: "Mensaje sugerente: cuando estemos juntos, quiero una de esas pausas largas en las que solo nos miramos y sonreímos antes de acercarnos. Hay miradas que son una invitación discreta. La tuya tiene la mala costumbre de hacerme olvidar cualquier plan. Y por si fuera poco, No te imaginas lo poco que rindo cuando me acuerdo de tus labios y de cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos.",
+    detalle: "Mensaje sugerente: cuando estemos juntos, quiero una de esas pausas largas en las que solo nos miramos y sonreímos antes de acercarnos. Hay miradas que son una invitación discreta. La tuya tiene la mala costumbre de hacerme olvidar cualquier plan. Todavía recuerdo tus labios y cómo una noche tranquila podía convertirse en uno de nuestros recuerdos favoritos; esa memoria sigue consiguiendo que sonría sin darme cuenta.",
     buenasNoches: "Buenas noches. Me voy a dormir pensando en esa mirada tuya que dura un segundo más de lo necesario. Sí, ese segundo me gusta demasiado.",
     notaImagen: "[PARA TI] dos personas mirándose con luz tenue; sugerente, sin desnudez.",
     notaCancion: "[MÚSICA] Wicked Games — The Weeknd."
@@ -5922,7 +5922,7 @@ const CALENDARIO = [
       "Hay deseos que no necesitan convertirse en una escena para sentirse intensos.",
       "A veces basta pensar en tu cuerpo cerca del mío, en tu mirada y en ese segundo antes de tocarnos, para que el resto del día cambie de temperatura."
     ],
-    detalle: "Mensaje sugerente: si hoy me dices 'ven', probablemente no necesites repetirlo dos veces. Si me dices «ven», quiero que sea para acercarme, besarte y descubrir juntos qué ganas tenemos ese día. Y te confieso algo: Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada.",
+    detalle: "Mensaje sugerente: si hoy me dices «ven», quiero que sea para acercarme, besarte y descubrir juntos qué ganas tenemos ese día. Aquel control terminó siendo casi una excusa: tú jugabas, yo me acercaba cada vez más y la partida fue perdiendo importancia hasta quedar completamente olvidada. Me gusta recordar que hasta una noche cualquiera podía sorprendernos así.",
     buenasNoches: "Buenas noches. Me voy a dormir con ganas de tenerte cerca, de esas ganas que no hacen ruido pero se quedan dando vueltas hasta que cierro los ojos.",
     notaImagen: "[PARA TI] silueta de pareja muy cercana, luz tenue, sin desnudez.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
@@ -6075,7 +6075,7 @@ const CALENDARIO = [
       "Me gusta tu cuerpo, sí, pero todavía más me gusta cómo se siente el deseo cuando está mezclado con confianza.",
       "Esa mezcla de querer acercarme y saber que puedo hacerlo despacio, sin convertir el momento en una carrera, me parece mucho más intensa."
     ],
-    detalle: "Mensaje sugerente: una noche con luz baja, música suave, besos largos y la libertad de parar cuando cualquiera quiera. La intimidad también es confianza. También me gusta volver a nuestros recuerdos privados: esas fotos y videos que nos sacan una sonrisa y nos recuerdan nuestra complicidad. No ayuda que además recuerde esto: Todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje. Yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado.",
+    detalle: "Mensaje sugerente: una noche con luz baja, música suave, besos largos y la libertad de parar cuando cualquiera quiera. La intimidad también es confianza. Me gusta volver a nuestros recuerdos privados, esas fotos y videos que nos sacan una sonrisa y nos recuerdan nuestra complicidad. Y todavía me acuerdo de esa mirada tuya que parecía decir más que cualquier mensaje; yo intentaba seguir con lo mío, pero tú ya me habías desconcentrado.",
     buenasNoches: "Buenas noches. Hoy me voy a dormir con ganas de verte y con esa imaginación peligrosa que aparece cuando uno quiere a alguien y además le atrae muchísimo.",
     notaImagen: "[PARA TI] ambiente íntimo con luz cálida y sombras; sin desnudez.",
     notaCancion: "[MÚSICA] Often — The Weeknd."
@@ -6228,7 +6228,7 @@ const CALENDARIO = [
       "Me gusta tu forma de ser, tu voz, tu risa y sí, también me encanta tu cuerpo y la manera en que me distraes cuando estás cerca.",
       "Después de tantos días, el deseo no desapareció entre las costumbres; aprendió a convivir con ellas y a hacerse más tranquilo, más seguro, más nuestro."
     ],
-    detalle: "Mensaje sugerente: mañana será el cierre del calendario, pero no pienso dejar que eso sea el cierre de las ganas de seguir conquistándote. Después de todo este recorrido, todavía me dan ganas de sorprenderte, provocarte una sonrisa y hacer que vuelvas a sentir mariposas… y algo más. Y por si fuera poco, Nuestras fotos y videos tienen ese peligro bonito: me hacen recordar no solo cómo nos veíamos, sino las ganas y la complicidad que había en cada instante.",
+    detalle: "Mensaje sugerente: mañana será el cierre del calendario, pero no el de las ganas de seguir conquistándote. Después de todo este recorrido, todavía quiero sorprenderte, provocarte una sonrisa y hacer que vuelvas a sentir mariposas… y algo más. Nuestras fotos y videos tienen ese peligro bonito: me recuerdan no solo cómo nos veíamos, sino la confianza y la complicidad que había en cada instante. Son recuerdos que quiero seguir cuidando entre nosotros.",
     buenasNoches: "Buenas noches. Mañana termina una lista de días, no las ganas de buscarte, abrazarte, besarte y seguir descubriendo todo lo que todavía me atrae de ti.",
     notaImagen: "[PARA TI] luz nocturna, dos copas o dos vasos, ambiente íntimo y elegante.",
     notaCancion: "[MÚSICA] Propuesta Indecente — Romeo Santos."
