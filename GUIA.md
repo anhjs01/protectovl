@@ -30,22 +30,18 @@ frecuencia. Los demás ya están listos y funcionando.
 
 ---
 
-## 2. Qué cambió en esta versión
+## 2. Qué contiene esta versión
 
-- El calendario pasó de 90 a **400 días** (le agregué contenido nuevo).
-- Mezclado entre los días dulces de siempre, ahora hay dos sabores
-  nuevos repartidos al azar mientras la va abriendo:
-  - **30 días "hot"**: sugerentes, con doble sentido, pensados para
-    dejar espacio a la imaginación (sin ser explícitos ni vulgares).
-  - **14 días "intensos"**: un estilo más crudo y directo, inspirado
-    en esa estética de poesía romántica oscura que me mostraste, pero
-    escrito completamente original por mí (ver el punto 3 sobre por
-    qué no usé poemas reales de autores).
-  - Quedan repartidos aproximadamente 1 de cada 4-5 días, nunca dos
-    "hot" seguidos, y los primeros 4 días siempre son los dulces
-    originales (para no arrancar con algo subido de tono de una).
-- Ahora **suena música de verdad**, no solo una lista de links. Se
-  explica en el punto 4.
+- El calendario tiene **400 días**, numerados de forma consecutiva del 1 al 400.
+- Cada tarjeta conserva sus tres momentos: **Buenos días → poema/mensaje principal → buenas noches**.
+- Los temas alternan entre planes de pareja, detalles para ella, libros y poesía, canciones, películas y series, recetas, bebidas, juegos, retos, recuerdos, reflexión y coqueteo.
+- La clasificación musical actual tiene tres tonos:
+  - **228 días de amor**: romanticismo, ternura, complicidad y planes compartidos.
+  - **97 días filosóficos**: reflexión, crecimiento, conversaciones y calma.
+  - **75 días HOT**: insinuación, deseo y recuerdos íntimos tratados con complicidad y respeto.
+- No existe una categoría separada de «intensos» en la lógica musical actual. La guía anterior describía una versión vieja y ya fue corregida.
+
+Los primeros 365 días siguen en `contenido-calendario.js`; la expansión del 366 al 400 está en `dias-extra-366-400.js`. Los números y el orden son importantes: no los cambies.
 
 ---
 
@@ -105,20 +101,13 @@ evitar). Por eso la música arranca:
 
 ### Las canciones que ya dejé cargadas
 
-Metí tus 4 links (uno por categoría) más 2 canciones que encontré
-reales en tu export de WhatsApp con ella (nada más busqué links de
-canciones en el chat, no leí el resto de la conversación):
-**"Hecha Pa' Mí" de Grupo Frontera** y **"Pero No Te Enamores" de
-Fuerza Regida**, ambas ya en la categoría `amor`. También agregué
-algunas canciones conocidas de The Weeknd para la categoría `hot`
-(supuse que tu playlist "the weeknd sexy playlist" iba por ahí) con
-sus IDs reales verificados.
+El catálogo actual contiene **134 canciones registradas**:
+- **82** en `amor`
+- **29** en `filosofica`
+- **15** en `hot`
+- **8** en `ambiente` (música de la portada)
 
-El resto son **sugerencias** (nombre de canción + artista) que
-pegan con cada categoría, pero les dejé el link vacío porque no los
-verifiqué uno por uno. El reproductor ignora automáticamente
-cualquier canción sin link, así que no rompen nada — simplemente no
-van a sonar hasta que les agregues el ID.
+Hay **44 días con una canción fija** mediante `cancionUrl`. En los demás, el reproductor elige una canción al azar según el tono del día. Por eso una canción puede volver a aparecer en otro día; la selección aleatoria no garantiza exclusividad.
 
 ### Cómo agregar más canciones
 
