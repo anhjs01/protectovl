@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  const CLAVE_PROGRESO = "sorpresa_calendario_progreso_v1";
+  const CLAVE_PROGRESO = "sorpresa_calendario_progreso_v2";
 
   /* -----------------------------------------------------------------
      0) VERIFICACIÓN DE SEGURIDAD
@@ -91,10 +91,22 @@
     }
   }
 
-  function diaActualDesbloqueado(progreso) {
-    if (progreso.completados.length === 0) return 1;
-    const maximo = Math.max(...progreso.completados);
-    return Math.min(maximo + 1, TOTAL_DIAS);
+  // El calendario usa siempre la fecha de Bogotá, sin importar la zona
+  // horaria configurada en cada teléfono o computador.
+  const FECHA_INICIO = Date.UTC(2026, 11, 4); // 4 de diciembre de 2026 = Día 1
+
+  function diaActualDesbloqueado() {
+    const partes = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Bogota",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(new Date());
+
+    const obtener = (tipo) => Number(partes.find((p) => p.type === tipo).value);
+    const hoyBogota = Date.UTC(obtener("year"), obtener("month") - 1, obtener("day"));
+    const diasTranscurridos = Math.floor((hoyBogota - FECHA_INICIO) / 86400000) + 1;
+    return Math.max(1, Math.min(diasTranscurridos, TOTAL_DIAS));
   }
 
   /* -----------------------------------------------------------------
@@ -119,7 +131,8 @@
     CALENDARIO.forEach((dia) => {
       const completado = progreso.completados.includes(dia.dia);
       const esActual = !completado && dia.dia === actual;
-      const bloqueado = !completado && !esActual;
+      // Los días pasados siguen disponibles; los futuros esperan su fecha.
+      const bloqueado = dia.dia > actual;
 
       const nodo = document.createElement("button");
       nodo.type = "button";
