@@ -53,10 +53,11 @@ poema con derechos de autor —así sea de una cuenta de Pinterest o
 Instagram— no está permitido, sin importar qué tan corto sea el
 fragmento.
 
-Lo que sí hice: escribí contenido **original**, propio, en ese mismo
-tono crudo e intenso que tienen esas cuentas (directo, un poco
-obsesivo, sin miedo a sonar fuerte). Son los 14 días "intensos" que
-mencioné arriba.
+Lo que sí hice: escribí contenido **original** para el calendario,
+con distintas intensidades y voces según el tema de cada día. La
+clasificación actual no tiene una categoría musical separada llamada
+«intensos»: los tonos que utiliza el reproductor son amor, filosófica
+y HOT.
 
 Si en algún momento quieres meter un poema real de un autor
 específico (por ejemplo de Neruda, Benedetti, Sabines, o de alguna
