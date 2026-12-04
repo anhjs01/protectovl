@@ -4814,7 +4814,7 @@ const CALENDARIO = [
       "No hablo de dinero. Hablo de apuestas más interesantes, de esas que se cobran en persona, con calma.",
       "Prepárate para perder, porque no pienso dejarte ganar fácil."
     ],
-    detalle: "Elige el juego. Yo elijo qué se apuesta. Elige el juego y yo preparo los premios. Eso sí: las reglas y los límites los ponemos entre los dos. Y por si fuera poco, Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti.",
+    detalle: "Elige el juego y yo preparo los premios. Eso sí: las apuestas serán divertidas y las reglas y los límites los ponemos entre los dos. Y me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. A ver si esta vez consigo concentrarme lo suficiente para ganar una partida.",
     buenasNoches: "Buenas noches, pensando en esa apuesta pendiente todavía sin cobrar.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -4845,10 +4845,10 @@ const CALENDARIO = [
     color: { principal: "#4f3fa8", suave: "#c9c2f2", oscuro: "#120a2b" },
     buenosDias: "Buenos días. Hoy me desperté antes de la alarma, y en ese ratito extra, sin planearlo, ya estaba pensando en ti. Hoy quiero que en algún momento mires el cielo, de día o de noche.",
     poema: [
-      "Me gusta pensar que, aunque estemos lejos, en algún momento del día miramos el mismo cielo.",
-      "Eso me hace sentir cerca, aunque no lo estemos físicamente."
+      "Aunque cada quien mire desde una ventana distinta, el cielo sigue siendo el mismo techo inmenso sobre los dos.",
+      "Me gusta esa idea: que por un instante podamos estar lejos y, aun así, compartir la misma luna, las mismas nubes o una estrella que aparece sin avisar."
     ],
-    detalle: "Si ves una estrella fugaz, ya sabes qué pedir (es broma, o no).",
+    detalle: "Si esta noche ves una estrella, pide un deseo. Yo pediría que algún día podamos mirar ese mismo cielo sentados uno al lado del otro, sin tener que imaginar la distancia.",
     buenasNoches: "El silencio de la casa a esta hora es distinto a cualquier otro momento del día, más íntimo, más real. Buenas noches, bajo el mismo cielo que yo.",
     notaImagen: "[PARA TI] una foto de un cielo estrellado.",
     notaCancion: "[PARA TI] algo soñador."
@@ -4862,10 +4862,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Hay una luz particular en las mañanas de esta semana, de esas que entran de lado y hacen que todo se vea un poco más honesto. Un clásico melancólico que invita a pensar bonito.",
     poema: [
-      "Tratando de descifrar las reglas del universo,",
-      "descubrí que tú eres mi única excepción."
+      "Hay canciones que no explican el universo, pero consiguen que una emoción parezca menos confusa.",
+      "Me gusta cuando una melodía acompaña lo que no sabemos ordenar todavía; no hace falta tener todas las respuestas para compartir un momento bonito."
     ],
-    detalle: "Gracias por ser esa compañía tan ligera y bonita.",
+    detalle: "Escucha el tema con calma y piensa en una cosa que te gustaría entender mejor, de ti o del mundo. Si quieres, después nos contamos nuestras teorías, aunque no lleguemos a ninguna conclusión.",
     buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte esto. Descansa rico, nos leemos mañana.",
     notaImagen: "[MÚSICA] Canción: The Scientist",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -4877,12 +4877,12 @@ const CALENDARIO = [
     icono: "🪻",
     tono: "filosofica",
     color: { principal: "#7d5fc2", suave: "#d9cdf5", oscuro: "#150c28" },
-    buenosDias: "Buenos días. Hay días que empiezan con prisa y días que empiezan despacio, y este es de los segundos, justo lo que necesitaba. mi violeta. Pequeña pero de las que más se notan.",
+    buenosDias: "Buenos días, mi violeta. Hay días que empiezan con prisa y otros que nos regalan un poquito de calma. Hoy quiero hablarte de esa belleza discreta que no necesita ocupar todo el espacio para hacerse notar.",
     poema: [
-      "La violeta es chiquita comparada con otras flores, pero nadie duda de lo bonita que es.",
-      "El tamaño nunca fue lo que hizo especial algo, tú eres prueba de eso."
+      "La violeta crece sin competir por ser la flor más alta; su color aparece como un secreto bonito entre las hojas.",
+      "Me recuerda que no hace falta llamar la atención para tener una presencia que se queda en la memoria."
     ],
-    detalle: "Significado de la violeta: modestia y lealtad.",
+    detalle: "La violeta suele asociarse con la modestia y la lealtad. Hoy que te recuerde que tu valor no depende de cuánto espacio ocupes ni de cuántas miradas recibas.",
     buenasNoches: "El teléfono ya está casi sin batería, pero antes de que se apague quería mandarte esto. Buenas noches, pequeña y grande a la vez.",
     notaImagen: "[PARA TI] una foto de violetas o flores moradas pequeñas.",
     notaCancion: "[PARA TI] algo delicado."
