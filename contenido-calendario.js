@@ -55,10 +55,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Hay días que empiezan con prisa y días que empiezan despacio, y este es de los segundos, justo lo que necesitaba. Música alegre para recordar que caminar juntos es lo mejor.",
     poema: [
-      "Contigo cualquier martes se siente como viernes,",
-      "cualquier lugar se vuelve casa."
+      "Contigo hasta el martes tiene algo de viernes,",
+      "y cualquier lugar aprende el idioma de la casa."
     ],
-    detalle: "Te mando un abrazo enorme con esta canción de fondo.",
+    detalle: "Pon esta canción cuando tengas un momento tranquilo. Imagínate un abrazo largo, de esos que no necesitan explicar nada y que, por un instante, hacen que el día pese menos.",
     buenasNoches: "El teléfono ya está casi sin batería, pero antes de que se apague quería mandarte esto. Que descanses plácidamente.",
     notaImagen: "[MÚSICA] Canción: Contigo",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -93,7 +93,7 @@ const CALENDARIO = [
       "Contigo no tengo que esforzarme para eso: ya eres la única persona que quiero en este plan."
     ],
     detalle: "Se llama 'Del Mar', de Ozuna.",
-    buenasNoches: "Hay una calma particular en las últimas horas del día que hace que todo se sienta más simple, más claro. Buenas noches, siendo, espero, tu única persona en este plan.",
+    buenasNoches: "Hay una calma particular en las últimas horas del día, cuando todo baja el volumen y el corazón entiende mejor lo que siente. Buenas noches; me gusta saber que nos elegimos con claridad, sin juegos ni medias tintas.",
     notaImagen: "[MÚSICA] Canción: Del Mar",
     notaCancion: "[PARA TI] canción real: 'Del Mar' - Ozuna."
   },
@@ -109,7 +109,7 @@ const CALENDARIO = [
       "Las cosas bonitas de nosotros se notan, pero lo que más valoro es lo que no se ve: la confianza, el respeto, las ganas de seguir intentando.",
       "Esos son los cimientos que de verdad importan."
     ],
-    detalle: "Gracias por ayudarme a construir cimientos fuertes, no solo cosas bonitas por fuera.",
+    detalle: "Cuando tengamos un rato, hagamos una lista de tres cosas que queremos cuidar siempre: una de cada uno y una que construyamos entre los dos. Lo importante no es que suene perfecto, sino que podamos cumplirlo.",
     buenasNoches: "El ruido del día por fin bajó de volumen, y en ese silencio es más fácil sentir las cosas con claridad. Buenas noches, sobre una base sólida, gracias a ti.",
     notaImagen: "[PARA TI] una foto de algún museo o arte que le guste.",
     notaCancion: "[PARA TI] algo elegante, ambiental."
@@ -138,7 +138,7 @@ const CALENDARIO = [
     icono: "🎀",
     tono: "amor",
     color: { principal: "#ff6fa8", suave: "#ffd7e6", oscuro: "#3a0f24" },
-    buenosDias: "Buenos días. El día recién empieza a tomar forma, y ya sé que una parte buena de él tiene que ver contigo. pequeña. Espero que hoy todo te trate tan bien como te mereces.",
+    buenosDias: "Buenos días. El día recién empieza a tomar forma, y ya sé que una parte buena de él tiene que ver contigo. Ojalá hoy todo te trate tan bien como te mereces, pequeña.",
     poema: [
       "Hay un tipo de calma que solo llega cuando pienso en ti: como si el día, por más enredado que esté, encontrara por fin dónde sentarse a descansar.",
       "Quiero seguir siendo tu lugar suave."
@@ -189,7 +189,7 @@ const CALENDARIO = [
     icono: "🌻",
     tono: "amor",
     color: { principal: "#f2b705", suave: "#fff0b3", oscuro: "#251c02" },
-    buenosDias: "Buenos días. Las primeras luces del día siempre me hacen pensar en empezar de cero, y hoy quise empezar pensando en ti. mi girasol. Que tu día empiece con la misma luz que tú le das al mío.",
+    buenosDias: "Buenos días, mi girasol. Las primeras luces del día siempre me hacen pensar en empezar de cero, y hoy quise empezar pensando en ti. Que tu día tenga un poquito de la luz que tú le regalas al mío.",
     poema: [
       "El girasol gira buscando la luz durante todo el día; yo hago lo mismo contigo, sin importar en qué dirección empiece la mañana.",
       "Eres la claridad que hace que todo lo demás se vea mejor."
@@ -211,7 +211,7 @@ const CALENDARIO = [
       "Un mensaje a tiempo, una llamada sin razón, un 'cómo estás' sincero: esos son los gestos que más me gustan de nosotros.",
       "Voy a seguir cuidando esos detalles."
     ],
-    detalle: "¿Cuál es un gesto pequeño tuyo que me haga sentir querido? Dime.",
+    detalle: "Hoy quiero fijarme en esos detalles tuyos que quizá haces sin pensarlo y que a mí me llegan más de lo que imaginas. Y también quiero encontrar uno nuevo para devolverte ese cariño.",
     buenasNoches: "El cansancio del día ya se siente en el cuerpo, pero pensar en ti siempre alivia un poco esa parte. Buenas noches, con un gesto pequeño más sumado al día.",
     notaImagen: "[PARA TI] un póster de alguna película pendiente.",
     notaCancion: "[PARA TI] otra banda sonora que le guste."
@@ -274,7 +274,7 @@ const CALENDARIO = [
     icono: "👗",
     tono: "amor",
     color: { principal: "#2f6d6b", suave: "#bfe3e0", oscuro: "#08191a" },
-    buenosDias: "Buenos días. Hay mañanas que se sienten como una hoja en blanco, y hoy decidí empezar la mía escribiéndote a ti. elegancia. Hoy va dedicado a esos días en que te arreglas y el mundo se detiene un segundo.",
+    buenosDias: "Buenos días. Hay mañanas que se sienten como una hoja en blanco, y hoy decidí empezar la mía escribiéndote a ti. Hoy quiero celebrar tu elegancia: esa forma de arreglarte y hacer que el mundo se detenga un segundo.",
     poema: [
       "Sé que te encantan los vestidos largos, esos que se sienten como una ocasión especial incluso en un día cualquiera.",
       "Ojalá pronto tengamos una excusa para que te pongas uno y yo solo pueda mirarte."
