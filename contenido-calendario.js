@@ -2425,10 +2425,10 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. Hoy quiero proponerte algo creativo y sin presión: una noche haciendo algo con las manos, sin buscar que quede perfecto.",
     poema: [
-      "Puede ser pintar algo simple, armar un scrapbook con fotos nuestras, o cualquier cosa que se nos ocurra en el momento.",
-      "Lo importante no es el resultado, es el rato entretenido haciéndolo juntos."
+      "Me imagino la mesa llena de papeles, recortes, colores y alguna idea que empezó siendo seria y terminó convertida en una risa.",
+      "No quiero que hagamos una obra maestra; quiero que nos quede algo imperfecto que, al verlo después, nos devuelva la tarde en que lo inventamos."
     ],
-    detalle: "Compremos materiales baratos y veamos qué sale, sin ninguna expectativa alta.",
+    detalle: "Plan de manualidades: un mini álbum, una tarjeta hecha a mano o un collage con recuerdos. Podemos usar lo que ya tengamos en casa y poner música de fondo. La única regla es disfrutar el proceso, no competir por quién tiene más talento.",
     buenasNoches: "Buenas noches, con ganas de crear algo torcido y bonito contigo.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'amor'."
@@ -2445,7 +2445,7 @@ const CALENDARIO = [
       "Hay una versión mía más atrevida que la de todos los días, que solo aparece contigo, sin que yo se lo pida.",
       "Hoy decidió despertarse antes de tiempo."
     ],
-    detalle: "No te sorprendas si hoy hablo distinto a lo normal. Me gusta cuando tu voz cambia un poquito al hablarme cerca. Esa segunda voz tuya tiene toda mi atención. Y por si fuera poco, Aquella noche el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte.",
+    detalle: "No te sorprendas si hoy hablo distinto a lo normal. Me gusta cuando tu voz baja un poquito al hablarme cerca; esa segunda voz tuya tiene toda mi atención. Y todavía recuerdo aquella noche en que el videojuego quedó en pausa por una razón bastante mejor: tú estabas demasiado cerca y yo tenía demasiadas ganas de besarte. Si volvemos a jugar, ya sabes que quizá me distraiga otra vez.",
     buenasNoches: "Buenas noches, con la segunda voz todavía despierta.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2459,10 +2459,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Hay una luz particular en las mañanas de esta semana, de esas que entran de lado y hacen que todo se vea un poco más honesto. Un tema acústico para empezar la semana con los sentimientos a flote.",
     poema: [
-      "Tus manos tienen la maña exacta de ordenar mi caos,",
-      "de ponerme a sonreír sin que me dé cuenta."
+      "Hay manos que no hacen magia y, sin embargo, consiguen que el mundo parezca menos desordenado.",
+      "Las tuyas tienen esa forma de acercarse a las mías que me devuelve al presente y me recuerda que a veces la ternura cabe en un gesto mínimo."
     ],
-    detalle: "Dedícale un momento a escuchar la instrumentación de este tema.",
+    detalle: "Escucha la instrumentación con calma y piensa en un gesto pequeño que te haya hecho sentir querida. Si te nace, cuéntamelo; quiero aprender cuáles son esas cosas que para ti significan mucho.",
     buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte esto. Que descanses rico, nos leemos mañana.",
     notaImagen: "[MÚSICA] Canción: Tú Sí Sabes Quererme",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -2479,7 +2479,7 @@ const CALENDARIO = [
       "Me gusta esa forma que tienes de responder cuando lees algo que no esperabas tan temprano en el día.",
       "Así que hoy no prometo comportarme, y tú tampoco tienes que hacerlo."
     ],
-    detalle: "Contéstame algo atrevido si te animas. Prometo no juzgar. Propongo un juego con una regla: cada reto se acepta solo si a los dos nos apetece. Lo demás lo pone la imaginación. Y te confieso algo: No sé cómo esperas que me concentre hoy si todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas.",
+    detalle: "Contéstame algo atrevido si te animas; prometo recibirlo con una sonrisa. Propongo un juego con una sola regla: cada reto se acepta únicamente si a los dos nos apetece, y cualquiera puede cambiar de idea. Lo demás lo pone la imaginación. Yo todavía recuerdo tus miradas, tus manos y esa forma tuya de acercarte como si supieras exactamente lo que provocabas. Me gusta esa tensión cuando es compartida.",
     buenasNoches: "Buenas noches, traviesa. Mañana seguimos jugando, sin reglas fijas.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -2527,10 +2527,10 @@ const CALENDARIO = [
     color: { principal: "#ffb7c5", suave: "#ffe9ee", oscuro: "#2a0f14" },
     buenosDias: "Buenos días. Todavía no termino el café y ya te estoy escribiendo, para que veas el orden de prioridades que manejo. delicadeza. Hoy va dedicado a lo bonito que dura poco pero se disfruta completo.",
     poema: [
-      "La flor de cerezo no dura mucho, y aun así la gente viaja solo para verla florecer.",
-      "Quiero aprender a disfrutar así cada momento contigo, sin esperar a que dure para siempre para valorarlo."
+      "La flor de cerezo no le pide al viento que la deje quedarse; florece, ofrece su belleza y nos recuerda que lo breve también puede ser inmenso.",
+      "Quiero aprender a mirar así nuestros momentos: no medirlos por cuánto duran, sino por la vida que alcanzan a dejar dentro."
     ],
-    detalle: "Significado de la flor de cerezo: belleza efímera y vivir el presente.",
+    detalle: "La flor de cerezo suele representar la belleza efímera y el valor del presente. Si hoy ves algo bonito que dure apenas un instante, guárdalo en la memoria; quizá después nos guste contarnos qué fue.",
     buenasNoches: "Hay una calma particular en las últimas horas del día que hace que todo se sienta más simple, más claro. Buenas noches, gracias por este momento, sea corto o largo.",
     notaImagen: "[PARA TI] una foto de flores de cerezo o de árboles floreciendo.",
     notaCancion: "[PARA TI] algo delicado, tipo piano suave."
@@ -2562,10 +2562,10 @@ const CALENDARIO = [
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
     buenosDias: "Buenos días. Hay algo reconfortante en empezar el día sabiendo exactamente a quién le voy a escribir primero. Hoy quiero hablarte de una canción que habla de lo que se construye con el tiempo, no de un solo momento.",
     poema: [
-      "Hay una canción de Andrés Cepeda que habla de un amor que se sostiene en la constancia, en elegir a alguien un día tras otro, no solo una vez.",
-      "Eso es justo lo que quiero seguir haciendo contigo."
+      "Hay cariños que se demuestran en los grandes momentos y otros que se reconocen en la suma de los días: una pregunta sincera, una promesa cumplida, una presencia que no necesita hacerse notar.",
+      "Me gusta la idea de elegirnos sin convertirlo en una obligación, con espacio para crecer y con ganas reales de seguir compartiendo el camino."
     ],
-    detalle: "Se llama 'Día Tras Día', de Andrés Cepeda. De esas baladas que suenan bien un domingo tranquilo. Yo elijo estar aquí día tras día, y también espero que tú sigas eligiendo estar aquí día tras día conmigo.",
+    detalle: "Se llama 'Día Tras Día', de Andrés Cepeda. Es una canción para escuchar con calma y pensar en esas pequeñas decisiones que hacen que un vínculo se sienta cuidado. No quiero pedirte una promesa; quiero que lo bonito siga naciendo de los dos.",
     buenasNoches: "El ruido del día por fin bajó de volumen, y en ese silencio es más fácil sentir las cosas con claridad. Buenas noches, un día más elegido, como siempre.",
     notaImagen: "[MÚSICA] Canción: Día Tras Día",
     notaCancion: "[PARA TI] canción real: 'Día Tras Día' - Andrés Cepeda."
