@@ -39,7 +39,7 @@ const CALENDARIO = [
     buenosDias: "Buenos días. Hay una luz particular en las mañanas de esta semana, de esas que entran de lado y hacen que todo se vea un poco más honesto. Hoy empieza algo que llevaba tiempo queriendo hacerte.",
     poema: [
       "Como ese amigo que nunca se cansa de estar cerca, quiero ser tu lugar seguro en los días buenos y también en los raros.",
-      "Este es el primero de 365 días pensados para ti."
+      "Este es el primero de 400 días pensados para ti."
     ],
     detalle: "Cada día vas a encontrar algo distinto, prometido.",
     buenasNoches: "El día ya se apagó casi del todo, y antes de cerrar los ojos quería dejarte esto. Buenas noches. Que descanses sabiendo que ya empezamos esto juntos.",
