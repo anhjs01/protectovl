@@ -189,7 +189,7 @@
 
   let diaAbierto = null;
   let pasoActual = 0;
-  const TOTAL_PASOS = 3;
+  const TOTAL_PASOS = 4;
 
   function abrirDia(numeroDia, origenEl) {
     diaAbierto = CALENDARIO.find((d) => d.dia === numeroDia);
@@ -264,6 +264,16 @@
       }
       elContenido.innerHTML = html;
       elDecoracion.textContent = "";
+    } else if (pasoActual === 2) {
+      const palabra = PALABRAS_DIA[d.dia - 1];
+      elTitulo.textContent = "Palabra del día";
+      elContenido.innerHTML =
+        '<article class="modal-palabra">' +
+          '<span class="modal-palabra__eyebrow">UNA PALABRA PARA GUARDAR</span>' +
+          '<h3 class="modal-palabra__termino">' + palabra.palabra + '</h3>' +
+          '<p class="modal-palabra__significado">' + palabra.significado + '</p>' +
+        '</article>';
+      elDecoracion.textContent = "✧";
     } else {
       elTitulo.textContent = "Buenas noches";
       elContenido.innerHTML = "<p>" + d.buenasNoches + "</p>";
