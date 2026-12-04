@@ -72,11 +72,11 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Anoche estuve pensando en una película que quiero ver contigo, de esas que dejan ganas de bailar en la sala sin razón.",
     poema: [
-      "Hay una película sobre dos personas persiguiendo sus sueños mientras intentan no perderse el uno al otro en el camino, con canciones que se quedan pegadas días después.",
-      "Se llama 'La La Land'. Tiene finales agridulces, de esos que se sienten reales."
+      "Hay sueños que nos llevan por caminos distintos y, aun así, dejan una canción sonando en la memoria de alguien. Esta historia me hace pensar en eso: en lo que nos inspira, en lo que elegimos y en las personas que dejan una huella incluso cuando la vida cambia de ritmo.",
+      "Se llama 'La La Land'. Quiero verla contigo, no para buscarle una moraleja, sino para compartir la música, las miradas y todo lo que nos haga sentir."
     ],
-    detalle: "Pongámosla un viernes, con algo rico para picar y las luces bajitas.",
-    buenasNoches: "Buenas noches, con ganas de ese plan de cine pendiente.",
+    detalle: "Hagamos una noche de cine sin afán: algo rico para picar, luces bajitas y permiso para cantar si alguna canción nos gana. Después podemos hablar de la escena que más se nos quedó.",
+    buenasNoches: "Buenas noches. Me gusta imaginar esa sala en penumbra, la película avanzando y nosotros encontrando pequeñas excusas para acercarnos.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
@@ -89,10 +89,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. Todavía no termino el café y ya te estoy escribiendo, para que veas el orden de prioridades que manejo. Hoy quiero hablarte de una canción sobre querer ser el único lugar al que alguien quiera volver.",
     poema: [
-      "Hay una canción de Ozuna que habla de querer ser esa persona especial, la única, para alguien que le gusta de verdad.",
-      "Contigo no tengo que esforzarme para eso: ya eres la única persona que quiero en este plan."
+      "Hay canciones que suenan como una promesa dicha bajito, como si alguien quisiera convertirse en ese lugar al que siempre da gusto volver. Esta tiene algo de mar: movimiento, calma y ganas de quedarse un rato más.",
+      "Cuando pienso en ti, no quiero ser una jaula ni una obligación; quiero ser una elección bonita, de esas que se renuevan porque todavía hacen bien."
     ],
-    detalle: "Se llama 'Del Mar', de Ozuna.",
+    detalle: "Se llama 'Del Mar', de Ozuna. Escúchala pensando en ese lugar, persona o instante al que volverías cuando necesitas sentirte en paz.",
     buenasNoches: "Hay una calma particular en las últimas horas del día, cuando todo baja el volumen y el corazón entiende mejor lo que siente. Buenas noches; me gusta saber que nos elegimos con claridad, sin juegos ni medias tintas.",
     notaImagen: "[MÚSICA] Canción: Del Mar",
     notaCancion: "[PARA TI] canción real: 'Del Mar' - Ozuna."
@@ -110,7 +110,7 @@ const CALENDARIO = [
       "Esos son los cimientos que de verdad importan."
     ],
     detalle: "Cuando tengamos un rato, hagamos una lista de tres cosas que queremos cuidar siempre: una de cada uno y una que construyamos entre los dos. Lo importante no es que suene perfecto, sino que podamos cumplirlo.",
-    buenasNoches: "El ruido del día por fin bajó de volumen, y en ese silencio es más fácil sentir las cosas con claridad. Buenas noches, sobre una base sólida, gracias a ti.",
+    buenasNoches: "El ruido del día por fin bajó de volumen. Ojalá esta noche también puedas soltar lo que pesa y descansar sobre algo firme: la certeza de que mereces vínculos donde haya respeto, cuidado y verdad. Buenas noches.",
     notaImagen: "[PARA TI] una foto de algún museo o arte que le guste.",
     notaCancion: "[PARA TI] algo elegante, ambiental."
   },
@@ -126,7 +126,7 @@ const CALENDARIO = [
       "No fue un sueño explícito, pero sí de esos que dejan una sensación clara al despertar: la certeza de tus manos en algún punto que ya no recuerdo bien.",
       "Hay cosas que se sienten más de lo que se logran contar, y esta mañana es una de esas."
     ],
-    detalle: "No te pregunto qué soñaste tú. Prefiero que me lo cuentes cuando quieras, despacio. Y si esta noche vuelve a aparecer ese recuerdo, no pienso quejarme; hay recuerdos tuyos que saben cómo desvelarme. Y te confieso algo: Todavía me acuerdo de aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte hasta que el juego dejó de importarnos.",
+    detalle: "No te voy a preguntar qué soñaste; prefiero que me lo cuentes cuando te nazca, quizá con esa sonrisa que ya me imagino. Yo todavía recuerdo aquella noche de Play: había un solo control, tú estabas jugando y yo encontraba cualquier excusa para acercarme, besarte y distraerte. En algún momento el juego quedó ahí, olvidado, porque los dos encontramos algo mucho más interesante que hacer. Si algún día repetimos la partida, no prometo dejarte terminarla.",
     buenasNoches: "Buenas noches. Ojalá el sueño de hoy tenga la decencia de continuar donde se quedó el de ayer.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -140,10 +140,10 @@ const CALENDARIO = [
     color: { principal: "#ff6fa8", suave: "#ffd7e6", oscuro: "#3a0f24" },
     buenosDias: "Buenos días. El día recién empieza a tomar forma, y ya sé que una parte buena de él tiene que ver contigo. Ojalá hoy todo te trate tan bien como te mereces, pequeña.",
     poema: [
-      "Hay un tipo de calma que solo llega cuando pienso en ti: como si el día, por más enredado que esté, encontrara por fin dónde sentarse a descansar.",
-      "Quiero seguir siendo tu lugar suave."
+      "Hay cariños que no hacen ruido: se parecen a una manta tibia, a una canción conocida o a alguien que nota que estás cansada sin obligarte a explicarlo.",
+      "Ojalá conmigo siempre encuentres un rincón donde puedas bajar la guardia y seguir siendo tú, incluso en tus días despeinados."
     ],
-    detalle: "Hoy es un día para lo tierno, lo simple, lo que no necesita esfuerzo.",
+    detalle: "Hoy te propongo algo pequeño: escoge una cosa que te dé ternura —una canción, un dibujo, un recuerdo o hasta un sticker absurdo— y guárdala para compartirla conmigo. Quiero conocer también esas pequeñas cosas que te alegran sin pedir permiso.",
     buenasNoches: "El día se cierra, como siempre, contigo como el último pensamiento antes de apagar la luz. Buenas noches, dulzura. Que sueñes bonito.",
     notaImagen: "[PARA TI] algo rosado, tierno, tipo Hello Kitty.",
     notaCancion: "[PARA TI] algo dulce, tipo pop suave."
@@ -157,11 +157,11 @@ const CALENDARIO = [
     color: { principal: "#a10e35", suave: "#f0aabd", oscuro: "#140208" },
     buenosDias: "Buenos días. Hoy quiero proponerte una película que da miedo de verdad, de esas donde uno termina abrazado sin darse cuenta cuándo pasó.",
     poema: [
-      "Es sobre una familia que sobrevive quedándose en silencio absoluto para no llamar la atención de algo peligroso, y la tensión no baja en ningún momento.",
-      "Se llama 'A Quiet Place'. Perfecta para verla pegados, con la excusa de que da miedo."
+      "En esta historia, hasta un suspiro puede cambiarlo todo. Una familia aprende a escucharse de otra manera cuando el silencio se vuelve cuestión de supervivencia; y entre tanto miedo, lo que más conmueve es cuánto se cuidan.",
+      "Se llama 'A Quiet Place'. Me gusta la idea de verla contigo y descubrir si terminamos pendientes de la película o de la mano del otro."
     ],
-    detalle: "Prepárate para agarrarme del brazo. O yo del tuyo, lo que sea más conveniente en el momento.",
-    buenasNoches: "Buenas noches, todavía con la adrenalina de una buena película de miedo.",
+    detalle: "Plan: habitación en penumbra, algo para picar y volumen suficiente para escuchar hasta el crujido más pequeño. Si te asustas, tienes permiso de acercarte; si me asusto yo, probablemente también lo aproveche.",
+    buenasNoches: "Buenas noches. Después de una película así, hasta el silencio de la habitación parece tener banda sonora. Ojalá descanses sin sobresaltos.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
@@ -174,10 +174,10 @@ const CALENDARIO = [
     color: { principal: "#3a1f5c", suave: "#c9b8e6", oscuro: "#0c0716" },
     buenosDias: "Buenos días. Hay un tipo de silencio en las mañanas tempranas que se presta perfecto para pensar con calma, y hoy lo usé para pensar en ti. Contigo aprendí que el amor también puede dar vértigo, y no me quejo.",
     poema: [
-      "Hay amores que se sienten como un paseo tranquilo, y hay otros que se sienten como el borde de algo alto, con ganas de saltar de todas formas.",
-      "El mío por ti es de los segundos, y elijo saltar cada vez."
+      "Hay encuentros que se parecen a asomarse a un paisaje inmenso: el corazón se acelera, el mundo parece más grande y uno entiende que no todo lo valioso viene acompañado de certezas.",
+      "Contigo aprendí que sentir profundo también puede ser una forma de valentía, siempre que podamos cuidarnos mientras nos descubrimos."
     ],
-    detalle: "Gracias por ser el tipo de vértigo que vale la pena sentir.",
+    detalle: "Piensa en una vez que algo te dio un poquito de miedo y aun así te hizo feliz. Si te apetece, cuéntamela; me gustan esas historias en las que se nota cómo has ido creciendo.",
     buenasNoches: "Hay noches en que uno se queda despierto de más, y esta es una de esas, por pensar en ti un rato extra. Buenas noches, todavía cayendo, sin querer detenerme.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
@@ -191,10 +191,10 @@ const CALENDARIO = [
     color: { principal: "#f2b705", suave: "#fff0b3", oscuro: "#251c02" },
     buenosDias: "Buenos días, mi girasol. Las primeras luces del día siempre me hacen pensar en empezar de cero, y hoy quise empezar pensando en ti. Que tu día tenga un poquito de la luz que tú le regalas al mío.",
     poema: [
-      "El girasol gira buscando la luz durante todo el día; yo hago lo mismo contigo, sin importar en qué dirección empiece la mañana.",
-      "Eres la claridad que hace que todo lo demás se vea mejor."
+      "El girasol no le exige al sol que se quede quieto; simplemente aprende a reconocer la luz y a seguirla a su manera.",
+      "Eso me gusta de ti: tienes brillo propio. Y si algún día el cielo se te nubla, no tienes que iluminarlo todo; también mereces que alguien te acompañe mientras vuelve la claridad."
     ],
-    detalle: "Significado del girasol: fidelidad y luz propia.",
+    detalle: "Si hoy ves un girasol, tómale una foto o guárdate un segundo para mirarlo. Me gustaría que este pequeño símbolo te recuerde que no tienes que demostrar nada para merecer cariño.",
     buenasNoches: "La cama todavía está fría, pero el pensamiento de ti ya la calentó un poco. Buenas noches. Descansa, mañana el sol vuelve a salir para los dos.",
     notaImagen: "[PARA TI] una foto de girasoles, o de un atardecer que te guste.",
     notaCancion: "[PARA TI] algo alegre, de esas que suben el ánimo."
@@ -208,8 +208,8 @@ const CALENDARIO = [
     color: { principal: "#c22b2b", suave: "#f3b3b3", oscuro: "#1a0505" },
     buenosDias: "Buenos días. Hay mañanas que parecen prometer algo bueno desde el primer minuto, y esta es una de esas. Hoy quiero hablar de los gestos pequeños, los que casi no se notan pero dicen mucho.",
     poema: [
-      "Un mensaje a tiempo, una llamada sin razón, un 'cómo estás' sincero: esos son los gestos que más me gustan de nosotros.",
-      "Voy a seguir cuidando esos detalles."
+      "A veces el cariño no llega con flores ni discursos; llega en un mensaje que aparece justo cuando hacía falta, en recordar cómo te gusta el café o en escuchar de verdad la respuesta a un '¿cómo estás?'.",
+      "Quiero aprender a quererte también en esos detalles invisibles que hacen que un día cualquiera se sienta acompañado."
     ],
     detalle: "Hoy quiero fijarme en esos detalles tuyos que quizá haces sin pensarlo y que a mí me llegan más de lo que imaginas. Y también quiero encontrar uno nuevo para devolverte ese cariño.",
     buenasNoches: "El cansancio del día ya se siente en el cuerpo, pero pensar en ti siempre alivia un poco esa parte. Buenas noches, con un gesto pequeño más sumado al día.",
@@ -225,8 +225,8 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. Todavía no me tomo el café completo y ya voy por la mitad de este mensaje. Letras crudas y sinceras para un día de reflexión y tranquilidad.",
     poema: [
-      "Que querernos no sea una promesa dicha por costumbre,",
-      "sino la calma de encontrarnos incluso cuando el mundo hace ruido."
+      "Hay voces que parecen abrir una ventana en mitad del ruido,",
+      "y palabras que, sin levantar la voz, encuentran dónde quedarse."
     ],
     detalle: "Cuando suene la canción, quédate con una frase que te guste. A veces una voz consigue decir con sencillez algo que uno llevaba tiempo sintiendo.",
     buenasNoches: "Hay un tipo de sueño que llega mejor cuando el último pensamiento del día fue bueno, y hoy lo fue, gracias a ti. Que tengas una noche sumamente tranquila.",
@@ -242,11 +242,11 @@ const CALENDARIO = [
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
     buenosDias: "Buenos días. Hoy va una recomendación para reírnos y suspirar un poco a la vez.",
     poema: [
-      "Es una comedia romántica sobre presentarle a la familia a la persona que uno ama, con toda la presión y la ternura que eso trae.",
-      "Se llama 'Crazy Rich Asians'. Fácil de ver, imposible no sonreír al final."
+      "A veces enamorarse también significa entrar, con nervios y curiosidad, en el mundo del otro: sus costumbres, su familia, sus rarezas y todo aquello que lo hizo ser quien es.",
+      "Por eso quiero proponerte 'Crazy Rich Asians': una historia divertida, brillante y con más corazón del que parece a primera vista."
     ],
-    detalle: "De esas para ver un domingo perezoso, sin pensar mucho.",
-    buenasNoches: "Buenas noches, con ganas de una tarde de domingo así, sin apuro.",
+    detalle: "Hagamos una tarde de película con algo rico para compartir. Después podemos jugar a inventar cómo sería presentar al otro en una reunión familiar: qué nos daría pena, qué nos haría reír y quién se ganaría primero a todo el mundo.",
+    buenasNoches: "Buenas noches. Me quedo con la idea de conocer cada vez más tu mundo, sin prisa y con curiosidad por todas esas historias que todavía no me has contado.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
@@ -259,10 +259,10 @@ const CALENDARIO = [
     color: { principal: "#d1163f", suave: "#f7bccb", oscuro: "#1c0409" },
     buenosDias: "Buenos días. Anoche pasé un rato calculando cuántos días exactos faltan para la próxima vez que estemos en el mismo cuarto.",
     poema: [
-      "No es una cifra pequeña, y aun así se siente más corta cada vez que pienso en lo que quiero hacer apenas cruces la puerta.",
-      "Nada elaborado. Solo cerca. Muy cerca, sin que nadie tenga prisa por moverse de ahí."
+      "No cuento los días para exigírselos al calendario; los cuento porque me hace ilusión imaginar el instante en que vuelvas a estar cerca.",
+      "Primero quiero ese abrazo que empieza despacio. Después, si los dos tenemos las mismas ganas, que el resto de la tarde vaya encontrando su propio ritmo."
     ],
-    detalle: "Guarda tiempo esa tarde. No planeo compartir tu atención con nada más. Y cuando por fin nos encontremos, quiero que ese abrazo dure lo suficiente para que se nos olvide todo lo demás. No ayuda que además recuerde esto: A veces intento concentrarme en lo que tengo delante, pero se me cruza el recuerdo de nuestras pieles tan cerca que termina ganándome la memoria.",
+    detalle: "Cuando llegue ese encuentro, quiero que tengamos tiempo de verdad: sin correr, sin pendientes y sin tener que mirar el reloj a cada rato. Todavía recuerdo lo fácil que era perder la concentración cuando nuestras pieles quedaban tan cerca. Hay recuerdos que no necesitan una fotografía para volver con todos sus detalles; basta con pensar en ti. Y lo bonito será descubrir qué nuevas memorias nos apetece crear, siempre juntos y porque ambos queremos.",
     buenasNoches: "Buenas noches. Un día menos, según mi cuenta poco confiable pero muy motivada.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -276,10 +276,10 @@ const CALENDARIO = [
     color: { principal: "#2f6d6b", suave: "#bfe3e0", oscuro: "#08191a" },
     buenosDias: "Buenos días. Hay mañanas que se sienten como una hoja en blanco, y hoy decidí empezar la mía escribiéndote a ti. Hoy quiero celebrar tu elegancia: esa forma de arreglarte y hacer que el mundo se detenga un segundo.",
     poema: [
-      "Sé que te encantan los vestidos largos, esos que se sienten como una ocasión especial incluso en un día cualquiera.",
-      "Ojalá pronto tengamos una excusa para que te pongas uno y yo solo pueda mirarte."
+      "Hay vestidos que parecen guardar una historia antes de que alguien los estrene: la tela acompaña el movimiento, la noche se vuelve ocasión y quien lo lleva camina distinto.",
+      "Me imagino una salida contigo, tú eligiendo ese vestido largo que tanto te gusta y yo intentando disimular que me dejaste sin palabras."
     ],
-    detalle: "Avísame cuando tengamos ese plan elegante pendiente, ya quiero verlo.",
+    detalle: "Hagamos una cita un poquito elegante: elige el vestido que te haga sentir más tú, buscamos un lugar bonito y dejamos que la noche nos sorprenda. No tiene que ser una ocasión importante; verte disfrutarla ya sería motivo suficiente.",
     buenasNoches: "Las últimas luces de la casa ya se apagaron, y en la oscuridad, como siempre, apareciste tú primero en mis pensamientos. Buenas noches, elegante hasta en sueños.",
     notaImagen: "[PARA TI] una foto suya arreglada, si tiene alguna que le guste.",
     notaCancion: "[PARA TI] algo elegante, tipo una balada especial."
@@ -293,10 +293,10 @@ const CALENDARIO = [
     color: { principal: "#ff6fa8", suave: "#ffd7e6", oscuro: "#3a0f24" },
     buenosDias: "Buenos días. El aire todavía huele a noche cuando empiezo a escribirte esto. Contigo he aprendido cosas que no sabía que me hacían falta aprender.",
     poema: [
-      "No hablo de cosas grandes, hablo de detalles: paciencia, calma, la forma correcta de escuchar.",
-      "Sigues siendo de mis mejores maestras, sin proponértelo."
+      "Hay personas que nos enseñan sin ponerse frente a un tablero: basta ver cómo atraviesan un día difícil, cómo se ríen de una tontería o cómo encuentran ternura donde otros pasan de largo.",
+      "De ti he aprendido cosas que no caben en una lista; algunas todavía las estoy entendiendo, y me gusta que conocerte siga siendo un camino abierto."
     ],
-    detalle: "Gracias por enseñarme sin intentarlo.",
+    detalle: "Hoy piensa en algo que hayas aprendido de alguien sin que esa persona supiera que te estaba enseñando. Si quieres, cuéntame qué fue; yo también tengo alguna lección tuya guardada.",
     buenasNoches: "Las estrellas, si es que se ven desde donde estás, tienen algo tuyo hoy, aunque suene un poco cursi decirlo así. Buenas noches, todavía aprendiendo de ti, con gusto.",
     notaImagen: "[PARA TI] otra foto tierna, tipo Hello Kitty.",
     notaCancion: "[PARA TI] algo dulce y liviano."
@@ -310,8 +310,8 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. El teléfono marcó la hora y, en automático, pensé en ti antes de pensar en cualquier pendiente del día. Melodías relajantes y letras profundas para un día tranquilo.",
     poema: [
-      "Dámelo todo, tus días buenos y tus días grises,",
-      "aquí estoy para compartirlo todo."
+      "No quiero que tengas que llegar siempre con una sonrisa,",
+      "también hay sitio para tus silencios, tus dudas y tus días nublados."
     ],
     detalle: "Una invitación a escuchar buena música y desconectarse un rato.",
     buenasNoches: "Hay una quietud distinta en las noches, de esas que invitan a pensar despacio en lo que de verdad importa. Cierra los ojos y descansa con tranquilidad.",
@@ -327,10 +327,10 @@ const CALENDARIO = [
     color: { principal: "#6b2142", suave: "#e3b8c9", oscuro: "#180509" },
     buenosDias: "Buenos días. Hoy quiero recomendarte algo distinto: humor negro con un final que se queda dando vueltas en la cabeza.",
     poema: [
-      "Es sobre una cena exclusiva que se va saliendo de control poco a poco, con crítica social escondida entre platos elegantes.",
-      "Se llama 'The Menu'. No es para todos los gustos, pero si te gusta lo incómodo bien hecho, esta es de esas."
+      "Hay mesas donde todos sonríen por educación y nadie se atreve a decir lo que realmente piensa. 'The Menu' juega con esa tensión hasta convertir cada plato en una pregunta incómoda.",
+      "Quiero verla contigo porque sospecho que tendremos teorías distintas, y me gusta más una película cuando después podemos discutirla entre risas y desacuerdos."
     ],
-    detalle: "Después de verla vamos a necesitar hablar un rato largo sobre el final.",
+    detalle: "Después de verla, cada uno elige el momento más absurdo, el más inquietante y el que le dejó pensando. Nada de buscar la respuesta correcta: quiero escuchar tu lectura de la historia.",
     buenasNoches: "Buenas noches, todavía procesando finales de película que incomodan bien.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
@@ -347,7 +347,7 @@ const CALENDARIO = [
       "Contigo cualquier momento ordinario se vuelve mágico,",
       "una razón más para sonreír."
     ],
-    detalle: "Ponla a sonar en tus audífonos ahora mismo.",
+    detalle: "Pequeño reto musical: escucha el tema y adivina qué emoción quiso dejarte primero. Después dime si acerté al elegirlo para este día o si tú le encontraste un sentido completamente distinto.",
     buenasNoches: "Hay noches donde el cansancio gana rápido, y aun así encontré energía para pensarte un rato más. Duerme rico, te pienso un montón.",
     notaImagen: "[MÚSICA] Canción: Contigo",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -361,10 +361,10 @@ const CALENDARIO = [
     color: { principal: "#a81f1f", suave: "#f0aeae", oscuro: "#160404" },
     buenosDias: "Buenos días. El café todavía está humeando cuando ya estoy pensando en qué decirte hoy. Hoy no es ninguna fecha especial, y aun así quería escribirte.",
     poema: [
-      "Los días comunes también merecen mensajes bonitos, no solo los aniversarios.",
-      "Este es uno de esos días comunes que quiero hacer especial solo por escribirte."
+      "No todos los días llegan vestidos de fiesta; algunos aparecen en camiseta, con sueño y una lista de cosas por hacer.",
+      "Pero incluso ahí puede esconderse algo extraordinario: una risa inesperada, una conversación que se alarga o saber que alguien pensó en ti sin necesitar una fecha en el calendario."
     ],
-    detalle: "Feliz día cualquiera, contigo en la cabeza.",
+    detalle: "Hoy no hay tarea ni celebración que cumplir. Si aparece un momento bonito, aunque sea pequeño, guárdalo. Me encantará que al final del día me cuentes cuál fue.",
     buenasNoches: "La luz de la lámpara es lo único encendido ya en este cuarto, y sigo aquí, pensando en cómo cerrar bien el día contigo en mente. Buenas noches, en un día cualquiera que terminó siendo bonito.",
     notaImagen: "[PARA TI] otra foto o póster de alguna película favorita.",
     notaCancion: "[PARA TI] otra banda sonora que le guste."
@@ -396,10 +396,10 @@ const CALENDARIO = [
     color: { principal: "#c9a267", suave: "#f2e0bd", oscuro: "#221805" },
     buenosDias: "Buenos días. El día apenas empieza a definirse, pero ya sé que una parte de él va a estar dedicada a pensar en ti. Hoy quiero hablarte de una canción sobre disfrutar la vida a pesar de lo difícil que a veces se pone.",
     poema: [
-      "Hay una canción de Marc Anthony que habla de bailar y disfrutar la vida incluso en los días grises, como una forma de resistencia alegre.",
-      "Contigo se me hace más fácil vivir así, disfrutando aunque el día no esté perfecto."
+      "Que la vida no espere a estar perfectamente ordenada para regalarnos una razón para bailar.",
+      "Hay días grises que no se pueden cambiar, pero a veces una canción, una mano extendida y un poquito de ritmo consiguen abrirles una ventana."
     ],
-    detalle: "Se llama 'Vivir Mi Vida', de Marc Anthony. Sube el volumen con esta.",
+    detalle: "Se llama 'Vivir Mi Vida', de Marc Anthony. Si te apetece, ponla un momento y baila aunque sea desde la silla. Me debes una versión juntos, sin coreografía y sin importar quién lleve el ritmo.",
     buenasNoches: "Hay una versión más honesta de mí que solo sale de noche, y esa versión también te quiere mucho. Buenas noches, agradecido de vivir mi vida contigo cerca.",
     cancionUrl: "https://www.youtube.com/watch?v=YXnjy5YlDwk",
     notaImagen: "[MÚSICA] Canción: Vivir Mi Vida",
@@ -417,7 +417,7 @@ const CALENDARIO = [
       "No es el tipo de música para fondo de oficina. Es de la que baja el volumen de todo lo demás y sube el de una sola persona en la cabeza.",
       "Esa playlist sigue privada. Por ahora."
     ],
-    detalle: "El día que la escuches conmigo vas a entender por qué tiene ese nombre. La última canción de esa lista queda reservada para cuando estemos tan cerca que ya no haga falta hablar. Y por si fuera poco, Hay fotos y videos nuestros que no necesito abrir para recordar; basta pensar en ellos para que vuelva esa sonrisa cómplice y se me caliente un poquito la imaginación.",
+    detalle: "El día que la escuches conmigo vas a entender por qué tiene ese nombre. La última canción queda reservada para cuando estemos tan cerca que ya no haga falta hablar. Y sí, hay fotos y videos nuestros que no necesito abrir para recordar: basta pensar en ellos para que vuelva esa sonrisa cómplice y se me alborote un poquito la imaginación. No hace falta contarle a nadie qué canción va después; algunas partes de la historia son solo nuestras.",
     buenasNoches: "Buenas noches. La lista sigue creciendo, para que lo sepas.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -431,11 +431,11 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. Hoy va una recomendación clásica, de esas que nunca pasan de moda.",
     poema: [
-      "Es la historia de dos personas que se equivocan constantemente al juzgarse, hasta que se dan cuenta de que estaban viendo mal desde el principio.",
-      "Se llama 'Orgullo y Prejuicio', la versión de 2005. Hay una escena bajo la lluvia que es prácticamente perfecta."
+      "A veces el orgullo habla primero y el corazón tarda un poco más en encontrar las palabras. Esta historia me gusta porque recuerda que conocer de verdad a alguien exige mirar más allá de la primera impresión, incluso cuando uno cree tener toda la razón.",
+      "Se llama 'Orgullo y Prejuicio', en la versión de 2005. Y sí, esa escena bajo la lluvia merece quedarse un rato en la memoria."
     ],
-    detalle: "Ten pañuelos cerca, aunque sea comedia romántica también emociona.",
-    buenasNoches: "Buenas noches, con la escena de la lluvia todavía en la cabeza.",
+    detalle: "Plan de película: algo caliente para tomar, una manta y tiempo para dejar que la historia respire. Después dime qué gesto te pareció más romántico: a veces lo que alguien no se atreve a decir también cuenta una historia.",
+    buenasNoches: "Buenas noches. Que hoy no te falten palabras bonitas, ni personas capaces de demostrar lo que sienten con hechos.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'amor'."
   },
@@ -448,10 +448,10 @@ const CALENDARIO = [
     color: { principal: "#4a1830", suave: "#d9a7bd", oscuro: "#120206" },
     buenosDias: "Buenos días. El cielo todavía tiene ese color raro de las mañanas que no se deciden entre gris y celeste. Hay formas de querer que queman despacio, y la mía por ti es una de esas.",
     poema: [
-      "No fue un incendio rápido, fue una brasa que se quedó ahí, calentando todo poco a poco hasta que ya no hubo forma de apagarla.",
-      "Y honestamente, ya ni quiero que se apague."
+      "Hay fuegos que deslumbran un instante y se van; otros son brasas que sobreviven a la madrugada, pequeñas pero tercas, cuidando el calor cuando todo alrededor se enfría.",
+      "Así entiendo el cariño que vale la pena: no como una llamarada que consume, sino como una luz que se aprende a cuidar entre dos."
     ],
-    detalle: "Sigues siendo el fuego más constante que he tenido.",
+    detalle: "Si tuvieras que elegir una imagen para describir un cariño que permanece, ¿sería una fogata, una vela, una ventana encendida o algo distinto? Me gustaría conocer la tuya.",
     buenasNoches: "El día se despide con la misma certeza de siempre: que quiero que mañana empiece igual, pensando en ti primero. Buenas noches, con la brasa todavía encendida.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
@@ -465,8 +465,8 @@ const CALENDARIO = [
     color: { principal: "#a81f1f", suave: "#f0aeae", oscuro: "#160404" },
     buenosDias: "Buenos días. Hay un tipo de calma particular en escribir esto antes de que el celular empiece a sonar con todo lo demás. Hay días en que las palabras no alcanzan para explicar lo que siento, y hoy es uno de esos.",
     poema: [
-      "A veces quiero decir tanto que termino sin decir nada, y espero que igual se sienta.",
-      "Lo que no logro poner en palabras, espero que lo sientas en la intención."
+      "Hay sentimientos que llegan a la orilla de los labios y se quedan ahí, enormes, sin encontrar todavía la forma de salir.",
+      "Si alguna vez me faltan palabras, ojalá mis actos sepan hablar con paciencia; y si tampoco alcanzan, quiero seguir aprendiendo a escucharte y a decirlo mejor."
     ],
     detalle: "Si algún día no encuentro las palabras correctas, ten paciencia, sigo intentando decírtelo bien.",
     buenasNoches: "Hay un silencio particular a esta hora que hace que las palabras pesen distinto, más sinceras. Buenas noches, con más sentido del que logré poner en palabras hoy.",
@@ -482,8 +482,8 @@ const CALENDARIO = [
     color: { principal: "#c98f9e", suave: "#f7d9e2", oscuro: "#26101a" },
     buenosDias: "Buenos días. El sol todavía no calienta del todo, pero algo aquí adentro ya empezó a hacerlo. Hoy quiero hablarte de una canción sobre todo lo que alguien estaría dispuesto a hacer con tal de que la otra persona sienta lo mucho que la quieren.",
     poema: [
-      "Hay una canción de Bob Dylan, muy conocida también en la versión de Adele, que habla de enfrentar tormentas, noches largas y lo que sea necesario con tal de que el otro sienta ese amor de verdad.",
-      "No hace falta que enfrente tormentas literales, pero sí quiero que sientas esto tan real como se puede sentir."
+      "Hay promesas que no necesitan convertirse en hazañas: a veces amar es quedarse a escuchar cuando el día fue difícil, acercar un abrigo o recordar que nadie debería atravesar todas sus tormentas en soledad.",
+      "Esta canción me recuerda que el cariño también se demuestra haciendo sentir a alguien acompañado, sin pedirle que deje de ser quien es."
     ],
     detalle: "Se llama 'Make You Feel My Love'. La versión de Adele es preciosa, la original es de Bob Dylan.",
     buenasNoches: "Hay algo tranquilizador en saber que, sin importar cómo estuvo el día, esto de escribirte de noche no cambia. Buenas noches, esperando que hayas sentido, aunque sea un poco, todo esto.",
@@ -499,10 +499,10 @@ const CALENDARIO = [
     color: { principal: "#3a6ea5", suave: "#c9dcf2", oscuro: "#081321" },
     buenosDias: "Buenos días. Hay mañanas silenciosas y mañanas ruidosas, y esta, por suerte, es de las tranquilas. Hoy pensé en todo lo que hemos crecido, cada uno por su lado y también juntos.",
     poema: [
-      "Me gusta la idea de que sigamos cambiando, y que ese cambio siga incluyéndonos a los dos.",
-      "Quiero seguir creciendo contigo cerca, no lejos."
+      "Ojalá nunca tengamos que quedarnos iguales para reconocernos. Que podamos cambiar de opinión, descubrir nuevas versiones de nosotros y aun así encontrar motivos para volver a mirarnos con curiosidad.",
+      "Crecer juntos no significa caminar al mismo paso todo el tiempo; significa aprender a esperarnos, acompañarnos y celebrar también el camino propio del otro."
     ],
-    detalle: "Gracias por crecer conmigo, aunque a veces duela un poco crecer.",
+    detalle: "Piensa en algo de ti que haya cambiado para bien y que hoy te gustaría celebrar. No tiene que ser enorme; a veces el crecimiento más valiente ocurre en silencio.",
     buenasNoches: "El silencio de la noche siempre hace que las cosas simples, como decir buenas noches, se sientan un poco más importantes. Buenas noches, un poco más grande que ayer, gracias a ti.",
     notaImagen: "[PARA TI] algo que la haga sentir fuerte y orgullosa.",
     notaCancion: "[PARA TI] algo con energía, empoderador."
@@ -534,10 +534,10 @@ const CALENDARIO = [
     color: { principal: "#6b8f9e", suave: "#c9e2ea", oscuro: "#0a1a20" },
     buenosDias: "Buenos días. El ruido de la calle todavía no arranca del todo, y en ese pequeño espacio de calma te escribo esto. Ritmo urbano para mantener presente a esa persona especial.",
     poema: [
-      "Aunque el día esté ocupado y lleno de tareas,",
-      "el pensamiento siempre se escapa hacia ti."
+      "Hay canciones que se vuelven una especie de nota escondida en el bolsillo: uno sigue con sus pendientes, cruza la ciudad, responde mensajes, y de pronto vuelve a sonar por dentro.",
+      "Me gusta pensar que alguna melodía puede acompañarte hoy y hacerte sentir, aunque sea por un instante, que estoy un poquito más cerca."
     ],
-    detalle: "Ponla en tus audífonos y disfrútala.",
+    detalle: "Escúchala de camino a algo o mientras haces una tarea sencilla. Si hay una frase que te atrapa, guárdala; quizá termine convirtiéndose en una de esas canciones que nos recuerdan una época.",
     buenasNoches: "Hay algo bonito en cerrar el día pensando en la misma persona con la que se abrió, y hoy fue así otra vez. Que descanses, te pienso un montón.",
     notaImagen: "[MÚSICA] Canción: Sigo Extrañándote",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
@@ -551,10 +551,10 @@ const CALENDARIO = [
     color: { principal: "#d1163f", suave: "#f7bccb", oscuro: "#1c0409" },
     buenosDias: "Buenos días. Anoche pensé una frase para mandarte hoy y la borré tres veces porque me pareció demasiado directa incluso para mí.",
     poema: [
-      "Al final decidí no editarla más: quiero saber si logro sacarte esa sonrisa que se te escapa cuando sabes exactamente lo que estoy pensando.",
-      "No prometo comportarme el resto del mensaje."
+      "Hay pensamientos que uno intenta escribir con cuidado y aun así se les nota la sonrisa traviesa.",
+      "El mío tiene tu mirada de por medio: esa forma tuya de quedarte observándome hasta que se me olvida lo que estaba haciendo."
     ],
-    detalle: "¿Funcionó? Contéstame con honestidad, no con cortesía. Tengo una versión de ese pensamiento que solo te diría al oído… y creo que te gustaría bastante. Y te confieso algo: Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti.",
+    detalle: "Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. Todavía me pregunto cuánto habría durado aquella partida si no me hubieras distraído así. Si te acuerdas, ya sabes qué clase de beso me debes; y si no, podemos refrescar la memoria cuando los dos queramos.",
     buenasNoches: "Buenas noches. La frase editada tres veces sigue guardada, por si la necesito mañana.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
@@ -602,10 +602,10 @@ const CALENDARIO = [
     color: { principal: "#3a1f5c", suave: "#c9b8e6", oscuro: "#0c0716" },
     buenosDias: "Buenos días. Hoy quiero recomendarte una película animada que parece simple y termina siendo devastadoramente bonita.",
     poema: [
-      "Es sobre dos personas conectadas de una forma que no logran explicar del todo, buscándose a través del tiempo sin saber si algún día van a encontrarse.",
-      "Se llama 'Your Name' (Kimi no Na wa). Prepárate para sentir cosas."
+      "Hay encuentros que parecen escritos en un idioma que todavía no sabemos leer: dos vidas que se rozan, se buscan y dejan señales incluso cuando la distancia intenta borrarlas.",
+      "Por eso quiero recomendarte 'Your Name' (Kimi no Na wa). Tiene esa belleza de las historias que te hacen mirar el cielo un momento después de terminar."
     ],
-    detalle: "Es japonesa, con subtítulos. Vale completamente la pena.",
+    detalle: "Es japonesa y vale la pena verla con subtítulos, sin estar revisando el teléfono. Si la vemos juntos, quiero que al final nos quedemos un ratito hablando de lo que nos hizo sentir, aunque no coincidamos en la interpretación.",
     buenasNoches: "Buenas noches, buscándote en el sentido bonito de la palabra.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'filosófica'."
@@ -619,10 +619,10 @@ const CALENDARIO = [
     color: { principal: "#9e8fc9", suave: "#e2d9f7", oscuro: "#160f26" },
     buenosDias: "Buenos días. El despertador sonó dos veces antes de que lograra levantarme, y en el medio, sin darme cuenta, ya estaba pensando en ti. Los acordes de bajo y las letras directas tienen un encanto único.",
     poema: [
-      "Quiero ser tu abrigo favorito y tu refugio nocturno,",
-      "el lugar al que siempre quieras volver."
+      "No quiero ser una puerta que se cierra detrás de ti, sino ese abrigo que eliges cuando afuera hace frío.",
+      "Que puedas ir a descubrir el mundo y volver a contarme lo que viste; que el cariño sea refugio, nunca frontera."
     ],
-    detalle: "Agrega esta canción a tus favoritas de la semana.",
+    detalle: "Si te gusta la canción, guárdala en tu lista. Y si algún día la escuchamos juntos, quiero que me digas qué parte te hizo pensar en alguien o en algún momento.",
     buenasNoches: "Las luces de la calle ya se encendieron hace rato, y aquí sigo, pensando en ti antes de dormir. Que tengas una noche muy placentera.",
     notaImagen: "[MÚSICA] Canción: I Wanna Be Yours",
     notaCancion: "[PARA TI] la música de este día se elige sola del catálogo (no verifiqué el artista original que traía este bloque, así que no lo mantuve como referencia)."
