@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091f">
+<meta name="description" content="¿Qué suena? Un reto musical de preguntas y respuestas de Proyecto VL.">
+<title>¿Qué suena? · Proyecto VL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#10091f;--panel:#211632;--paper:#fff8f1;--muted:#c6b8d4;--line:#ffffff24;--accent:#d6b3ff;--gold:#f1d29a;--good:#9fe0bd;--bad:#ff9dba}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#39234e 0,#10091f 60%);color:var(--paper);font-family:'Cormorant Garamond',serif;padding:20px}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.top{max-width:920px;margin:0 auto 42px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-family:system-ui,sans-serif}
+.brand{font-weight:800;letter-spacing:.12em;font-size:.85rem}.back{font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
+main{width:min(760px,100%);margin:0 auto}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font: .68rem system-ui,sans-serif;color:var(--accent);text-align:center}
+h1{text-align:center;font-size:clamp(3.3rem,10vw,6rem);line-height:.88;letter-spacing:-.06em;margin:16px 0}h1 span{color:var(--gold);font-style:italic}
+.intro{text-align:center;font-size:1.25rem;color:var(--muted);max-width:560px;margin:0 auto 28px;line-height:1.45}
+.music-game{position:relative;overflow:hidden;border:1px solid #d6b3ff40;border-radius:28px;padding:clamp(20px,5vw,38px);background:linear-gradient(145deg,#2b1b40ed,#171025f5);box-shadow:0 25px 80px #0005}
+.music-game:before{content:"✦";position:absolute;right:20px;top:5px;font-size:7rem;color:#d6b3ff0b;pointer-events:none}
+.game-head{display:flex;justify-content:space-between;align-items:center;gap:14px;position:relative}.mono{font: .65rem system-ui,sans-serif;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.game-head h2{font-size:1.5rem;margin:6px 0}.game-score{font: .68rem system-ui,sans-serif;color:var(--gold);text-align:right}
+.game-streak{display:flex;gap:8px;margin:22px 0 12px}.game-streak span{color:#ffffff25;font-size:1.2rem}.game-streak span.lit{color:var(--gold);text-shadow:0 0 18px #f1d29a80}
+.game-question{font-size:clamp(1.6rem,4vw,2.25rem);line-height:1.15;margin:20px 0 22px;position:relative}
+.game-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.game-option{border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-align:left;background:#ffffff08;color:var(--paper);font-size:1.12rem;transition:.2s}
+.game-option:hover:not(:disabled){border-color:var(--accent);background:#d6b3ff14;transform:translateY(-2px)}
+.game-option:disabled{cursor:default;opacity:.78}.game-option.correct{border-color:var(--good);background:#9fe0bd20;color:var(--good)}.game-option.wrong{border-color:var(--bad);background:#ff9dba18;color:var(--bad)}
+.game-feedback{min-height:54px;margin:20px 0 12px;color:var(--muted);font-size:1.15rem;line-height:1.4}
+.game-actions{display:flex;gap:10px;flex-wrap:wrap}.game-actions button{border-radius:999px;padding:12px 17px;border:1px solid var(--line);background:#ffffff0b;color:var(--paper);font: .7rem system-ui,sans-serif;letter-spacing:.06em}
+.game-actions button.primary{background:var(--accent);color:#211632;border-color:var(--accent);font-weight:800}.game-actions button:disabled{opacity:.35;cursor:not-allowed}
+.game-actions button:hover:not(:disabled){filter:brightness(1.1)}
+.is-correct{border-color:#9fe0bd90}.is-wrong{border-color:#ff9dba90}.streak-3,.streak-4,.streak-5{box-shadow:0 25px 90px #8b65b355}
+footer{max-width:920px;margin:32px auto 0;text-align:center;color:var(--muted);font: .65rem system-ui,sans-serif;letter-spacing:.1em}
+@media(max-width:560px){body{padding:14px}.top{margin-bottom:34px}.game-head{align-items:flex-start;flex-direction:column}.game-score{text-align:left}.game-options{grid-template-columns:1fr}.game-actions{display:grid;grid-template-columns:1fr}.game-actions button{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="calendario.html#juegos">PROYECTO VL ✦</a><a class="back" href="calendario.html#juegos">← VOLVER A LOS JUEGOS</a></header>
+<main>
+<p class="eyebrow">Pequeños mundos · Reto musical</p>
+<h1>¿QUÉ <span>SUENA?</span></h1>
+<p class="intro">Lee la pista, elige la respuesta y descubre un dato musical. Cada acierto suma puntos; las preguntas se mezclan para que puedas volver a jugar.</p>
+<section class="music-game" aria-label="Juego de preguntas musicales">
+ <div class="game-head"><div><div class="mono">RETO MUSICAL</div><h2>¿Cuánto conoces estas canciones?</h2></div><div class="game-score" id="game-score">PUNTOS 0 · RONDA 1</div></div>
+ <div class="game-streak" id="game-streak" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
+ <p class="game-question" id="game-question">Preparando la primera pregunta…</p>
+ <div class="game-options" id="game-options" role="group" aria-label="Respuestas posibles"></div>
+ <p class="game-feedback" id="game-feedback" role="status" aria-live="polite">Elige una respuesta para empezar a jugar.</p>
+ <div class="game-actions"><button class="primary" id="game-next" type="button">SIGUIENTE PREGUNTA →</button><button id="game-reset" type="button">REINICIAR JUEGO ↺</button></div>
+</section>
+</main>
+<footer>PROYECTO VL · JUEGA, DESCUBRE Y VUELVE A INTENTARLO</footer>
+<script>
+/* Pequeños Mundos: puntuación, feedback claro, rachas visuales y reinicio real. */
+(function(){
+ const data=[
+  {q:'¿Qué artista interpreta «Dilemma» junto a Kelly Rowland?',a:'Nelly',opts:['Nelly','Usher','Akon','Ne-Yo'],fact:'«Dilemma» fue un sencillo de Nelly con Kelly Rowland.'},
+  {q:'¿Quién canta «Love» en el catálogo del proyecto?',a:'Keyshia Cole',opts:['Keyshia Cole','Coco Jones','SZA','Alicia Keys'],fact:'«Love» está registrada en el catálogo bajo Keyshia Cole.'},
+  {q:'¿Qué artista aparece en «TWENTIES»?',a:'GIVĒON',opts:['GIVĒON','Brent Faiyaz','Shyheim','Busta Rhymes'],fact:'«TWENTIES» aparece en el catálogo de amor con GIVĒON.'},
+  {q:'¿Quién interpreta «Moment Of Your Life» junto a Coco Jones?',a:'Brent Faiyaz',opts:['Brent Faiyaz','Nelly','Aaron Taylor','Micro TDH'],fact:'El catálogo conserva la colaboración de Brent Faiyaz y Coco Jones.'},
+  {q:'¿Qué artista aparece en «I Think I Love You Again»?',a:'Aaron Taylor',opts:['Aaron Taylor','GIVĒON','Keyshia Cole','Shyheim'],fact:'El catálogo registra este tema a nombre de Aaron Taylor.'},
+  {q:'¿Con qué grupo aparece asociada «I Know What You Want»?',a:'Flipmode Squad',opts:['Flipmode Squad','Wu-Tang Clan','OutKast','The Roots'],fact:'El catálogo menciona a Flipmode Squad junto a Busta Rhymes y Mariah Carey.'}
+ ];
+ const root=document.querySelector('.music-game'),q=document.getElementById('game-question'),opts=document.getElementById('game-options'),feedback=document.getElementById('game-feedback'),scoreEl=document.getElementById('game-score'),next=document.getElementById('game-next'),reset=document.getElementById('game-reset'),streakEl=document.getElementById('game-streak');
+ if(!root||!q||!opts)return;
+ let round=0,score=0,streak=0,answered=false,current=null,used=[],ended=false;
+ function pick(){if(used.length===data.length)used=[];const remaining=data.map((_,i)=>i).filter(i=>!used.includes(i));const i=remaining[Math.floor(Math.random()*remaining.length)];used.push(i);return data[i]}
+ function updateScore(){scoreEl.textContent='PUNTOS '+score+' · RONDA '+(round+1);root.classList.remove('streak-2','streak-3','streak-4','streak-5');if(streak>=2)root.classList.add('streak-'+Math.min(streak,5));[...streakEl.children].forEach((s,i)=>s.classList.toggle('lit',i<Math.min(streak,3)))}
+ function render(){current=pick();answered=false;ended=false;q.textContent=current.q;opts.replaceChildren();const answers=[...current.opts].sort(()=>Math.random()-.5);answers.forEach(answer=>{const b=document.createElement('button');b.type='button';b.className='game-option';b.textContent=answer;b.addEventListener('click',()=>choose(b,answer));opts.appendChild(b)});feedback.textContent='Elige una respuesta. Cada acierto suma un punto.';next.disabled=true;next.textContent='SIGUIENTE PREGUNTA →';updateScore()}
+ function choose(button,answer){
+  if(answered||ended)return;answered=true;round++;const buttons=[...opts.querySelectorAll('button')];buttons.forEach(b=>{b.disabled=true;if(b.textContent===current.a)b.classList.add('correct')});
+  root.classList.remove('is-correct','is-wrong','celebrate');
+  if(answer===current.a){score++;streak++;feedback.textContent='¡CORRECTO! ✨ '+current.fact;root.classList.add('is-correct','celebrate');void root.offsetWidth;root.classList.add('is-correct','celebrate');next.textContent='¡VAMOS CON OTRA! →'}
+  else{streak=0;button.classList.add('wrong');feedback.textContent='¡PERDISTE ESTA RONDA! La respuesta era '+current.a+'. '+current.fact;root.classList.add('is-wrong');next.textContent='INTENTAR OTRA VEZ →'}
+  updateScore();next.disabled=false;
+ }
+ next.addEventListener('click',()=>{if(!answered){feedback.textContent='Primero elige una respuesta para esta pregunta.';return}render()});
+ reset.addEventListener('click',()=>{round=0;score=0;streak=0;used=[];answered=false;ended=false;root.classList.remove('is-correct','is-wrong','celebrate','streak-2','streak-3','streak-4','streak-5');feedback.textContent='Juego reiniciado. ¡Nueva partida, nueva oportunidad!';render()});
+
+ render();
+})();
+</script>
+</body></html>
