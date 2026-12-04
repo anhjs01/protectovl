@@ -309,6 +309,16 @@
   }
 
   function cerrarModal() {
+    // Si ya llegó a la última pantalla, cerrar con la X también cuenta
+    // como terminar el día. Evita que el progreso dependa de un único botón.
+    if (diaAbierto && pasoActual === TOTAL_PASOS - 1) {
+      const progreso = leerProgreso();
+      if (!progreso.completados.includes(diaAbierto.dia)) {
+        progreso.completados.push(diaAbierto.dia);
+        guardarProgreso(progreso);
+        renderGrid();
+      }
+    }
     overlay.classList.remove("is-open");
     overlay.setAttribute("aria-hidden", "true");
   }
