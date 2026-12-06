@@ -213,3 +213,6 @@ button{font:inherit}
   margin:0!important;color:var(--ink-1)!important;
   font-size:clamp(1.08rem,3vw,1.25rem)!important;line-height:1.72!important;
 }
+
+/* Accesos de cámara y conversación dentro de Pequeños mundos */
+.juego-card--momentos{background:linear-gradient(145deg,rgba(130,91,158,.38),rgba(31,18,48,.72))}.juego-card--chat{background:linear-gradient(145deg,rgba(151,91,126,.34),rgba(42,20,48,.72))}
