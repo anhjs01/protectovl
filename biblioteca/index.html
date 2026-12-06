@@ -161,7 +161,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    }
    delete original.image;delete original.image_path;
    const noteType=collection==='notes'?(item?.type==='image'||!!item?.image?'capture':'text'):collection==='highlights'?'highlight':collection==='drawings'?'drawing':collection==='bookmarks'?'bookmark':(item?.type==='capture'?'capture':item?.type==='text'?'text':item?.type==='highlight'?'highlight':'drawing');
-   rows.push({id:collection+':'+originalId,space_id:SPACE_ID,user_id:cloudUser.id,book_id:String(book.id),page:Number(item?.page)||null,note_type:noteType,body:item?.text||item?.quote||null,image_path:imagePath,crop:item?.crop||null,annotation:{collection,originalId,data:original},created_at:item?.createdAt?new Date(item.createdAt).toISOString():new Date().toISOString(),updated_at:new Date().toISOString()});
+   rows.push({id:cloudUser.id+':'+collection+':'+originalId,space_id:SPACE_ID,user_id:cloudUser.id,book_id:String(book.id),page:Number(item?.page)||null,note_type:noteType,body:item?.text||item?.quote||null,image_path:imagePath,crop:item?.crop||null,annotation:{collection,originalId,data:original},created_at:item?.createdAt?new Date(item.createdAt).toISOString():new Date().toISOString(),updated_at:new Date().toISOString()});
   }
   const {data:existing,error:existingError}=await cloud.from('book_notes').select('id').eq('space_id',SPACE_ID).eq('book_id',String(book.id)).eq('user_id',cloudUser.id);
   if(existingError)throw existingError;
