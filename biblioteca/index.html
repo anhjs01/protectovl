@@ -229,7 +229,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    if(row.file_path){pdfUrl='';}
    if(row.cover_path){const signed=await cloud.storage.from(BUCKET).createSignedUrl(row.cover_path,604800);if(!signed.error)coverUrlRemote=signed.data.signedUrl;}
    const meta=row.metadata||{},progress=progressByBook.get(String(row.id))||meta.readerProgressByUser?.[cloudUser.id]||{};
-   const annotations=notesByBook.get(String(row.id))||{notes:[],highlights:[],drawings:[],readerAnnotations:[],bookmarks:[]};annotations.bookmarks=[...new Set(annotations.bookmarks.filter(Number.isFinite))].sort((a,b)=>a-b);
+   const annotations=notesByBook.get(String(row.id))||{notes:[],highlights:[],drawings:[],readerAnnotations:[],bookmarks:[]};['notes','highlights','drawings','readerAnnotations','bookmarks'].forEach(key=>{if(!annotations[key].length&&Array.isArray(meta[key]))annotations[key]=meta[key];});annotations.bookmarks=[...new Set(annotations.bookmarks.map(v=>Number(v?.page??v)).filter(Number.isFinite))].sort((a,b)=>a-b);
    result.push({...meta,...annotations,id:row.id,title:row.title,author:row.author||'',description:row.description||'',genre:meta.genre||'Otros',createdAt:meta.createdAt||new Date(row.created_at).getTime(),totalPages:row.total_pages||null,progressPage:progress.progressPage??row.progress_page??0,lastReadPage:progress.lastReadPage??row.last_read_page??null,lastReadAt:progress.lastReadAt??(row.last_read_at?new Date(row.last_read_at).getTime():null),readingStatus:progress.readingStatus||row.reading_status||'pending',startedAt:progress.startedAt||row.started_at||null,finishedAt:progress.finishedAt||row.finished_at||null,rating:progress.rating??row.rating??null,file_path:row.file_path,cover_path:row.cover_path,file_size:row.file_size,pdfUrl,coverUrlRemote,remoteSynced:true,cloudFilePath:row.file_path,cloudCoverPath:row.cover_path});
   }
   cloudBooks=result;return result;
@@ -240,14 +240,26 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    if(sessionError)throw sessionError;
    if(!session){cloudReady=false;cloudStatus('No hay sesión activa. Inicia sesión para sincronizar.',true);return;}
    cloudUser=session.user;
-   const {data:rows,error}=await cloud.from('books').select('id,updated_at,file_path,cover_path').eq('space_id',SPACE_ID);
+   const {data:rows,error}=await cloud.from('books').select('id,title,author,description,metadata,total_pages,updated_at,file_path,cover_path,file_size,created_at').eq('space_id',SPACE_ID);
    if(error)throw error;
    const remoteById=new Map((rows||[]).map(r=>[String(r.id),r]));
-   const localBooks=await all();
+   const localBooks=await all(),localById=new Map(localBooks.map(book=>[String(book.id),book]));
+   const hasLegacyData=meta=>['notes','highlights','drawings','readerAnnotations','bookmarks'].some(key=>Array.isArray(meta?.[key])&&meta[key].length);
    for(const book of localBooks){
     if(book.id==='vl-demo-pdf-001')continue;
     const remote=remoteById.get(String(book.id)),localStamp=Number(book.updatedAt||book.createdAt||0),remoteStamp=remote?.updated_at?new Date(remote.updated_at).getTime():0;
-    if(!remote||localStamp>remoteStamp){const paths=await pushBookToCloud(book);const lean=releaseLocalBookFiles(book,paths);await tx('readwrite',st=>st.put(lean));}else if(remote.file_path&&(book.pdf||book.pdfData||book.cover)){const lean=releaseLocalBookFiles(book,{file_path:remote.file_path,cover_path:remote.cover_path,cloudFilePath:remote.file_path,cloudCoverPath:remote.cover_path,remoteSynced:true});await tx('readwrite',st=>st.put(lean));}
+    if(remote&&hasLegacyData(remote.metadata)){
+     const legacy=remote.metadata||{},legacyProgress=legacy.readerProgressByUser?.[cloudUser.id]||{};
+     const migrationBook={...legacy,...book,id:String(book.id),title:book.title||remote.title,author:book.author??remote.author,description:book.description??remote.description,totalPages:book.totalPages||remote.total_pages,file_path:remote.file_path,cover_path:remote.cover_path,file_size:book.file_size||remote.file_size,notes:book.notes?.length?book.notes:(legacy.notes||[]),highlights:book.highlights?.length?book.highlights:(legacy.highlights||[]),drawings:book.drawings?.length?book.drawings:(legacy.drawings||[]),readerAnnotations:book.readerAnnotations?.length?book.readerAnnotations:(legacy.readerAnnotations||[]),bookmarks:book.bookmarks?.length?book.bookmarks:(legacy.bookmarks||[]),progressPage:book.progressPage??legacyProgress.progressPage??0,lastReadPage:book.lastReadPage??legacyProgress.lastReadPage??null,lastReadAt:book.lastReadAt??legacyProgress.lastReadAt??null,readingStatus:book.readingStatus||legacyProgress.readingStatus||'pending',startedAt:book.startedAt||legacyProgress.startedAt||null,finishedAt:book.finishedAt||legacyProgress.finishedAt||null,rating:book.rating??legacyProgress.rating??null};
+     const paths=await pushBookToCloud(migrationBook),lean=releaseLocalBookFiles(migrationBook,paths);await tx('readwrite',st=>st.put(lean));
+    }else if(!remote||localStamp>remoteStamp){const paths=await pushBookToCloud(book);const lean=releaseLocalBookFiles(book,paths);await tx('readwrite',st=>st.put(lean));}
+    else if(remote.file_path&&(book.pdf||book.pdfData||book.cover)){const lean=releaseLocalBookFiles(book,{file_path:remote.file_path,cover_path:remote.cover_path,cloudFilePath:remote.file_path,cloudCoverPath:remote.cover_path,remoteSynced:true});await tx('readwrite',st=>st.put(lean));}
+   }
+   for(const remote of rows||[]){
+    if(!hasLegacyData(remote.metadata)||localById.has(String(remote.id)))continue;
+    const legacy=remote.metadata||{},legacyProgress=legacy.readerProgressByUser?.[cloudUser.id]||{};
+    const migrationBook={...legacy,id:String(remote.id),title:remote.title,author:remote.author||'',description:remote.description||'',totalPages:remote.total_pages||null,file_path:remote.file_path,cover_path:remote.cover_path,file_size:remote.file_size,createdAt:legacy.createdAt||new Date(remote.created_at).getTime(),progressPage:legacyProgress.progressPage||0,lastReadPage:legacyProgress.lastReadPage||null,lastReadAt:legacyProgress.lastReadAt||null,readingStatus:legacyProgress.readingStatus||'pending',startedAt:legacyProgress.startedAt||null,finishedAt:legacyProgress.finishedAt||null,rating:legacyProgress.rating??null};
+    const paths=await pushBookToCloud(migrationBook),lean=releaseLocalBookFiles(migrationBook,paths);await tx('readwrite',st=>st.put(lean));
    }
    await loadCloudBooks();cloudReady=true;
    cloudStatus('Conectada · '+cloudBooks.length+' '+(cloudBooks.length===1?'libro':'libros')+' en la nube.');
