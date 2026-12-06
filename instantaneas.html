@@ -104,15 +104,23 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    const localItems=await readAll(),byId=new Map(localItems.map(x=>[String(x.id),x]));
    for(const row of (rows||[])){
      let item=byId.get(String(row.id));
+     const meta=row.metadata||{},isVideo=row.media_type==='video';
      if(item){
-       item.authorId=row.created_by||null;item.remoteSynced=true;item.remotePath=row.storage_path;item.caption=row.caption||item.caption||'';item.chatReady=!!row.chat_ready;
-       const meta=row.metadata||{};item.reactions=meta.reactions||item.reactions||{};item.comments=meta.comments||item.comments||[];item.remoteMetaStamp=JSON.stringify(metadataFor(item));
+       item.authorId=row.created_by||null;item.remoteSynced=true;item.remotePath=row.storage_path;item.caption=row.caption||item.caption||'';item.mediaType=row.media_type;item.chatReady=!!row.chat_ready;
+       item.reactions=meta.reactions||item.reactions||{};item.comments=meta.comments||item.comments||[];item.remoteMetaStamp=JSON.stringify(metadataFor(item));
+       const hasMedia=isVideo?(item.videoBlob instanceof Blob):(item.imageBlob instanceof Blob||(typeof item.image==='string'&&item.image.startsWith('data:')));
+       if(!hasMedia){
+         const {data:signed,error:signedError}=await client.storage.from(BUCKET).createSignedUrl(row.storage_path,3600);
+         if(signedError) throw signedError;
+         const response=await fetch(signed.signedUrl);if(!response.ok) throw new Error('No se pudo recuperar el archivo '+row.id+' del historial compartido.');
+         const blob=await response.blob();if(isVideo){item.videoBlob=blob;delete item.imageBlob}else{item.imageBlob=blob;delete item.videoBlob;delete item.image}
+       }
        await putLocal(item);continue;
      }
      const {data:signed,error:signedError}=await client.storage.from(BUCKET).createSignedUrl(row.storage_path,3600);
      if(signedError) throw signedError;
      const response=await fetch(signed.signedUrl);if(!response.ok) throw new Error('No se pudo descargar un archivo del historial compartido.');
-     const blob=await response.blob(),isVideo=row.media_type==='video',meta=row.metadata||{};
+     const blob=await response.blob();
      item={id:String(row.id),createdAt:new Date(row.created_at).getTime(),source:'camera',caption:row.caption||'',mediaType:row.media_type,authorId:row.created_by||null,remoteSynced:true,remotePath:row.storage_path,chatReady:!!row.chat_ready,reactions:meta.reactions||{},comments:meta.comments||[],remoteMetaStamp:JSON.stringify({reactions:meta.reactions||{},comments:meta.comments||[],chatReady:!!row.chat_ready})};
      if(isVideo)item.videoBlob=blob;else item.imageBlob=blob;
      await putLocal(item);
