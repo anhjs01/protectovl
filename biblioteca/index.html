@@ -165,7 +165,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   const result=[];
   for(const row of rows||[]){
    let pdfUrl='',coverUrlRemote='';
-   if(row.file_path){const signed=await cloud.storage.from(BUCKET).createSignedUrl(row.file_path,604800);if(signed.error)throw signed.error;pdfUrl=signed.data.signedUrl;}
+   if(row.file_path){pdfUrl='';}
    if(row.cover_path){const signed=await cloud.storage.from(BUCKET).createSignedUrl(row.cover_path,604800);if(!signed.error)coverUrlRemote=signed.data.signedUrl;}
    const meta=row.metadata||{},progress=meta.readerProgressByUser?.[cloudUser.id]||{};
    result.push({...meta,id:row.id,title:row.title,author:row.author||'',description:row.description||'',genre:meta.genre||'Otros',createdAt:meta.createdAt||new Date(row.created_at).getTime(),totalPages:row.total_pages||null,progressPage:progress.progressPage??row.progress_page??0,lastReadPage:progress.lastReadPage??row.last_read_page??null,lastReadAt:progress.lastReadAt??(row.last_read_at?new Date(row.last_read_at).getTime():null),readingStatus:progress.readingStatus||row.reading_status||'pending',startedAt:progress.startedAt||row.started_at||null,finishedAt:progress.finishedAt||row.finished_at||null,rating:progress.rating??row.rating??null,file_path:row.file_path,cover_path:row.cover_path,file_size:row.file_size,pdfUrl,coverUrlRemote,remoteSynced:true,cloudFilePath:row.file_path,cloudCoverPath:row.cover_path});
