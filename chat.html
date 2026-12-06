@@ -24,17 +24,17 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    for(const x of local.filter(v=>v.source==='chat'&&!v.remoteSynced)){
     const blob=fileFor(x);let path=null,mediaType=x.mediaType||null;
     if(blob){const ext=mediaType==='video'?(blob.type.includes('mp4')?'mp4':'webm'):(blob.type.includes('png')?'png':'jpg');path=space+'/'+user.id+'/'+x.id+'.'+ext;const {error}=await client.storage.from(bucket).upload(path,blob,{contentType:blob.type||'application/octet-stream',upsert:true});if(error)throw error;}
-    const {error}=await client.from('chat_messages').insert({id:String(x.id),space_id:space,sender_id:user.id,body:x.text||'',media_type:mediaType,storage_path:path,metadata:{trimStart:x.trimStart||0,trimEnd:x.trimEnd||0}});
+    const {error}=await client.from('chat_messages').insert({id:String(x.id),space_id:space,sender_id:user.id,body:x.text||'',attachment_type:mediaType,attachment_path:path,metadata:{trimStart:x.trimStart||0,trimEnd:x.trimEnd||0}});
     if(error&&error.code!=='23505')throw error;x.remoteSynced=true;x.authorId=user.id;await put(x);
    }
-   const {data:rows,error}=await client.from('chat_messages').select('id,sender_id,body,media_type,storage_path,metadata,created_at').eq('space_id',space).order('created_at',{ascending:true});
+   const {data:rows,error}=await client.from('chat_messages').select('id,sender_id,body,attachment_type,attachment_path,metadata,created_at').eq('space_id',space).order('created_at',{ascending:true});
    if(error)throw error;
    const current=await all(),map=new Map(current.map(x=>[String(x.id),x]));
    for(const row of rows||[]){
     if(map.has(String(row.id)))continue;
     let mediaBlob=null;
-    if(row.storage_path){const {data,error:signedError}=await client.storage.from(bucket).createSignedUrl(row.storage_path,3600);if(signedError)throw signedError;const response=await fetch(data.signedUrl);if(!response.ok)throw new Error('No se pudo descargar un adjunto del chat.');mediaBlob=await response.blob();}
-    const meta=row.metadata||{},item={id:String(row.id),source:'chat',createdAt:new Date(row.created_at).getTime(),text:row.body||'',mediaType:row.media_type||undefined,mediaBlob,trimStart:meta.trimStart||0,trimEnd:meta.trimEnd||0,remoteSynced:true,authorId:row.sender_id,reactions:{}};
+    if(row.attachment_path){const {data,error:signedError}=await client.storage.from(bucket).createSignedUrl(row.attachment_path,3600);if(signedError)throw signedError;const response=await fetch(data.signedUrl);if(!response.ok)throw new Error('No se pudo descargar un adjunto del chat.');mediaBlob=await response.blob();}
+    const meta=row.metadata||{},item={id:String(row.id),source:'chat',createdAt:new Date(row.created_at).getTime(),text:row.body||'',mediaType:row.attachment_type||undefined,mediaBlob,trimStart:meta.trimStart||0,trimEnd:meta.trimEnd||0,remoteSynced:true,authorId:row.sender_id,reactions:{}};
     await put(item);
    }
    if(typeof window.load==='function')window.load();
