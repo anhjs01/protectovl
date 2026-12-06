@@ -137,7 +137,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   metadata.readerProgressByUser[cloudUser.id]={progressPage:Number(book.progressPage)||0,lastReadPage:book.lastReadPage||null,lastReadAt:book.lastReadAt||null,readingStatus:book.readingStatus||'pending',startedAt:book.startedAt||null,finishedAt:book.finishedAt||null,rating:book.rating||null};
   const row={id:String(book.id),space_id:SPACE_ID,title:book.title,author:book.author||null,description:book.description||null,cover_path:coverPath,file_path:filePath,file_name:(book.title||'libro')+'.pdf',mime_type:'application/pdf',file_size:pdf?.size||book.file_size||null,total_pages:book.totalPages||null,progress_page:Number(book.progressPage)||0,last_read_page:book.lastReadPage||null,last_read_at:book.lastReadAt?new Date(book.lastReadAt).toISOString():null,reading_status:book.readingStatus||'pending',started_at:book.startedAt||null,finished_at:book.finishedAt||null,rating:book.rating||null,metadata,created_at:new Date(book.createdAt||Date.now()).toISOString(),updated_at:new Date().toISOString()};
   const {error}=await cloud.from('books').upsert(row,{onConflict:'id'});if(error)throw error;
-  return {file_path:filePath,cover_path:coverPath,cloudFilePath:filePath,cloudCoverPath:coverPath,remoteSynced:true,updatedAt:Date.now()};
+  return {file_path:filePath,cover_path:coverPath,cloudFilePath:filePath,cloudCoverPath:coverPath,remoteSynced:true,updatedAt:Date.parse(row.updated_at)};
  }
  async function loadCloudBooks(){
   if(!cloudUser)return [];
