@@ -196,10 +196,11 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   if(priorError)throw priorError;
   const metadata={...(prior?.metadata||{}),genre:book.genre||'Otros',createdAt:book.createdAt||Date.now()};
   delete metadata.bookmarks;delete metadata.notes;delete metadata.highlights;delete metadata.readerAnnotations;delete metadata.drawings;
-  metadata.readerProgressByUser=metadata.readerProgressByUser||{};
-  metadata.readerProgressByUser[cloudUser.id]={progressPage:Number(book.progressPage)||0,lastReadPage:book.lastReadPage||null,lastReadAt:book.lastReadAt||null,readingStatus:book.readingStatus||'pending',startedAt:book.startedAt||null,finishedAt:book.finishedAt||null,rating:book.rating||null};
-  const row={id:String(book.id),space_id:SPACE_ID,title:book.title,author:book.author||null,description:book.description||null,cover_path:coverPath,file_path:filePath,file_name:(book.title||'libro')+'.pdf',mime_type:'application/pdf',file_size:pdf?.size||book.file_size||null,total_pages:book.totalPages||null,progress_page:Number(book.progressPage)||0,last_read_page:book.lastReadPage||null,last_read_at:book.lastReadAt?new Date(book.lastReadAt).toISOString():null,reading_status:book.readingStatus||'pending',started_at:book.startedAt||null,finished_at:book.finishedAt||null,rating:book.rating||null,metadata,created_at:new Date(book.createdAt||Date.now()).toISOString(),updated_at:new Date().toISOString()};
+  const legacyProgress=prior?.metadata?.readerProgressByUser?.[cloudUser.id]||{};
+  const progressRow={space_id:SPACE_ID,book_id:String(book.id),user_id:cloudUser.id,progress_page:Number(book.progressPage??legacyProgress.progressPage)||0,last_read_page:book.lastReadPage??legacyProgress.lastReadPage??null,last_read_at:book.lastReadAt?new Date(book.lastReadAt).toISOString():(legacyProgress.lastReadAt?new Date(legacyProgress.lastReadAt).toISOString():null),reading_status:book.readingStatus||legacyProgress.readingStatus||'pending',started_at:book.startedAt||legacyProgress.startedAt||null,finished_at:book.finishedAt||legacyProgress.finishedAt||null,rating:book.rating??legacyProgress.rating??null,updated_at:new Date().toISOString()};
+  const row={id:String(book.id),space_id:SPACE_ID,title:book.title,author:book.author||null,description:book.description||null,cover_path:coverPath,file_path:filePath,file_name:(book.title||'libro')+'.pdf',mime_type:'application/pdf',file_size:pdf?.size||book.file_size||null,total_pages:book.totalPages||null,progress_page:0,last_read_page:null,last_read_at:null,reading_status:'pending',started_at:null,finished_at:null,rating:null,metadata,created_at:new Date(book.createdAt||Date.now()).toISOString(),updated_at:new Date().toISOString()};
   const {error}=await cloud.from('books').upsert(row,{onConflict:'id'});if(error)throw error;
+  const {error:progressError}=await cloud.from('book_reading_progress').upsert(progressRow,{onConflict:'user_id,book_id'});if(progressError)throw progressError;
   const cloudNotes=await syncBookNotes(book);
   const {data:pdfCheck,error:pdfCheckError}=await cloud.storage.from(BUCKET).createSignedUrl(filePath,60);if(pdfCheckError||!pdfCheck?.signedUrl)throw pdfCheckError||new Error('No se pudo verificar el PDF en Storage. Se conserva la copia local.');
   if(coverPath){const {data:coverCheck,error:coverCheckError}=await cloud.storage.from(BUCKET).createSignedUrl(coverPath,60);if(coverCheckError||!coverCheck?.signedUrl)throw coverCheckError||new Error('No se pudo verificar la portada en Storage. Se conserva la copia local.');}
@@ -209,6 +210,9 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   if(!cloudUser)return [];
   const {data:rows,error}=await cloud.from('books').select('*').eq('space_id',SPACE_ID).order('created_at',{ascending:false});
   if(error)throw error;
+  const {data:progressRows,error:progressError}=await cloud.from('book_reading_progress').select('*').eq('space_id',SPACE_ID).eq('user_id',cloudUser.id);
+  if(progressError)throw progressError;
+  const progressByBook=new Map((progressRows||[]).map(p=>[String(p.book_id),{progressPage:p.progress_page,lastReadPage:p.last_read_page,lastReadAt:p.last_read_at?new Date(p.last_read_at).getTime():null,readingStatus:p.reading_status,startedAt:p.started_at,finishedAt:p.finished_at,rating:p.rating}]));
   const {data:noteRows,error:noteError}=await cloud.from('book_notes').select('*').eq('space_id',SPACE_ID).eq('user_id',cloudUser.id);
   if(noteError)throw noteError;
   const notesByBook=new Map();
@@ -224,7 +228,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    let pdfUrl='',coverUrlRemote='';
    if(row.file_path){pdfUrl='';}
    if(row.cover_path){const signed=await cloud.storage.from(BUCKET).createSignedUrl(row.cover_path,604800);if(!signed.error)coverUrlRemote=signed.data.signedUrl;}
-   const meta=row.metadata||{},progress=meta.readerProgressByUser?.[cloudUser.id]||{};
+   const meta=row.metadata||{},progress=progressByBook.get(String(row.id))||meta.readerProgressByUser?.[cloudUser.id]||{};
    const annotations=notesByBook.get(String(row.id))||{notes:[],highlights:[],drawings:[],readerAnnotations:[],bookmarks:[]};annotations.bookmarks=[...new Set(annotations.bookmarks.filter(Number.isFinite))].sort((a,b)=>a-b);
    result.push({...meta,...annotations,id:row.id,title:row.title,author:row.author||'',description:row.description||'',genre:meta.genre||'Otros',createdAt:meta.createdAt||new Date(row.created_at).getTime(),totalPages:row.total_pages||null,progressPage:progress.progressPage??row.progress_page??0,lastReadPage:progress.lastReadPage??row.last_read_page??null,lastReadAt:progress.lastReadAt??(row.last_read_at?new Date(row.last_read_at).getTime():null),readingStatus:progress.readingStatus||row.reading_status||'pending',startedAt:progress.startedAt||row.started_at||null,finishedAt:progress.finishedAt||row.finished_at||null,rating:progress.rating??row.rating??null,file_path:row.file_path,cover_path:row.cover_path,file_size:row.file_size,pdfUrl,coverUrlRemote,remoteSynced:true,cloudFilePath:row.file_path,cloudCoverPath:row.cover_path});
   }
