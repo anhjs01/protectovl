@@ -195,16 +195,20 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   const {data:prior,error:priorError}=await cloud.from('books').select('metadata').eq('id',String(book.id)).eq('space_id',SPACE_ID).maybeSingle();
   if(priorError)throw priorError;
   const metadata={...(prior?.metadata||{}),genre:book.genre||'Otros',createdAt:book.createdAt||Date.now()};
-  delete metadata.bookmarks;delete metadata.notes;delete metadata.highlights;delete metadata.readerAnnotations;delete metadata.drawings;
+  const cleanedMetadata={...metadata};
+  delete cleanedMetadata.bookmarks;delete cleanedMetadata.notes;delete cleanedMetadata.highlights;delete cleanedMetadata.readerAnnotations;delete cleanedMetadata.drawings;
   const legacyProgress=prior?.metadata?.readerProgressByUser?.[cloudUser.id]||{};
   const progressRow={space_id:SPACE_ID,book_id:String(book.id),user_id:cloudUser.id,progress_page:Number(book.progressPage??legacyProgress.progressPage)||0,last_read_page:book.lastReadPage??legacyProgress.lastReadPage??null,last_read_at:book.lastReadAt?new Date(book.lastReadAt).toISOString():(legacyProgress.lastReadAt?new Date(legacyProgress.lastReadAt).toISOString():null),reading_status:book.readingStatus||legacyProgress.readingStatus||'pending',started_at:book.startedAt||legacyProgress.startedAt||null,finished_at:book.finishedAt||legacyProgress.finishedAt||null,rating:book.rating??legacyProgress.rating??null,updated_at:new Date().toISOString()};
   const row={id:String(book.id),space_id:SPACE_ID,title:book.title,author:book.author||null,description:book.description||null,cover_path:coverPath,file_path:filePath,file_name:(book.title||'libro')+'.pdf',mime_type:'application/pdf',file_size:pdf?.size||book.file_size||null,total_pages:book.totalPages||null,progress_page:0,last_read_page:null,last_read_at:null,reading_status:'pending',started_at:null,finished_at:null,rating:null,metadata,created_at:new Date(book.createdAt||Date.now()).toISOString(),updated_at:new Date().toISOString()};
   const {error}=await cloud.from('books').upsert(row,{onConflict:'id'});if(error)throw error;
   const {error:progressError}=await cloud.from('book_reading_progress').upsert(progressRow,{onConflict:'user_id,book_id'});if(progressError)throw progressError;
   const cloudNotes=await syncBookNotes(book);
+  const cleanedAt=new Date().toISOString();
+  const {error:cleanupError}=await cloud.from('books').update({metadata:cleanedMetadata,updated_at:cleanedAt}).eq('id',String(book.id)).eq('space_id',SPACE_ID);
+  if(cleanupError)throw cleanupError;
   const {data:pdfCheck,error:pdfCheckError}=await cloud.storage.from(BUCKET).createSignedUrl(filePath,60);if(pdfCheckError||!pdfCheck?.signedUrl)throw pdfCheckError||new Error('No se pudo verificar el PDF en Storage. Se conserva la copia local.');
   if(coverPath){const {data:coverCheck,error:coverCheckError}=await cloud.storage.from(BUCKET).createSignedUrl(coverPath,60);if(coverCheckError||!coverCheck?.signedUrl)throw coverCheckError||new Error('No se pudo verificar la portada en Storage. Se conserva la copia local.');}
-  return {file_path:filePath,cover_path:coverPath,cloudFilePath:filePath,cloudCoverPath:coverPath,remoteSynced:true,updatedAt:Date.parse(row.updated_at),...cloudNotes};
+  return {file_path:filePath,cover_path:coverPath,cloudFilePath:filePath,cloudCoverPath:coverPath,remoteSynced:true,updatedAt:Date.parse(cleanedAt),...cloudNotes};
  }
  async function loadCloudBooks(){
   if(!cloudUser)return [];
