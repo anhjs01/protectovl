@@ -3,7 +3,7 @@ const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
 const CORE = [
   asset("./"),
-  asset("index.html"),
+  asset("index.html"),\n  asset("cuenta.html"),\n  asset("auth.js"),
   asset("biblioteca/index.html"),
   asset("studio/index.html"),
   asset("instantaneas.html"),
