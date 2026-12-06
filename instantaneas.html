@@ -32,7 +32,7 @@ async function exportMomentsBackup(){const button=$('backupMoments');if(button){
 function esc(v){return String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 async function render(){mediaUrls.forEach(URL.revokeObjectURL);mediaUrls=[];const all=(await getAll()).sort((a,b)=>b.createdAt-a.createdAt),by={};all.forEach(x=>(by[key(x.createdAt)]??=[]).push(x));$('totalMoments').textContent=all.length+' '+(all.length===1?'momento':'momentos');$('monthLabel').textContent=month.toLocaleDateString('es-CO',{month:'long',year:'numeric'});renderRecent(all);const offset=(month.getDay()+6)%7,last=new Date(month.getFullYear(),month.getMonth()+1,0).getDate();let h='';for(let i=0;i<offset;i++)h+='<button class="day" disabled></button>';for(let n=1;n<=last;n++){const k=iso(new Date(month.getFullYear(),month.getMonth(),n)),count=(by[k]||[]).length;h+='<button class="day '+(count?'has ':'')+(selected===k?'selected':'')+'" data-day="'+k+'">'+n+(count?'<small>'+count+' foto</small>':'')+'</button>'}$('days').innerHTML=h;$('days').querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{selected=b.dataset.day;render()});const items=(by[selected]||[]).sort((a,b)=>b.createdAt-a.createdAt);$('feed').innerHTML=items.length?items.map(card).join(''):'<div class="empty">No hay momentos guardados en este día.<br>Cuando tomes una instantánea, aparecerá aquí.</div>';bindMomentActions($('feed'))}
 function renderRecent(all){
- const root=$('recentDeck'),moments=all.filter(x=>x.source==='camera').sort((a,b)=>b.createdAt-a.createdAt),seen=getSeenRecent(),activeId=localStorage.getItem(RECENT_ACTIVE_KEY),x=moments.find(m=>m.id===activeId)||moments.find(m=>!seen.has(m.id));
+ const root=$('recentDeck'),moments=all.filter(x=>x.source==='camera'&&(!window.__vlUserId||x.authorId!==window.__vlUserId)).sort((a,b)=>b.createdAt-a.createdAt),seen=getSeenRecent(),activeId=localStorage.getItem(RECENT_ACTIVE_KEY),x=moments.find(m=>m.id===activeId)||moments.find(m=>!seen.has(m.id));
  if(!moments.length){root.innerHTML='<div class="empty">Todavía no hay fotografías. Cuando guardes la primera, aparecerá aquí como el inicio de vuestra colección.<p><button class="btn" id="firstMomentCamera" type="button">Añadir nueva instantánea</button></p></div>';root.querySelector('#firstMomentCamera').onclick=()=>openCamera();return}
  if(!x){root.innerHTML='<button class="memory-add" id="addNextMoment" type="button"><span>＋</span><strong>Añadir nueva instantánea</strong><small>Ya has recorrido todos vuestros recuerdos</small></button>';root.querySelector('#addNextMoment').onclick=()=>openCamera();return}
  const r=x.reactions||{},idx=moments.findIndex(m=>m.id===x.id),backs=moments.slice(idx+1,idx+6);
@@ -62,9 +62,88 @@ async function save(){if(!imageData&&!recordedBlob)return;const button=$('saveMo
 $('takePhoto').onclick=openCamera;$('backupMoments').onclick=exportMomentsBackup;$('closeCamera').onclick=()=>{$('camera').classList.remove('open');unlockPage();reset()};$('choosePhoto').onchange=e=>{file(e.target.files?.[0]);e.target.value=''};$('saveMoment').onclick=save;$('retake').onclick=reset;$('caption').addEventListener('input',updateCaption);$('captionSize').addEventListener('input',updateCaption);$('captionCurveAmount').addEventListener('input',()=>{manualCurve=true;updateCaption()});
 $('captionSvg').addEventListener('pointerdown',e=>{captionDrag=e.pointerId;$('captionSvg').setPointerCapture(e.pointerId)});$('captionSvg').addEventListener('pointermove',e=>{if(captionDrag!==e.pointerId)return;const r=$('captionSvg').getBoundingClientRect();captionPoint={x:Math.max(80,Math.min(920,(e.clientX-r.left)/r.width*1000)),y:Math.max(80,Math.min(920,(e.clientY-r.top)/r.height*1000))};manualCurve=false;updateCaption()});const endCaption=e=>{if(captionDrag===e.pointerId)captionDrag=null};$('captionSvg').addEventListener('pointerup',endCaption);$('captionSvg').addEventListener('pointercancel',endCaption);
 $('prevMonth').onclick=()=>{month=new Date(month.getFullYear(),month.getMonth()-1,1);render()};$('nextMonth').onclick=()=>{month=new Date(month.getFullYear(),month.getMonth()+1,1);render()};
-document.addEventListener('touchend',e=>{const now=Date.now();if(now-lastTouchEnd<320)e.preventDefault();lastTouchEnd=now},{passive:false});document.addEventListener('touchmove',e=>{if($('camera').classList.contains('open')&&!$('camera').querySelector('.dialog').contains(e.target))e.preventDefault()},{passive:false});$('camera').addEventListener('click',e=>{if(e.target===$('camera')){$('camera').classList.remove('open');unlockPage();reset()}});openDB().then(async()=>{try{await render();if(new URLSearchParams(location.search).get('camera')==='1')openCamera()}catch(e){console.error('No se pudo cargar el historial:',e);$('feed').innerHTML='<div class="empty">No se pudo cargar el historial local. Detalle: '+esc(e?.name||'Error')+' · '+esc(e?.message||e)+'</div>'}}).catch(e=>{$('feed').innerHTML='<div class="empty">No se pudo abrir el almacenamiento local. Detalle: '+esc(e?.name||'Error')+' · '+esc(e?.message||e)+'</div>';console.error(e)});
+document.addEventListener('touchend',e=>{const now=Date.now();if(now-lastTouchEnd<320)e.preventDefault();lastTouchEnd=now},{passive:false});document.addEventListener('touchmove',e=>{if($('camera').classList.contains('open')&&!$('camera').querySelector('.dialog').contains(e.target))e.preventDefault()},{passive:false});$('camera').addEventListener('click',e=>{if(e.target===$('camera')){$('camera').classList.remove('open');unlockPage();reset()}});window.addEventListener('vl-sync-updated',()=>render().catch(console.error));
+openDB().then(async()=>{try{await render();if(new URLSearchParams(location.search).get('camera')==='1')openCamera()}catch(e){console.error('No se pudo cargar el historial:',e);$('feed').innerHTML='<div class="empty">No se pudo cargar el historial local. Detalle: '+esc(e?.name||'Error')+' · '+esc(e?.message||e)+'</div>'}}).catch(e=>{$('feed').innerHTML='<div class="empty">No se pudo abrir el almacenamiento local. Detalle: '+esc(e?.name||'Error')+' · '+esc(e?.message||e)+'</div>';console.error(e)});
 })();</script><script type="module">
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 (async()=>{const button=document.getElementById('backupMoments');if(!button)return;try{const client=createClient('https://pvwxkobyyzgjqjcphwoi.supabase.co','sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});const {data:{session}}=await client.auth.getSession();if(!session)return;const {data:profile}=await client.from('profiles').select('role').eq('id',session.user.id).maybeSingle();button.hidden=profile?.role!=='admin'}catch(error){console.warn('No se pudo comprobar el rol para mostrar el respaldo:',error)}})();
-</script><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('No se pudo activar el modo sin conexión:',error)));}</script>
+</script>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+(async()=>{
+ const SUPABASE_URL='https://pvwxkobyyzgjqjcphwoi.supabase.co';
+ const SUPABASE_KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_';
+ const SPACE_ID='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226';
+ const DB='proyectoVL_biblioteca_local',BUCKET='valentina-media';
+ const client=createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+ const {data:{session}}=await client.auth.getSession();
+ if(!session){console.info('Instantáneas: inicia sesión para sincronizar entre dispositivos.');return}
+ const user=session.user;window.__vlUserId=user.id;
+ const openLocal=()=>new Promise((resolve,reject)=>{const q=indexedDB.open(DB,2);q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)});
+ const local=await openLocal();
+ const readAll=()=>new Promise((resolve,reject)=>{const q=local.transaction('snapshots').objectStore('snapshots').getAll();q.onsuccess=()=>resolve((q.result||[]).filter(x=>x.source==='camera'));q.onerror=()=>reject(q.error)});
+ const putLocal=item=>new Promise((resolve,reject)=>{const tx=local.transaction('snapshots','readwrite');tx.objectStore('snapshots').put(item);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)});
+ const asBlob=item=>item.videoBlob instanceof Blob?item.videoBlob:item.imageBlob instanceof Blob?item.imageBlob:item.image?new Blob([item.image],{type:'image/jpeg'}):null;
+ const extFor=(blob,type)=>type==='video'?(blob.type.includes('mp4')?'mp4':'webm'):(blob.type.includes('png')?'png':'jpg');
+ const pathFor=(item,blob)=>SPACE_ID+'/'+user.id+'/'+item.id+'.'+extFor(blob,item.mediaType||'image');
+ const metadataFor=item=>({reactions:item.reactions||{},comments:item.comments||[],chatReady:!!item.chatReady});
+ async function uploadLocal(item){
+   const blob=asBlob(item);if(!blob) return;
+   const mediaType=item.mediaType==='video'||item.videoBlob instanceof Blob?'video':'image';
+   const path=pathFor({...item,mediaType},blob);
+   const {error:uploadError}=await client.storage.from(BUCKET).upload(path,blob,{contentType:blob.type|| (mediaType==='video'?'video/webm':'image/jpeg'),upsert:true});
+   if(uploadError) throw uploadError;
+   const row={id:String(item.id),space_id:SPACE_ID,created_by:user.id,media_type:mediaType,storage_path:path,caption:item.caption||null,source:'camera',chat_ready:!!item.chatReady,created_at:new Date(item.createdAt||Date.now()).toISOString(),metadata:metadataFor(item)};
+   const {error}=await client.from('snapshots').upsert(row,{onConflict:'id'});
+   if(error) throw error;
+   item.authorId=user.id;item.remoteSynced=true;item.remotePath=path;await putLocal(item);
+ }
+ async function pullRemote(){
+   const {data:rows,error}=await client.from('snapshots').select('id,created_by,media_type,storage_path,caption,source,chat_ready,created_at,metadata').eq('space_id',SPACE_ID).eq('source','camera').order('created_at',{ascending:false});
+   if(error) throw error;
+   const localItems=await readAll(),byId=new Map(localItems.map(x=>[String(x.id),x]));
+   for(const row of (rows||[])){
+     let item=byId.get(String(row.id));
+     if(item){
+       item.authorId=row.created_by||null;item.remoteSynced=true;item.remotePath=row.storage_path;item.caption=row.caption||item.caption||'';item.chatReady=!!row.chat_ready;
+       const meta=row.metadata||{};item.reactions=meta.reactions||item.reactions||{};item.comments=meta.comments||item.comments||[];
+       await putLocal(item);continue;
+     }
+     const {data:signed,error:signedError}=await client.storage.from(BUCKET).createSignedUrl(row.storage_path,3600);
+     if(signedError) throw signedError;
+     const response=await fetch(signed.signedUrl);if(!response.ok) throw new Error('No se pudo descargar un archivo del historial compartido.');
+     const blob=await response.blob(),isVideo=row.media_type==='video',meta=row.metadata||{};
+     item={id:String(row.id),createdAt:new Date(row.created_at).getTime(),source:'camera',caption:row.caption||'',mediaType:row.media_type,authorId:row.created_by||null,remoteSynced:true,remotePath:row.storage_path,chatReady:!!row.chat_ready,reactions:meta.reactions||{},comments:meta.comments||[]};
+     if(isVideo)item.videoBlob=blob;else item.imageBlob=blob;
+     await putLocal(item);
+   }
+   window.dispatchEvent(new Event('vl-sync-updated'));
+ }
+ let syncing=false;
+ async function syncNow(){
+   if(syncing||!navigator.onLine)return;syncing=true;
+   try{
+     const {data:{session:active}}=await client.auth.getSession();if(!active)return;
+     const localItems=await readAll();
+     for(const item of localItems){
+       if(!item.remoteSynced){await uploadLocal(item);continue}
+       if(item.authorId===user.id){
+         const {error}=await client.from('snapshots').update({caption:item.caption||null,chat_ready:!!item.chatReady,metadata:metadataFor(item)}).eq('id',String(item.id)).eq('space_id',SPACE_ID);
+         if(error)throw error;
+       }
+     }
+     await pullRemote();
+     const status=document.querySelector('.hero p');if(status)status.textContent='Tus instantáneas se guardan en el espacio compartido y se actualizan cuando hay conexión.';
+   }catch(error){console.warn('No se pudo sincronizar el historial compartido:',error);const status=document.querySelector('.hero p');if(status)status.textContent='Los recuerdos permanecen guardados en este dispositivo. La sincronización se reintentará cuando haya conexión.'}
+   finally{syncing=false}
+ }
+ await syncNow();
+ const channel=client.channel('vl-snapshots-'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'snapshots',filter:'space_id=eq.'+SPACE_ID},()=>syncNow()).subscribe();
+ window.addEventListener('online',syncNow);
+ setInterval(syncNow,12000);
+ window.addEventListener('beforeunload',()=>{client.removeChannel(channel);local.close()});
+})();
+</script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('No se pudo activar el modo sin conexión:',error)));}</script>
 </body></html>
