@@ -1,0 +1,27 @@
+{
+  "id": "./instantaneas.html",
+  "name": "Nuestras instantáneas",
+  "short_name": "Momentos",
+  "description": "Guarda momentos con la cámara y vuelve a ellos en el calendario.",
+  "lang": "es",
+  "start_url": "./instantaneas.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10091f",
+  "theme_color": "#10091f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-instantaneas.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
