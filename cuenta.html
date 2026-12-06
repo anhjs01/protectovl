@@ -46,6 +46,10 @@
 <label class="auth-field">Código de invitación<input id="regInvite" type="password" autocomplete="off" required minlength="24" placeholder="Código privado de invitación"></label>
 <button class="auth-submit" type="submit">Crear mi cuenta</button>
 </form>
+<form id="resetForm" hidden>
+<label class="auth-field">Nueva contraseña<input id="newPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Mínimo 8 caracteres"></label>
+<button class="auth-submit" type="submit">Guardar nueva contraseña</button>
+</form>
 <p id="authMessage" class="auth-message" role="status" aria-live="polite"></p>
 <button id="forgotPassword" class="auth-link" type="button">Olvidé mi contraseña</button>
 <p class="auth-small">El registro requiere una invitación válida. Tu contraseña no se comparte con la otra persona. Si Supabase solicita confirmar el correo, revisa tu bandeja de entrada.</p>

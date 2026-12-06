@@ -63,6 +63,27 @@ $('forgotPassword').addEventListener('click', async () => {
   if (error) return message(error.message, 'error');
   message('Si el correo está registrado, recibirás un enlace para restablecer tu contraseña.', 'ok');
 });
+supabase.auth.onAuthStateChange((event) => {
+  if (event === 'PASSWORD_RECOVERY') {
+    $('loginForm').hidden = true;
+    $('registerForm').hidden = true;
+    $('forgotPassword').hidden = true;
+    $('tabLogin').hidden = true;
+    $('tabRegister').hidden = true;
+    $('resetForm').hidden = false;
+    message('Escribe tu nueva contraseña para terminar el cambio.', 'ok');
+  }
+});
+$('resetForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const password = $('newPassword').value;
+  if (password.length < 8) return message('La contraseña debe tener al menos 8 caracteres.', 'error');
+  const { error } = await supabase.auth.updateUser({ password });
+  if (error) return message(error.message, 'error');
+  $('resetForm').hidden = true;
+  message('Contraseña actualizada correctamente. Ya puedes iniciar sesión con ella.', 'ok');
+  showTab(false);
+});
 const { data: { session } } = await supabase.auth.getSession();
 if (session) {
   const { data: profile } = await supabase.from('profiles').select('username,role').eq('id', session.user.id).maybeSingle();
