@@ -35,4 +35,5 @@ async function save(){if(!imageData)return;const item={id:crypto.randomUUID?cryp
 $('takePhoto').onclick=()=>{$('camera').classList.add('open');reset()};$('closeCamera').onclick=()=>{$('camera').classList.remove('open');reset()};$('startCamera').onclick=start;$('cameraStartActions').addEventListener('click',e=>{if(e.target.id==='startCamera')start()});$('choosePhoto').onchange=e=>file(e.target.files?.[0]);$('saveMoment').onclick=save;$('retake').onclick=reset;$('prevMonth').onclick=()=>{month=new Date(month.getFullYear(),month.getMonth()-1,1);render()};$('nextMonth').onclick=()=>{month=new Date(month.getFullYear(),month.getMonth()+1,1);render()};
 openDB().then(render).catch(e=>{$('feed').innerHTML='<div class="empty">No se pudo abrir el historial local. Recarga la página e inténtalo de nuevo.</div>';console.error(e)});
 })();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('No se pudo activar el modo sin conexión:',error)));}</script>
+</body></html>
