@@ -1181,7 +1181,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  async function cloudDocument(serialized){
    const parsed=JSON.parse(serialized);
    const id=await ensureProject();
-   const assets=[];
+   const assets=[];let migrated=false;
    for(const layer of (parsed.layers||[])){
      if(layer.type!=='image'||!/^data:image\//i.test(layer.src||''))continue;
      const blob=await fetch(layer.src).then(r=>r.blob());
@@ -1197,9 +1197,9 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      if(assetError)throw assetError;
      layer.asset_path=path;
      delete layer.src;
-     assets.push(path);
+     assets.push(path);migrated=true;
    }
-   return {document:parsed,assets};
+   return {document:parsed,assets,migrated};
  }
  async function hydrateCloudDocument(document){
    const parsed=typeof document==='string'?JSON.parse(document):structuredClone(document);
@@ -1221,8 +1221,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      document:cloud.document,updated_at:new Date().toISOString()
    }).eq('id',id);
    if(error)throw error;
-   const hydrated=await hydrateCloudDocument(cloud.document);
-   window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:hydrated}}));
+   if(cloud.migrated){const hydrated=await hydrateCloudDocument(cloud.document);window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:hydrated}}));}
    status('Proyecto e imágenes guardados en la nube');
  }
  function queueProject(serialized){
