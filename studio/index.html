@@ -1205,7 +1205,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    const parsed=typeof document==='string'?JSON.parse(document):structuredClone(document);
    for(const layer of (parsed.layers||[])){
      if(!layer.asset_path)continue;
-     const {data,error}=await client.storage.from('valentina-media').createSignedUrl(layer.asset_path,3600);
+     const {data,error}=await client.storage.from('valentina-media').createSignedUrl(layer.asset_path,604800);
      if(error)throw error;
      layer.src=data.signedUrl;
    }
