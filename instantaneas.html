@@ -86,9 +86,10 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  if(!session){setSyncStatus('No hay una sesión activa de Proyecto VL en este navegador. Inicia sesión y vuelve a abrir Instantáneas.',true);return}
  const user=session.user;window.__vlUserId=user.id;
  const openLocal=()=>new Promise((resolve,reject)=>{const q=indexedDB.open(DB,2);q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)});
- const local=await openLocal();
- const readAll=()=>new Promise((resolve,reject)=>{const q=local.transaction('snapshots').objectStore('snapshots').getAll();q.onsuccess=()=>resolve((q.result||[]).filter(x=>x.source==='camera'));q.onerror=()=>reject(q.error)});
- const putLocal=item=>new Promise((resolve,reject)=>{const tx=local.transaction('snapshots','readwrite');tx.objectStore('snapshots').put(item);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)});
+ let local=null;
+ try{local=await openLocal()}catch(localOpenError){console.warn('IndexedDB no está disponible; Instantáneas continuará leyendo directamente desde Supabase:',localOpenError)}
+ const readAll=()=>!local?Promise.resolve([]):new Promise((resolve,reject)=>{const q=local.transaction('snapshots').objectStore('snapshots').getAll();q.onsuccess=()=>resolve((q.result||[]).filter(x=>x.source==='camera'));q.onerror=()=>reject(q.error)});
+ const putLocal=item=>!local?Promise.reject(new Error('Copia local no disponible')):new Promise((resolve,reject)=>{const tx=local.transaction('snapshots','readwrite');tx.objectStore('snapshots').put(item);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)});
  const asBlob=async item=>{if(item.videoBlob instanceof Blob)return item.videoBlob;if(item.imageBlob instanceof Blob)return item.imageBlob;if(typeof item.image==='string'&&item.image.startsWith('data:'))return await (await fetch(item.image)).blob();return null};
  const extFor=(blob,type)=>type==='video'?(blob.type.includes('mp4')?'mp4':'webm'):(blob.type.includes('png')?'png':'jpg');
  const pathFor=(item,blob)=>SPACE_ID+'/'+user.id+'/'+item.id+'.'+extFor(blob,item.mediaType||'image');
@@ -147,7 +148,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  const channel=client.channel('vl-snapshots-'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'snapshots',filter:'space_id=eq.'+SPACE_ID},()=>syncNow()).subscribe();
  window.addEventListener('online',syncNow);
  setInterval(syncNow,12000);
- window.addEventListener('beforeunload',()=>{client.removeChannel(channel);local.close()});
+ window.addEventListener('beforeunload',()=>{client.removeChannel(channel);try{local?.close()}catch(e){}});
 })();
 </script>
 
