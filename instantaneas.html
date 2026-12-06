@@ -83,12 +83,12 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  const local=await openLocal();
  const readAll=()=>new Promise((resolve,reject)=>{const q=local.transaction('snapshots').objectStore('snapshots').getAll();q.onsuccess=()=>resolve((q.result||[]).filter(x=>x.source==='camera'));q.onerror=()=>reject(q.error)});
  const putLocal=item=>new Promise((resolve,reject)=>{const tx=local.transaction('snapshots','readwrite');tx.objectStore('snapshots').put(item);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)});
- const asBlob=item=>item.videoBlob instanceof Blob?item.videoBlob:item.imageBlob instanceof Blob?item.imageBlob:item.image?new Blob([item.image],{type:'image/jpeg'}):null;
+ const asBlob=async item=>{if(item.videoBlob instanceof Blob)return item.videoBlob;if(item.imageBlob instanceof Blob)return item.imageBlob;if(typeof item.image==='string'&&item.image.startsWith('data:'))return await (await fetch(item.image)).blob();return null};
  const extFor=(blob,type)=>type==='video'?(blob.type.includes('mp4')?'mp4':'webm'):(blob.type.includes('png')?'png':'jpg');
  const pathFor=(item,blob)=>SPACE_ID+'/'+user.id+'/'+item.id+'.'+extFor(blob,item.mediaType||'image');
  const metadataFor=item=>({reactions:item.reactions||{},comments:item.comments||[],chatReady:!!item.chatReady});
  async function uploadLocal(item){
-   const blob=asBlob(item);if(!blob) return;
+   const blob=await asBlob(item);if(!blob) return;
    const mediaType=item.mediaType==='video'||item.videoBlob instanceof Blob?'video':'image';
    const path=pathFor({...item,mediaType},blob);
    const {error:uploadError}=await client.storage.from(BUCKET).upload(path,blob,{contentType:blob.type|| (mediaType==='video'?'video/webm':'image/jpeg'),upsert:true});
@@ -96,7 +96,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    const row={id:String(item.id),space_id:SPACE_ID,created_by:user.id,media_type:mediaType,storage_path:path,caption:item.caption||null,source:'camera',chat_ready:!!item.chatReady,created_at:new Date(item.createdAt||Date.now()).toISOString(),metadata:metadataFor(item)};
    const {error}=await client.from('snapshots').upsert(row,{onConflict:'id'});
    if(error) throw error;
-   item.authorId=user.id;item.remoteSynced=true;item.remotePath=path;await putLocal(item);
+   item.authorId=user.id;item.remoteSynced=true;item.remotePath=path;item.remoteMetaStamp=JSON.stringify(metadataFor(item));await putLocal(item);
  }
  async function pullRemote(){
    const {data:rows,error}=await client.from('snapshots').select('id,created_by,media_type,storage_path,caption,source,chat_ready,created_at,metadata').eq('space_id',SPACE_ID).eq('source','camera').order('created_at',{ascending:false});
@@ -106,14 +106,14 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      let item=byId.get(String(row.id));
      if(item){
        item.authorId=row.created_by||null;item.remoteSynced=true;item.remotePath=row.storage_path;item.caption=row.caption||item.caption||'';item.chatReady=!!row.chat_ready;
-       const meta=row.metadata||{};item.reactions=meta.reactions||item.reactions||{};item.comments=meta.comments||item.comments||[];
+       const meta=row.metadata||{};item.reactions=meta.reactions||item.reactions||{};item.comments=meta.comments||item.comments||[];item.remoteMetaStamp=JSON.stringify(metadataFor(item));
        await putLocal(item);continue;
      }
      const {data:signed,error:signedError}=await client.storage.from(BUCKET).createSignedUrl(row.storage_path,3600);
      if(signedError) throw signedError;
      const response=await fetch(signed.signedUrl);if(!response.ok) throw new Error('No se pudo descargar un archivo del historial compartido.');
      const blob=await response.blob(),isVideo=row.media_type==='video',meta=row.metadata||{};
-     item={id:String(row.id),createdAt:new Date(row.created_at).getTime(),source:'camera',caption:row.caption||'',mediaType:row.media_type,authorId:row.created_by||null,remoteSynced:true,remotePath:row.storage_path,chatReady:!!row.chat_ready,reactions:meta.reactions||{},comments:meta.comments||[]};
+     item={id:String(row.id),createdAt:new Date(row.created_at).getTime(),source:'camera',caption:row.caption||'',mediaType:row.media_type,authorId:row.created_by||null,remoteSynced:true,remotePath:row.storage_path,chatReady:!!row.chat_ready,reactions:meta.reactions||{},comments:meta.comments||[],remoteMetaStamp:JSON.stringify({reactions:meta.reactions||{},comments:meta.comments||[],chatReady:!!row.chat_ready})};
      if(isVideo)item.videoBlob=blob;else item.imageBlob=blob;
      await putLocal(item);
    }
@@ -127,9 +127,10 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      const localItems=await readAll();
      for(const item of localItems){
        if(!item.remoteSynced){await uploadLocal(item);continue}
-       if(item.authorId===user.id){
+       const stamp=JSON.stringify(metadataFor(item));
+       if(item.remoteMetaStamp!==stamp){
          const {error}=await client.from('snapshots').update({caption:item.caption||null,chat_ready:!!item.chatReady,metadata:metadataFor(item)}).eq('id',String(item.id)).eq('space_id',SPACE_ID);
-         if(error)throw error;
+         if(error)throw error;item.remoteMetaStamp=stamp;await putLocal(item);
        }
      }
      await pullRemote();
