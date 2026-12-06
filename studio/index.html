@@ -599,7 +599,7 @@ function compositeStackItems(){const items=[...doc.layers.map(value=>({kind:'lay
 function moveCompositeItemBefore(sourceId,targetId){const ids=compositeStackItems().map(x=>x.id);const from=ids.indexOf(sourceId),to=ids.indexOf(targetId);if(from<0||to<0||from===to)return false;const [moving]=ids.splice(from,1);ids.splice(ids.indexOf(targetId)+1,0,moving);doc.stackOrder=ids;return true}
 function applyAreaFilterToContext(targetCtx,areaFilter,width,height,scaleX=1,scaleY=1){if(!areaFilter||!Array.isArray(areaFilter.points)||areaFilter.points.length<3)return;const source=document.createElement('canvas');source.width=width;source.height=height;const sourceCtx=source.getContext('2d');if(!sourceCtx)return;sourceCtx.drawImage(targetCtx.canvas,0,0);targetCtx.save();targetCtx.beginPath();targetCtx.moveTo(areaFilter.points[0].x*scaleX,areaFilter.points[0].y*scaleY);for(let i=1;i<areaFilter.points.length;i++)targetCtx.lineTo(areaFilter.points[i].x*scaleX,areaFilter.points[i].y*scaleY);targetCtx.closePath();targetCtx.clip();targetCtx.filter=layerFilter({filters:areaFilter.filters});targetCtx.drawImage(source,0,0);targetCtx.filter='none';drawGrainOverlay(targetCtx,width,height,areaFilter.filters.grain);if(areaFilter.adjustments){const adjusted=document.createElement('canvas');adjusted.width=width;adjusted.height=height;const ac=adjusted.getContext('2d');if(ac){ac.drawImage(targetCtx.canvas,0,0);applyAdvancedAdjustments(ac,width,height,areaFilter.adjustments);targetCtx.drawImage(adjusted,0,0)}}targetCtx.restore()}function newGroup(name){const g={id:uid(),name:name||('Capa '+(doc.groups.length+1)),visible:true,locked:false};doc.groups.push(g);activeGroupId=g.id;return g}
 function changed(){dirty=true;if(storagePaused){$('save-label').textContent='Guardado pausado';$('save-status').style.opacity='1';return}$('save-label').textContent='Pendiente de guardar';$('save-status').style.opacity='.9';clearTimeout(saveTimer);saveTimer=setTimeout(()=>saveLocal(),1800)}
-function serialize(){return JSON.stringify({...doc,layers:doc.layers.map(l=>{const copy={...l};if(copy.type==='image')delete copy.image;delete copy.srcPending;return copy})})}
+function serialize(){return JSON.stringify({...doc,layers:doc.layers.map(l=>{const copy={...l};if(copy.type==='image'){delete copy.image;if(copy.asset_path)delete copy.src}delete copy.srcPending;return copy})})}
 function openStorage(){if(!('indexedDB'in window))return Promise.reject(new Error('IndexedDB no está disponible'));if(!storageDbPromise)storageDbPromise=new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(DB_STORE))db.createObjectStore(DB_STORE,{keyPath:'key'})};req.onsuccess=()=>{storageDbHandle=req.result;storageDbHandle.onversionchange=()=>{storageDbHandle?.close();storageDbHandle=null;storageDbPromise=null};resolve(storageDbHandle)};req.onerror=()=>{storageDbPromise=null;reject(req.error||new Error('No se pudo abrir el almacenamiento'))}});return storageDbPromise}
 function deleteStorageDatabase(){return new Promise((resolve,reject)=>{try{if(storageDbHandle){storageDbHandle.close();storageDbHandle=null}storageDbPromise=null;const req=indexedDB.deleteDatabase(DB_NAME);req.onsuccess=()=>{storageDbPromise=null;storageDbHandle=null;resolve(true)};req.onerror=()=>reject(req.error||new Error('No se pudo eliminar la base de datos'));req.onblocked=()=>reject(new Error('La base de datos sigue abierta en otra pestaña. Cierra las otras pestañas de esta pestaña e inténtalo de nuevo'))}catch(e){reject(e)}})}
 function storageGet(key){return openStorage().then(db=>new Promise((resolve,reject)=>{const req=db.transaction(DB_STORE,'readonly').objectStore(DB_STORE).get(key);req.onsuccess=()=>resolve(req.result?req.result.value:null);req.onerror=()=>reject(req.error||new Error('No se pudo leer el almacenamiento'))}))}
@@ -1208,7 +1208,6 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      const {data,error}=await client.storage.from('valentina-media').createSignedUrl(layer.asset_path,3600);
      if(error)throw error;
      layer.src=data.signedUrl;
-     delete layer.asset_path;
    }
    return parsed;
  }
@@ -1222,7 +1221,9 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
      document:cloud.document,updated_at:new Date().toISOString()
    }).eq('id',id);
    if(error)throw error;
-   status('Guardado local · proyecto y archivos en la nube');
+   const hydrated=await hydrateCloudDocument(cloud.document);
+   window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:hydrated}}));
+   status('Proyecto e imágenes guardados en la nube');
  }
  function queueProject(serialized){
    if(saveTimer)clearTimeout(saveTimer);
@@ -1282,7 +1283,13 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
        req.onerror=()=>resolve(null);
        req.onsuccess=()=>{try{const tx=req.result.transaction('records','readonly');const get=tx.objectStore('records').get('creative-studio-project-v2');get.onsuccess=()=>resolve(get.result?.value??null);get.onerror=()=>resolve(null)}catch(e){resolve(null)}};
      });
-     if(raw){queueProject(typeof raw==='string'?raw:JSON.stringify(raw));}
+     if(raw){
+     let localDoc=null;try{localDoc=typeof raw==='string'?JSON.parse(raw):raw}catch(e){}
+     if(localDoc?.layers?.some(layer=>layer.asset_path)){
+       const hydrated=await hydrateCloudDocument(localDoc);
+       window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:hydrated}}));
+     }else queueProject(typeof raw==='string'?raw:JSON.stringify(raw));
+   }
    }
    if(!projectId){
      const {data:remote,error:remoteError}=await client.from('studio_projects').select('id,document,updated_at').eq('space_id',SPACE).order('updated_at',{ascending:false}).limit(1).maybeSingle();
