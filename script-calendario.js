@@ -8,6 +8,69 @@
   "use strict";
 
   const CLAVE_PROGRESO = "sorpresa_calendario_progreso_v3";
+  /* -----------------------------------------------------------------
+     SINCRONIZACIÓN COMPARTIDA — conserva el respaldo local.
+     ----------------------------------------------------------------- */
+  const SUPABASE_URL = "https://pvwxkobyyzgjqjcphwoi.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_";
+  const SPACE_SLUG = "valentina-400-dias";
+  let cloudClient = null;
+  let cloudProgressId = null;
+  let cloudQueue = Promise.resolve();
+
+  function unirDias(...listas) {
+    return [...new Set(listas.flat().map(Number).filter(n =>
+      Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS
+    ))].sort((a, b) => a - b);
+  }
+
+  async function escribirProgresoCloud(dias, reemplazar = false) {
+    if (!cloudClient || !cloudProgressId) return;
+    cloudQueue = cloudQueue.then(async () => {
+      const { data: remoto, error: lecturaError } = await cloudClient
+        .from("calendar_progress").select("completed_days")
+        .eq("id", cloudProgressId).single();
+      if (lecturaError) throw lecturaError;
+      const finales = reemplazar ? unirDias(dias) : unirDias(remoto.completed_days || [], dias);
+      const { error } = await cloudClient.from("calendar_progress")
+        .update({ completed_days: finales, updated_at: new Date().toISOString() })
+        .eq("id", cloudProgressId);
+      if (error) throw error;
+      localStorage.setItem(CLAVE_PROGRESO, JSON.stringify({ completados: finales }));
+      renderGrid();
+    }).catch(error => {
+      console.warn("No se pudo sincronizar el progreso; se conserva el respaldo local:", error);
+    });
+    return cloudQueue;
+  }
+
+  async function iniciarSincronizacionCloud() {
+    try {
+      const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
+      cloudClient = createClient(SUPABASE_URL, SUPABASE_KEY, {
+        auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+      });
+      const { data: sesionData, error: sesionError } = await cloudClient.auth.getSession();
+      if (sesionError) throw sesionError;
+      if (!sesionData.session) { cloudClient = null; return; }
+      const { data: espacio, error: espacioError } = await cloudClient
+        .from("spaces").select("id").eq("slug", SPACE_SLUG).single();
+      if (espacioError) throw espacioError;
+      const { data: fila, error: filaError } = await cloudClient
+        .from("calendar_progress").select("id,completed_days")
+        .eq("space_id", espacio.id).maybeSingle();
+      if (filaError) throw filaError;
+      if (!fila) throw new Error("No existe el registro compartido del progreso.");
+      cloudProgressId = fila.id;
+      const combinados = unirDias(leerProgreso().completados, fila.completed_days || []);
+      localStorage.setItem(CLAVE_PROGRESO, JSON.stringify({ completados: combinados }));
+      await escribirProgresoCloud(combinados);
+    } catch (error) {
+      console.warn("Sincronización en la nube no disponible; se mantiene el progreso local:", error);
+      cloudClient = null;
+    }
+  }
+
 
   /* -----------------------------------------------------------------
      0) VERIFICACIÓN DE SEGURIDAD
@@ -85,12 +148,14 @@
     }
   }
 
-  function guardarProgreso(progreso) {
+  function guardarProgreso(progreso, reemplazarCloud = false) {
     try {
       const limpio = { completados: [...new Set(progreso.completados.map(Number).filter(n => Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS))].sort((a,b)=>a-b) };
       localStorage.setItem(CLAVE_PROGRESO, JSON.stringify(limpio));
       const verificado = JSON.parse(localStorage.getItem(CLAVE_PROGRESO) || "null");
-      return !!verificado && JSON.stringify(verificado.completados) === JSON.stringify(limpio.completados);
+      const guardado = !!verificado && JSON.stringify(verificado.completados) === JSON.stringify(limpio.completados);
+      if (guardado && cloudClient && cloudProgressId) escribirProgresoCloud(limpio.completados, reemplazarCloud);
+      return guardado;
     } catch (e) {
       console.error("No se pudo guardar el progreso:", e);
       return false;
@@ -349,7 +414,7 @@
       "¿Quieres volver al Día 1? Se borrará únicamente el avance de este navegador; el contenido de los 400 días no se elimina."
     );
     if (!confirmado) return;
-    if (!guardarProgreso({ completados: [] })) {
+    if (!guardarProgreso({ completados: [] }, true)) {
       mostrarAvisoProgreso("No se pudo reiniciar: el navegador no permitió guardar el cambio.");
       return;
     }
@@ -373,5 +438,5 @@
   /* -----------------------------------------------------------------
      6) INICIO
      ----------------------------------------------------------------- */
-  renderGrid();
+  iniciarSincronizacionCloud().finally(renderGrid);
 })();
