@@ -77,48 +77,59 @@
       if (!raw) return { completados: [] };
       const data = JSON.parse(raw);
       if (!Array.isArray(data.completados)) return { completados: [] };
-      return data;
+      const completados = [...new Set(data.completados.map(Number).filter(n => Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS))].sort((a,b)=>a-b);
+      return { completados };
     } catch (e) {
+      console.warn("No se pudo leer el progreso; se inicia una lista vacía:", e);
       return { completados: [] };
     }
   }
 
   function guardarProgreso(progreso) {
     try {
-      localStorage.setItem(CLAVE_PROGRESO, JSON.stringify(progreso));
+      const limpio = { completados: [...new Set(progreso.completados.map(Number).filter(n => Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS))].sort((a,b)=>a-b) };
+      localStorage.setItem(CLAVE_PROGRESO, JSON.stringify(limpio));
+      const verificado = JSON.parse(localStorage.getItem(CLAVE_PROGRESO) || "null");
+      return !!verificado && JSON.stringify(verificado.completados) === JSON.stringify(limpio.completados);
     } catch (e) {
-      /* si el navegador bloquea localStorage, seguimos sin guardar */
+      console.error("No se pudo guardar el progreso:", e);
+      return false;
     }
   }
 
-  // El calendario usa siempre la fecha de Bogotá, sin importar la zona
-  // horaria configurada en cada teléfono o computador.
-  const FECHA_INICIO = Date.UTC(2026, 11, 4); // 4 de diciembre de 2026 = Día 1
+  function completarDiaActual() {
+    if (!diaAbierto) return false;
+    const progreso = leerProgreso();
+    if (progreso.completados.includes(diaAbierto.dia)) return true;
+    const siguiente = primerDiaPendiente(progreso);
+    if (diaAbierto.dia !== siguiente) return false;
+    progreso.completados.push(diaAbierto.dia);
+    if (!guardarProgreso(progreso)) {
+      mostrarAvisoProgreso("No se pudo guardar el avance en este navegador. Revisa que el almacenamiento del sitio esté permitido e inténtalo otra vez.");
+      return false;
+    }
+    renderGrid();
+    return true;
+  }
+
+  function mostrarAvisoProgreso(mensaje) {
+    textoProgreso.textContent = mensaje;
+    textoProgreso.setAttribute("role", "status");
+  }
+
+  // El calendario avanza por orden, no por fecha del teléfono:
+  // completar el día actual abre únicamente el siguiente.
+  function primerDiaPendiente(progreso) {
+    const completados = new Set(
+      progreso && Array.isArray(progreso.completados) ? progreso.completados.map(Number) : []
+    );
+    let siguiente = 1;
+    while (siguiente <= TOTAL_DIAS && completados.has(siguiente)) siguiente++;
+    return Math.min(siguiente, TOTAL_DIAS);
+  }
 
   function diaActualDesbloqueado(progreso) {
-    const partes = new Intl.DateTimeFormat("en-CA", {
-      timeZone: "America/Bogota",
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit"
-    }).formatToParts(new Date());
-
-    const obtener = (tipo) => Number(partes.find((p) => p.type === tipo).value);
-    const hoyBogota = Date.UTC(obtener("year"), obtener("month") - 1, obtener("day"));
-    const diasPorFecha = Math.floor((hoyBogota - FECHA_INICIO) / 86400000) + 1;
-
-    // Completar un día abre inmediatamente el siguiente, sin obligar a
-    // esperar hasta mañana. La fecha de Bogotá sigue abriendo los días
-    // que ya deberían estar disponibles aunque no se hayan completado.
-    const completados = new Set(
-      progreso && Array.isArray(progreso.completados) ? progreso.completados : []
-    );
-    let siguientePorCompletar = 1;
-    while (siguientePorCompletar <= TOTAL_DIAS && completados.has(siguientePorCompletar)) {
-      siguientePorCompletar++;
-    }
-
-    return Math.max(1, Math.min(Math.max(diasPorFecha, siguientePorCompletar), TOTAL_DIAS));
+    return Math.max(1, primerDiaPendiente(progreso));
   }
 
   /* -----------------------------------------------------------------
@@ -136,7 +147,7 @@
     textoProgreso.textContent =
       completos >= TOTAL_DIAS
         ? "¡Completaste los " + TOTAL_DIAS + " días! 🎉"
-        : "Día " + actual + " de " + TOTAL_DIAS;
+        : "Día " + actual + " desbloqueado · " + completos + " de " + TOTAL_DIAS + " completados";
     barraRelleno.style.width = Math.round((completos / TOTAL_DIAS) * 100) + "%";
 
     grid.innerHTML = "";
@@ -303,11 +314,7 @@
     }
     // último paso: marcar como completado (si no lo estaba) y cerrar
     const progreso = leerProgreso();
-    if (!progreso.completados.includes(diaAbierto.dia)) {
-      progreso.completados.push(diaAbierto.dia);
-      guardarProgreso(progreso);
-      renderGrid();
-    }
+    completarDiaActual();
     cerrarModal();
   }
 
@@ -322,12 +329,7 @@
     // Si ya llegó a la última pantalla, cerrar con la X también cuenta
     // como terminar el día. Evita que el progreso dependa de un único botón.
     if (diaAbierto && pasoActual === TOTAL_PASOS - 1) {
-      const progreso = leerProgreso();
-      if (!progreso.completados.includes(diaAbierto.dia)) {
-        progreso.completados.push(diaAbierto.dia);
-        guardarProgreso(progreso);
-        renderGrid();
-      }
+      completarDiaActual();
     }
     overlay.classList.remove("is-open");
     overlay.setAttribute("aria-hidden", "true");
@@ -344,12 +346,19 @@
      ----------------------------------------------------------------- */
   document.getElementById("reiniciarLink").addEventListener("click", () => {
     const confirmado = window.confirm(
-      "¿Seguro que quieres reiniciar el calendario? Esto vuelve a bloquear todos los días."
+      "¿Quieres volver al Día 1? Se borrará únicamente el avance de este navegador; el contenido de los 400 días no se elimina."
     );
-    if (confirmado) {
-      guardarProgreso({ completados: [] });
-      renderGrid();
+    if (!confirmado) return;
+    if (!guardarProgreso({ completados: [] })) {
+      mostrarAvisoProgreso("No se pudo reiniciar: el navegador no permitió guardar el cambio.");
+      return;
     }
+    diaAbierto = null;
+    pasoActual = 0;
+    overlay.classList.remove("is-open");
+    overlay.setAttribute("aria-hidden", "true");
+    renderGrid();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   /* -----------------------------------------------------------------
