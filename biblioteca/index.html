@@ -242,7 +242,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   try{
    const {data:{session},error:sessionError}=await cloud.auth.getSession();
    if(sessionError)throw sessionError;
-   if(!session){cloudReady=false;cloudStatus('No hay sesión activa. Inicia sesión para sincronizar.',true);return;}
+   if(!session){cloudUser=null;cloudAccess=false;cloudBooks=[];cloudReady=false;cloudStatus('No hay sesión activa. Inicia sesión para sincronizar.',true);return;}
    cloudUser=session.user;
    const {data:membership,error:membershipError}=await cloud.from('space_members').select('space_id').eq('space_id',SPACE_ID).eq('user_id',cloudUser.id).maybeSingle();
     if(membershipError)throw membershipError;
