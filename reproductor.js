@@ -66,8 +66,6 @@
             const solicitud = pendiente;
             pendiente = null;
             reproducirId(solicitud.videoId, solicitud.silencioso);
-          } else {
-            precargarPorAdelantado();
           }
         },
         onStateChange: function (e) {
@@ -102,9 +100,10 @@
      3) REPRODUCIR
      ----------------------------------------------------------------- */
   function reproducirId(videoId, silencioso) {
-    if (!videoId || !player) return;
-    if (!apiLista || !player.loadVideoById) {
+    if (!videoId) return;
+    if (!apiLista || !player || !player.loadVideoById) {
       pendiente = { videoId: videoId, silencioso: !!silencioso };
+      cargarAPI();
       return;
     }
     player.loadVideoById(videoId);
@@ -176,6 +175,7 @@
     cancionActual = Object.assign({ categoria: "amor" }, cancion);
     if (!apiLista || !player || !player.loadVideoById) {
       pendiente = { videoId: cancion.youtubeId, silencioso: false };
+      cargarAPI();
       actualizarUI();
       return;
     }
@@ -239,8 +239,6 @@
   /* -----------------------------------------------------------------
      5) INICIO
      ----------------------------------------------------------------- */
-  cargarAPI();
-
   window.SorpresaReproductor = {
     reproducirCategoria: reproducirCategoria,
     reproducirDia: reproducirDia,
