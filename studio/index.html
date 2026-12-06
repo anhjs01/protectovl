@@ -1178,17 +1178,51 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    projectId=data.id;try{localStorage.setItem(PROJECT_KEY,projectId)}catch(e){}
    return projectId;
  }
+ async function cloudDocument(serialized){
+   const parsed=JSON.parse(serialized);
+   const id=await ensureProject();
+   const assets=[];
+   for(const layer of (parsed.layers||[])){
+     if(layer.type!=='image'||!/^data:image\//i.test(layer.src||''))continue;
+     const blob=await fetch(layer.src).then(r=>r.blob());
+     const mime=blob.type||'image/png';
+     const digest=await crypto.subtle.digest('SHA-256',await blob.arrayBuffer());
+     const hash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+     const ext=({ 'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/gif':'gif','image/svg+xml':'svg' })[mime]||'bin';
+     const path=SPACE+'/studio/'+id+'/'+hash+'.'+ext;
+     const {error:uploadError}=await client.storage.from('valentina-media').upload(path,blob,{upsert:true,contentType:mime,cacheControl:'31536000'});
+     if(uploadError)throw uploadError;
+     const row={project_id:id,space_id:SPACE,storage_path:path,file_name:String(layer.name||'Imagen').slice(0,180),mime_type:mime,size_bytes:blob.size,created_by:userId};
+     const {error:assetError}=await client.from('studio_assets').upsert(row,{onConflict:'storage_path'});
+     if(assetError)throw assetError;
+     layer.asset_path=path;
+     delete layer.src;
+     assets.push(path);
+   }
+   return {document:parsed,assets};
+ }
+ async function hydrateCloudDocument(document){
+   const parsed=typeof document==='string'?JSON.parse(document):structuredClone(document);
+   for(const layer of (parsed.layers||[])){
+     if(!layer.asset_path)continue;
+     const {data,error}=await client.storage.from('valentina-media').createSignedUrl(layer.asset_path,3600);
+     if(error)throw error;
+     layer.src=data.signedUrl;
+     delete layer.asset_path;
+   }
+   return parsed;
+ }
  async function saveProject(serialized){
    if(!cloudReady||!userId)return;
    const parsed=JSON.parse(serialized);
    const id=await ensureProject();
-   const {error}=await client.from('studio_projects').upsert({
-     id,space_id:SPACE,created_by:userId,last_edited_by:userId,
-     title:String(parsed.name||'Diseño sin título').slice(0,160),
-     document:parsed,current_version:1,updated_at:new Date().toISOString()
-   },{onConflict:'id'});
+   const cloud=await cloudDocument(serialized);
+   const {error}=await client.from('studio_projects').update({
+     last_edited_by:userId,title:String(parsed.name||'Diseño sin título').slice(0,160),
+     document:cloud.document,updated_at:new Date().toISOString()
+   }).eq('id',id);
    if(error)throw error;
-   status('Guardado en este dispositivo y en la nube');
+   status('Guardado local · proyecto y archivos en la nube');
  }
  function queueProject(serialized){
    if(saveTimer)clearTimeout(saveTimer);
@@ -1201,9 +1235,10 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
    const {data,error}=await client.from('studio_versions').select('version_number').eq('project_id',pid).order('version_number',{ascending:false}).limit(1);
    if(error)throw error;
    const next=(data?.[0]?.version_number||0)+1;
+   const cloud=await cloudDocument(serialized);
    const {error:insertError}=await client.from('studio_versions').insert({
      project_id:pid,space_id:SPACE,version_number:next,title:String(title||'Copia').slice(0,160),
-     document:JSON.parse(serialized),created_by:userId
+     document:cloud.document,created_by:userId
    });
    if(insertError)throw insertError;
    status('Copia guardada localmente y en la nube');
@@ -1256,7 +1291,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
        let localRaw=null;try{const req=indexedDB.open('creative-studio-storage-v1',1);localRaw=await new Promise(resolve=>{req.onerror=()=>resolve(null);req.onsuccess=()=>{try{const tx=req.result.transaction('records','readonly');const get=tx.objectStore('records').get('creative-studio-project-v2');get.onsuccess=()=>resolve(get.result?.value??null);get.onerror=()=>resolve(null)}catch(e){resolve(null)}}})}catch(e){}
        let localDoc=null;try{localDoc=typeof localRaw==='string'?JSON.parse(localRaw):localRaw}catch(e){}
        const localIsBlank=!localDoc||(Array.isArray(localDoc.layers)&&localDoc.layers.length===0&&localDoc.name==='Diseño sin título');
-       if(localIsBlank){projectId=remote.id;try{localStorage.setItem(PROJECT_KEY,projectId)}catch(e){};window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:remote.document}}));}
+       if(localIsBlank){projectId=remote.id;try{localStorage.setItem(PROJECT_KEY,projectId)}catch(e){};const hydrated=await hydrateCloudDocument(remote.document);window.dispatchEvent(new CustomEvent('vl-studio-cloud-restore',{detail:{document:hydrated}}));}
      }
    }
    status('Lienzo conectado · respaldo local activo');
