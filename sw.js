@@ -1,4 +1,4 @@
-const CACHE_NAME = "para-ti-pwa-v76";
+const CACHE_NAME = "para-ti-pwa-v77";
 const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
 const CORE = [
