@@ -104,7 +104,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
  const SUPABASE_URL='https://pvwxkobyyzgjqjcphwoi.supabase.co',SUPABASE_KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',SPACE_ID='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226',BUCKET='valentina-media';
  const {createClient}=await import('https://esm.sh/@supabase/supabase-js@2');
  const cloud=createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
- let cloudUser=null,cloudBooks=[],cloudReady=false,cloudBusy=false;
+ let cloudUser=null,cloudBooks=[],cloudReady=false,cloudBusy=false,cloudAccess=false;
  const cloudStatus=(message,isError=false)=>{const el=$('librarySyncStatus');if(el){el.textContent=message;el.style.color=isError?'#ffb6c1':'#d8c9e8'}};
  let db=null, dbPromise=null, pageScrollBefore='', lastTouchEnd=0, books=[], activeBookId=null, pdfDoc=null, pdfBookId=null, pdfPageNumber=1, pdfScale=1.15, selectedRects=[], selectedText='', drawingMode=false, drawingPoints=[], drawingPathData='',drawingPreviewPath=null,drawingFrame=0, noteEditRef=null, pinchStartDistance=0, pinchStartScale=1, selectedReaderAnnotation=null,readerUndo=[],readerRedo=[];
  const open=()=>{pageScrollBefore=document.body.style.overflow;document.body.style.overflow='hidden';modal.classList.add('open');$('bookUploadStatus').textContent='Selecciona un archivo PDF para añadirlo a la biblioteca.'}, close=()=>{modal.classList.remove('open');document.body.style.overflow=pageScrollBefore||''};
@@ -136,7 +136,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   if(error)throw error;return path;
  }
  function releaseLocalBookFiles(book,paths){
-  const next={...book,...paths};
+  const next={...book,...paths,cloudOwnerId:cloudUser?.id||book.cloudOwnerId||null};
   delete next.pdf;delete next.pdfData;delete next.cover;
   ['notes','highlights','drawings','readerAnnotations'].forEach(key=>{if(Array.isArray(next[key]))next[key]=next[key].map(item=>{if(!item?.image_path)return item;const clean={...item};delete clean.image;return clean;});});
   next.pdfType='application/pdf';next.localFilesReleased=true;
@@ -196,7 +196,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   if(priorError)throw priorError;
   const metadata={...(prior?.metadata||{}),genre:book.genre||'Otros',createdAt:book.createdAt||Date.now()};
   const cleanedMetadata={...metadata};
-  delete cleanedMetadata.bookmarks;delete cleanedMetadata.notes;delete cleanedMetadata.highlights;delete cleanedMetadata.readerAnnotations;delete cleanedMetadata.drawings;
+  delete cleanedMetadata.bookmarks;delete cleanedMetadata.notes;delete cleanedMetadata.highlights;delete cleanedMetadata.readerAnnotations;delete cleanedMetadata.drawings;delete cleanedMetadata.readerProgressByUser;
   const legacyProgress=prior?.metadata?.readerProgressByUser?.[cloudUser.id]||{};
   const progressRow={space_id:SPACE_ID,book_id:String(book.id),user_id:cloudUser.id,progress_page:Number(book.progressPage??legacyProgress.progressPage)||0,last_read_page:book.lastReadPage??legacyProgress.lastReadPage??null,last_read_at:book.lastReadAt?new Date(book.lastReadAt).toISOString():(legacyProgress.lastReadAt?new Date(legacyProgress.lastReadAt).toISOString():null),reading_status:book.readingStatus||legacyProgress.readingStatus||'pending',started_at:book.startedAt||legacyProgress.startedAt||null,finished_at:book.finishedAt||legacyProgress.finishedAt||null,rating:book.rating??legacyProgress.rating??null,updated_at:new Date().toISOString()};
   const row={id:String(book.id),space_id:SPACE_ID,title:book.title,author:book.author||null,description:book.description||null,cover_path:coverPath,file_path:filePath,file_name:(book.title||'libro')+'.pdf',mime_type:'application/pdf',file_size:pdf?.size||book.file_size||null,total_pages:book.totalPages||null,progress_page:0,last_read_page:null,last_read_at:null,reading_status:'pending',started_at:null,finished_at:null,rating:null,metadata,created_at:new Date(book.createdAt||Date.now()).toISOString(),updated_at:new Date().toISOString()};
@@ -244,7 +244,11 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    if(sessionError)throw sessionError;
    if(!session){cloudReady=false;cloudStatus('No hay sesión activa. Inicia sesión para sincronizar.',true);return;}
    cloudUser=session.user;
-   const {data:rows,error}=await cloud.from('books').select('id,title,author,description,metadata,total_pages,updated_at,file_path,cover_path,file_size,created_at').eq('space_id',SPACE_ID);
+   const {data:membership,error:membershipError}=await cloud.from('space_members').select('space_id').eq('space_id',SPACE_ID).eq('user_id',cloudUser.id).maybeSingle();
+    if(membershipError)throw membershipError;
+    if(!membership){cloudAccess=false;cloudReady=false;cloudBooks=[];cloudStatus('Esta cuenta todavía no forma parte de la biblioteca compartida.',true);return;}
+    cloudAccess=true;
+    const {data:rows,error}=await cloud.from('books').select('id,title,author,description,metadata,total_pages,updated_at,file_path,cover_path,file_size,created_at').eq('space_id',SPACE_ID);
    if(error)throw error;
    const remoteById=new Map((rows||[]).map(r=>[String(r.id),r]));
    const localBooks=await all(),localById=new Map(localBooks.map(book=>[String(book.id),book]));
@@ -252,6 +256,8 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    for(const book of localBooks){
     if(book.id==='vl-demo-pdf-001')continue;
     const remote=remoteById.get(String(book.id)),localStamp=Number(book.updatedAt||book.createdAt||0),remoteStamp=remote?.updated_at?new Date(remote.updated_at).getTime():0;
+     if(!remote&&book.remoteSynced){await tx('readwrite',st=>st.delete(book.id));continue;}
+     if(remote&&book.remoteSynced&&book.cloudOwnerId!==cloudUser.id){await tx('readwrite',st=>st.put({...book,cloudOwnerId:cloudUser.id}));}
     if(remote&&hasLegacyData(remote.metadata)){
      const legacy=remote.metadata||{},legacyProgress=legacy.readerProgressByUser?.[cloudUser.id]||{};
      const migrationBook={...legacy,...book,id:String(book.id),title:book.title||remote.title,author:book.author??remote.author,description:book.description??remote.description,totalPages:book.totalPages||remote.total_pages,file_path:remote.file_path,cover_path:remote.cover_path,file_size:book.file_size||remote.file_size,notes:book.notes?.length?book.notes:(legacy.notes||[]),highlights:book.highlights?.length?book.highlights:(legacy.highlights||[]),drawings:book.drawings?.length?book.drawings:(legacy.drawings||[]),readerAnnotations:book.readerAnnotations?.length?book.readerAnnotations:(legacy.readerAnnotations||[]),bookmarks:book.bookmarks?.length?book.bookmarks:(legacy.bookmarks||[]),progressPage:book.progressPage??legacyProgress.progressPage??0,lastReadPage:book.lastReadPage??legacyProgress.lastReadPage??null,lastReadAt:book.lastReadAt??legacyProgress.lastReadAt??null,readingStatus:book.readingStatus||legacyProgress.readingStatus||'pending',startedAt:book.startedAt||legacyProgress.startedAt||null,finishedAt:book.finishedAt||legacyProgress.finishedAt||null,rating:book.rating??legacyProgress.rating??null};
@@ -282,7 +288,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   $('bookGrid').querySelectorAll('.reading').forEach(btn=>btn.addEventListener('click',()=>openReading(btn.dataset.id)));
  }
  async function refresh(){
-  const local=await all(),merged=new Map(local.map(b=>[String(b.id),b]));
+  const local=await all(),visibleLocal=local.filter(b=>!b.remoteSynced||!cloudUser||cloudAccess&&(!b.cloudOwnerId||b.cloudOwnerId===cloudUser.id)),merged=new Map(visibleLocal.map(b=>[String(b.id),b]));
   for(const remote of cloudBooks){const prior=merged.get(String(remote.id))||{};merged.set(String(remote.id),{...remote,...prior,pdfUrl:remote.pdfUrl||prior.pdfUrl,coverUrlRemote:remote.coverUrlRemote||prior.coverUrlRemote,notes:remote.notes??prior.notes??[],highlights:remote.highlights??prior.highlights??[],drawings:remote.drawings??prior.drawings??[],readerAnnotations:remote.readerAnnotations??prior.readerAnnotations??[],bookmarks:remote.bookmarks??prior.bookmarks??[]});}
   books=[...merged.values()];render();
  }
@@ -345,8 +351,9 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
   if(!confirm('¿Eliminar "'+b.title+'" de la biblioteca compartida? También se borrará el PDF de la nube.'))return;
   try{
    if(b.remoteSynced){
-    const paths=[b.file_path,b.cover_path].filter(Boolean);
-    if(paths.length){const {error:storageError}=await cloud.storage.from(BUCKET).remove(paths);if(storageError)throw storageError;}
+    const {data:noteFiles,error:noteFilesError}=await cloud.from('book_notes').select('image_path').eq('space_id',SPACE_ID).eq('book_id',String(id));if(noteFilesError)throw noteFilesError;
+     const paths=[b.file_path,b.cover_path,...(noteFiles||[]).map(item=>item.image_path)].filter(Boolean);
+    if(paths.length){const {error:storageError}=await cloud.storage.from(BUCKET).remove([...new Set(paths)]);if(storageError)throw storageError;}
     const {error}=await cloud.from('books').delete().eq('id',String(id)).eq('space_id',SPACE_ID);if(error)throw error;
    }
    await tx('readwrite',st=>st.delete(id));cloudBooks=cloudBooks.filter(x=>String(x.id)!==String(id));await refresh();cloudStatus('Libro eliminado de la biblioteca compartida.');
