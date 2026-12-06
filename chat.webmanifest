@@ -1,0 +1,27 @@
+{
+  "id": "./chat.html",
+  "name": "Nuestro chat",
+  "short_name": "Chat",
+  "description": "El espacio para conversar y compartir recuerdos.",
+  "lang": "es",
+  "start_url": "./chat.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10091f",
+  "theme_color": "#10091f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-chat.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
