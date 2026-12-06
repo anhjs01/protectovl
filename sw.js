@@ -1,4 +1,4 @@
-const CACHE_NAME = "para-ti-pwa-v52";
+const CACHE_NAME = "para-ti-pwa-v53";
 const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
 const CORE = [
@@ -46,9 +46,19 @@ self.addEventListener("fetch", event => {
     fetch(event.request).then(response => {
       if (response && response.ok) {
         const copy = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy).catch(() => {}));
       }
       return response;
-    }).catch(() => caches.match(event.request).then(cached => cached || caches.match(asset("index.html"))))
+    }).catch(async () => {
+      const cached = await caches.match(event.request);
+      if (cached) return cached;
+      if (event.request.mode === "navigate") {
+        return new Response("No hay conexión disponible. Vuelve a intentarlo.", {
+          status: 503,
+          headers: { "Content-Type": "text/plain; charset=utf-8" }
+        });
+      }
+      return Response.error();
+    })
   );
 });
