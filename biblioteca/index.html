@@ -121,13 +121,13 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
  async function uploadBookFile(path,blob){
   if(blob.size>6*1024*1024){
    const tusModule=await import('https://esm.sh/tus-js-client@4');
-   const tus=tusModule.default||tusModule;
+   const TusUpload=tusModule.Upload||tusModule.default?.Upload;if(!TusUpload)throw new Error('No se pudo inicializar la subida reanudable del PDF.');
    const {data:{session},error:sessionError}=await cloud.auth.getSession();
    if(sessionError)throw sessionError;
    if(!session?.access_token)throw new Error('La sesión expiró. Inicia sesión nuevamente para subir el PDF.');
    const endpoint='https://pvwxkobyyzgjqjcphwoi.storage.supabase.co/storage/v1/upload/resumable';
    await new Promise((resolve,reject)=>{
-    const upload=new tus.Upload(blob,{endpoint,retryDelays:[0,3000,5000,10000,20000],headers:{authorization:'Bearer '+session.access_token,apikey:SUPABASE_KEY,'x-upsert':'true'},uploadDataDuringCreation:true,removeFingerprintOnSuccess:true,chunkSize:6*1024*1024,metadata:{bucketName:BUCKET,objectName:path,contentType:blob.type||'application/octet-stream',cacheControl:'3600'},onError:reject,onSuccess:resolve});
+    const upload=new TusUpload(blob,{endpoint,retryDelays:[0,3000,5000,10000,20000],headers:{authorization:'Bearer '+session.access_token,apikey:SUPABASE_KEY,'x-upsert':'true'},uploadDataDuringCreation:true,removeFingerprintOnSuccess:true,chunkSize:6*1024*1024,metadata:{bucketName:BUCKET,objectName:path,contentType:blob.type||'application/octet-stream',cacheControl:'3600'},onError:reject,onSuccess:resolve});
     upload.findPreviousUploads().then(previous=>{if(previous.length)upload.resumeFromPreviousUpload(previous[0]);upload.start()}).catch(reject);
    });
    return path;
@@ -178,14 +178,14 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
    if(sessionError)throw sessionError;
    if(!session){cloudReady=false;cloudStatus('No hay sesión activa. Inicia sesión para sincronizar.',true);return;}
    cloudUser=session.user;
-   const {data:rows,error}=await cloud.from('books').select('id,updated_at').eq('space_id',SPACE_ID);
+   const {data:rows,error}=await cloud.from('books').select('id,updated_at,file_path,cover_path').eq('space_id',SPACE_ID);
    if(error)throw error;
    const remoteById=new Map((rows||[]).map(r=>[String(r.id),r]));
    const localBooks=await all();
    for(const book of localBooks){
     if(book.id==='vl-demo-pdf-001')continue;
     const remote=remoteById.get(String(book.id)),localStamp=Number(book.updatedAt||book.createdAt||0),remoteStamp=remote?.updated_at?new Date(remote.updated_at).getTime():0;
-    if(!remote||localStamp>remoteStamp){const paths=await pushBookToCloud(book);const lean=releaseLocalBookFiles(book,paths);await tx('readwrite',st=>st.put(lean));}
+    if(!remote||localStamp>remoteStamp){const paths=await pushBookToCloud(book);const lean=releaseLocalBookFiles(book,paths);await tx('readwrite',st=>st.put(lean));}else if(remote.file_path&&(book.pdf||book.pdfData||book.cover)){const lean=releaseLocalBookFiles(book,{file_path:remote.file_path,cover_path:remote.cover_path,cloudFilePath:remote.file_path,cloudCoverPath:remote.cover_path,remoteSynced:true});await tx('readwrite',st=>st.put(lean));}
    }
    await loadCloudBooks();cloudReady=true;
    cloudStatus('Conectada · '+cloudBooks.length+' '+(cloudBooks.length===1?'libro':'libros')+' en la nube.');
