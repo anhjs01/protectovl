@@ -1,10 +1,11 @@
-const CACHE_NAME = "para-ti-pwa-v27";
+const CACHE_NAME = "para-ti-pwa-v28";
 const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
 const CORE = [
   asset("./"),
   asset("index.html"),
   asset("biblioteca/index.html"),
+  asset("studio/index.html"),
   asset("instantaneas.html"),
   asset("chat.html"),
   asset("instantaneas.webmanifest"),
