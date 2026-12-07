@@ -48,7 +48,7 @@
 <label class="admin-field">Dificultad del rompecabezas<select id="hotPuzzleSize"><option value="3">3 × 3 · Fácil</option><option value="4">4 × 4 · Normal</option><option value="5">5 × 5 · Difícil</option><option value="6">6 × 6 · Experto</option></select></label>
 <label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
-<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/*,.mov,.mp4,.webm" required><small id="hotVideoHint">Acepta vídeos del iPhone (.MOV), MP4 y WebM. Los MOV se convierten antes de subir.</small></label>
+<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/*,.mov,.mp4,.webm" required><small id="hotVideoHint">Acepta MOV de iPhone, MP4 y WebM. Los MOV se suben originales; añade una portada manual.</small></label>
 <div class="admin-field full hot-trim" id="hotTrimEditor" hidden>
 <strong>Editor de vídeo · recorta y comprime antes de subir</strong>
 <video id="hotTrimVideo" controls playsinline preload="metadata"></video>
@@ -465,7 +465,7 @@ function editHot(item){
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual; si reemplazas el vídeo y no eliges imagen, se genera automáticamente.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MOV de iPhone, MP4 o WebM · prepara los MOV antes de subir';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;$('hotPreview').required=false;$('hotTrimVideo').style.display='';$('hotTrimEditor').querySelector('.hot-trim-controls').hidden=false;$('hotTrimExport').hidden=false;$('hotTrimReset').hidden=false;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MOV de iPhone, MP4 o WebM · los MOV se suben originales con portada manual';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;$('hotPreview').required=false;$('hotTrimVideo').style.display='';$('hotTrimEditor').querySelector('.hot-trim-controls').hidden=false;$('hotTrimExport').hidden=false;$('hotTrimReset').hidden=false;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
