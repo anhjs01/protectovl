@@ -164,8 +164,11 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  await syncNow();
  const channel=client.channel('vl-snapshots-'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'snapshots',filter:'space_id=eq.'+SPACE_ID},()=>syncNow()).subscribe();
  window.addEventListener('online',syncNow);
- setInterval(syncNow,12000);
- window.addEventListener('beforeunload',()=>{client.removeChannel(channel);try{local?.close()}catch(e){}});
+// Realtime ya avisa de los cambios: el sondeo queda como respaldo,
+// más espaciado y pausado mientras la página está en segundo plano.
+const snapshotSyncTimer=setInterval(()=>{if(!document.hidden)syncNow()},60000);
+window.addEventListener('visibilitychange',()=>{if(!document.hidden)syncNow()});
+window.addEventListener('beforeunload',()=>{clearInterval(snapshotSyncTimer);client.removeChannel(channel);try{local?.close()}catch(e){}});
 })();
 </script>
 
