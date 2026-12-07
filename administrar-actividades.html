@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10091f"><title>Administrar actividades · Nuestro calendario</title><link rel="stylesheet" href="style.css">
 <style>
-.admin-wrap{position:relative;z-index:1;max-width:1000px;margin:auto;padding:28px 16px 70px}.admin-head{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:24px}.admin-head h1{font:600 clamp(2rem,6vw,3.4rem) "Playfair Display",Georgia,serif;margin:8px 0}.admin-card{padding:clamp(18px,4vw,30px);border:1px solid #e0cbff30;border-radius:24px;background:linear-gradient(145deg,#25183df2,#100a1df5);margin:16px 0}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.admin-field{display:grid;gap:7px;color:#eadcf7;font-size:.9rem}.admin-field input,.admin-field select,.admin-field textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ffffff2a;background:#0c0816;color:white;font:inherit}.admin-field textarea{min-height:90px;resize:vertical}.admin-field.full{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.admin-actions button,.activity-item button{border:1px solid #d8baff55;border-radius:12px;padding:11px 15px;color:#f8efff;background:#ffffff0b;cursor:pointer}.admin-actions .primary{background:#d7baff;color:#211333;font-weight:800}.admin-status{min-height:25px;color:#e7d8f7;line-height:1.5}.activity-list{display:grid;gap:10px}.activity-item{display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff08}.activity-item img{width:64px;height:64px;object-fit:cover;border-radius:10px}.activity-item .meta{flex:1;min-width:0}.activity-item small{display:block;color:#b9a9d0;margin-top:4px}.activity-item button{padding:8px 10px}.admin-note{color:#cbbbdc;line-height:1.55}.admin-hidden{display:none!important}@media(max-width:600px){.admin-grid{grid-template-columns:1fr}.admin-field.full{grid-column:auto}.activity-item{align-items:flex-start;flex-wrap:wrap}.activity-item .meta{min-width:calc(100% - 90px)}}
+.admin-wrap{position:relative;z-index:1;max-width:1000px;margin:auto;padding:28px 16px 70px}.admin-head{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:24px}.admin-head h1{font:600 clamp(2rem,6vw,3.4rem) "Playfair Display",Georgia,serif;margin:8px 0}.admin-card{padding:clamp(18px,4vw,30px);border:1px solid #e0cbff30;border-radius:24px;background:linear-gradient(145deg,#25183df2,#100a1df5);margin:16px 0}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.admin-field{display:grid;gap:7px;color:#eadcf7;font-size:.9rem}.admin-field input,.admin-field select,.admin-field textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ffffff2a;background:#0c0816;color:white;font:inherit}.admin-field textarea{min-height:90px;resize:vertical}.admin-field.full{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.admin-actions button,.activity-item button{border:1px solid #d8baff55;border-radius:12px;padding:11px 15px;color:#f8efff;background:#ffffff0b;cursor:pointer}.admin-actions .primary{background:#d7baff;color:#211333;font-weight:800}.admin-status{min-height:25px;color:#e7d8f7;line-height:1.5}.activity-list{display:grid;gap:10px}.activity-item{display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff08}.activity-item img{width:64px;height:64px;object-fit:cover;border-radius:10px}.activity-item .meta{flex:1;min-width:0}.activity-item small{display:block;color:#b9a9d0;margin-top:4px}.activity-item button{padding:8px 10px}.admin-note{color:#cbbbdc;line-height:1.55}.admin-hidden{display:none!important}.hot-trim{display:grid;gap:12px;padding:16px;border:1px solid #d8baff55;border-radius:16px;background:#0c081688}.hot-trim video{width:100%;max-height:360px;background:#05030a;border-radius:12px}.hot-trim-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hot-trim input[type=range]{width:100%;accent-color:#d7baff}.hot-trim small{color:#cbbbdc}.hot-trim progress{width:100%;height:12px;accent-color:#d7baff}@media(max-width:600px){.hot-trim-controls{grid-template-columns:1fr}@media(max-width:600px){.admin-grid{grid-template-columns:1fr}.admin-field.full{grid-column:auto}.activity-item{align-items:flex-start;flex-wrap:wrap}.activity-item .meta{min-width:calc(100% - 90px)}}
 </style></head><body><div class="sky" aria-hidden="true"><div class="glow glow--1"></div><div class="glow glow--2"></div><div class="glow glow--3"></div><div id="stars" class="stars"></div></div>
 <main class="admin-wrap"><header class="admin-head"><div><a href="calendario.html" style="color:#eadbff;text-decoration:none">← Volver al calendario</a><p class="calendario-kicker">✦ PANEL PRIVADO</p><h1>Centro de control del calendario</h1><p class="admin-note">Selecciona un día, personaliza sus textos y añade los eventos que quieras. Todo se administra desde un único lugar.</p></div><a class="btn" href="calendario.html">Ver calendario ↗</a></header>
 <section class="admin-card admin-hidden" id="dayControlCenter"><h2>Centro de control de días</h2><p class="admin-note">Elige un día, personaliza su contenido y añade los eventos que quieras desde aquí. Las configuraciones cambian según el tipo de evento.</p><div class="admin-grid"><label class="admin-field">Día del calendario<select id="controlDay" required></select></label><label class="admin-field">Añadir o editar evento<select id="controlEventType"><option value="puzzle">Arma Recuerdo · collage</option><option value="music">Qué Suena · preguntas</option><option value="hot">HOT · sorpresa privada</option></select></label></div><div id="controlDaySummary" class="admin-note" aria-live="polite"></div><div id="controlContentSlot"></div><div id="controlEventSlot"><div id="controlPuzzleSlot"></div><div id="controlMusicSlot"></div><div id="controlHotSlot"></div></div></section><section class="admin-card admin-hidden" id="editor"><h2 id="formTitle">Crear actividad</h2><form id="activityForm"><div class="admin-grid">
@@ -48,8 +48,19 @@
 <label class="admin-field">Dificultad del rompecabezas<select id="hotPuzzleSize"><option value="3">3 × 3 · Fácil</option><option value="4">4 × 4 · Normal</option><option value="5">5 × 5 · Difícil</option><option value="6">6 × 6 · Experto</option></select></label>
 <label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
-<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,.mp4" required><small id="hotVideoHint">Selecciona un MP4 (H.264). El límite global actual de Supabase parece ser 50 MB; recomendamos exportarlo en 45 MB o menos.</small></label>
-<label class="admin-field">Imagen previa / rompecabezas (opcional)<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp"><small id="hotPreviewHint">Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). Si quieres, puedes seleccionar otra imagen manualmente.</small></label>
+<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/*,.mp4,.mov,.m4v" required><small id="hotVideoHint">Selecciona un vídeo (MP4 o MOV). Podrás recortarlo y comprimirlo aquí hasta un máximo de 45 MB.</small></label>
+<div class="admin-field full hot-trim" id="hotTrimEditor" hidden>
+<strong>Editor de vídeo · recorta y comprime antes de subir</strong>
+<video id="hotTrimVideo" controls playsinline preload="metadata"></video>
+<div class="hot-trim-controls">
+<label class="admin-field">Inicio: <output id="hotTrimStartLabel">0:00</output><input id="hotTrimStart" type="range" min="0" max="1" step="0.1" value="0"></label>
+<label class="admin-field">Final: <output id="hotTrimEndLabel">0:00</output><input id="hotTrimEnd" type="range" min="1" max="1" step="0.1" value="1"></label>
+</div>
+<small id="hotTrimInfo">Elige el fragmento y comprímelo automáticamente para que el archivo final no supere 45 MB.</small>
+<div class="admin-actions"><button type="button" id="hotTrimExport">Recortar y comprimir a máximo 45 MB</button><button type="button" id="hotTrimReset">Restablecer selección</button></div>
+<progress id="hotTrimProgress" max="100" value="0" hidden></progress>
+<p class="admin-status" id="hotTrimStatus" role="status"></p>
+</div><label class="admin-field">Imagen previa / rompecabezas (opcional)<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp"><small id="hotPreviewHint">Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). Si quieres, puedes seleccionar otra imagen manualmente.</small></label>
 <label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="hotEnabled" type="checkbox" checked style="width:auto"> Activar esta sorpresa en el día elegido</label>
 </div><div class="admin-actions"><button class="primary" id="saveHot" type="submit">Guardar vídeo HOT</button><button type="button" id="clearHot">Limpiar</button></div></form><p id="hotStatus" class="admin-status" role="status"></p><div class="activity-list" id="hotList"><p class="admin-note">Cargando vídeos…</p></div></section>
 <section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
@@ -274,8 +285,57 @@ async function deleteMusicQuestion(item){
  $('musicQuestionStatus').textContent='Pregunta eliminada.';await loadMusicQuestions();
 }
 
-const HOT_MAX_BYTES=45*1000*1000;
-const hotIsMp4=file=>!!file&&/\.mp4$/i.test(file.name||'')&&(!file.type||file.type==='video/mp4'||file.type==='application/octet-stream');
+const HOT_MAX_BYTES=45*1000*1000,HOT_TARGET_BYTES=44*1000*1000;
+let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0,hotAudioContext=null,hotAudioSource=null,hotAudioDestination=null;
+const hotFmtTime=v=>{const n=Math.max(0,Math.floor(Number(v)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
+function hotTrimStatus(m){$('hotTrimStatus').textContent=m}
+function hotTrimLabels(){const a=Number($('hotTrimStart').value),b=Number($('hotTrimEnd').value);$('hotTrimStartLabel').textContent=hotFmtTime(a);$('hotTrimEndLabel').textContent=hotFmtTime(b);$('hotTrimInfo').textContent='Fragmento: '+hotFmtTime(a)+' – '+hotFmtTime(b)+' ('+(b-a).toFixed(1)+' s). Tamaño máximo final: 45 MB.'}
+function hotTrimLoad(file){
+ hotPreparedVideo=null;hotTrimSource=file;if(hotTrimUrl)URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=URL.createObjectURL(file);
+ const v=$('hotTrimVideo');v.src=hotTrimUrl;$('hotTrimEditor').hidden=false;$('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;hotTrimStatus('Leyendo vídeo…');
+ v.onloadedmetadata=()=>{hotTrimDuration=v.duration;if(!Number.isFinite(v.duration)||v.duration<=0){hotTrimStatus('No se pudo leer la duración. Prueba con otro vídeo.');return}
+ const max=Math.max(1,Math.ceil(v.duration*10)/10);$('hotTrimStart').max=String(max);$('hotTrimStart').value='0';$('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(v.duration);hotTrimLabels();hotTrimStatus('Original: '+(file.size/1000000).toFixed(1)+' MB · '+hotFmtTime(v.duration)+'. Selecciona el fragmento y comprímelo.')}
+ $('hotTrimStart').oninput=()=>{const x=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=x)$('hotTrimEnd').value=String(Math.min(v.duration,x+1));hotTrimLabels();v.currentTime=x};
+ $('hotTrimEnd').oninput=()=>{const x=Number($('hotTrimEnd').value);if(x<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,x-1));hotTrimLabels()};
+ v.onerror=()=>hotTrimStatus('El navegador no pudo leer este vídeo. Intenta convertirlo a MP4 H.264.');
+}
+$('hotVideo').addEventListener('change',()=>{const f=$('hotVideo').files?.[0];hotPreparedVideo=null;if(f)hotTrimLoad(f);else $('hotTrimEditor').hidden=true});
+$('hotTrimReset').addEventListener('click',()=>{hotPreparedVideo=null;if(hotTrimSource)hotTrimStatus('Selección restablecida. Si el original supera 45 MB, comprímelo antes de guardar.')});
+async function hotExportAttempt(start,end,bitrate,attempt){
+ const v=$('hotTrimVideo'),duration=end-start;let stream=null,recorder=null,chunks=[],frame=0;
+ const seek=async t=>{if(Math.abs(v.currentTime-t)<.08)return;await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(new Error('El vídeo tardó demasiado en posicionarse.')),15000);v.addEventListener('seeked',()=>{clearTimeout(timer);resolve()},{once:true});v.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo leer el fragmento.'))},{once:true});v.currentTime=t})};
+ try{
+  v.pause();v.muted=false;await seek(start);
+  const c=document.createElement('canvas'),scale=Math.min(1,1280/v.videoWidth,720/v.videoHeight);c.width=Math.max(2,Math.round(v.videoWidth*scale));c.height=Math.max(2,Math.round(v.videoHeight*scale));
+  const ctx=c.getContext('2d');if(!ctx)throw new Error('No se pudo preparar el vídeo.');
+  ctx.drawImage(v,0,0,c.width,c.height);if(!c.captureStream||typeof MediaRecorder==='undefined')throw new Error('Este navegador no permite exportar vídeo. Actualiza Safari o Brave.');
+  stream=c.captureStream(24);
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(AC){if(!hotAudioContext){hotAudioContext=new AC();hotAudioSource=hotAudioContext.createMediaElementSource(v);hotAudioDestination=hotAudioContext.createMediaStreamDestination();hotAudioSource.connect(hotAudioDestination)}
+   if(hotAudioContext.state==='suspended')await hotAudioContext.resume();hotAudioDestination.stream.getAudioTracks().forEach(t=>stream.addTrack(t))}
+  const mime=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4'].find(t=>MediaRecorder.isTypeSupported?.(t));
+  if(!mime)throw new Error('Este navegador no permite exportar MP4. Prueba con Safari actualizado.');
+  const draw=()=>{if(v.readyState>=2){try{ctx.drawImage(v,0,0,c.width,c.height)}catch(e){}}if(!v.paused&&!v.ended)frame=requestAnimationFrame(draw)};frame=requestAnimationFrame(draw);
+  recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:bitrate,audioBitsPerSecond:96000});
+  const stopped=new Promise((resolve,reject)=>{recorder.ondataavailable=e=>{if(e.data?.size)chunks.push(e.data)};recorder.onerror=()=>reject(new Error('Falló la compresión. Prueba un fragmento más corto.'));recorder.onstop=resolve});
+  recorder.start(1000);v.ontimeupdate=()=>{const pct=Math.min(100,Math.max(0,(v.currentTime-start)/duration*100));$('hotTrimProgress').value=pct;hotTrimStatus('Comprimiendo · intento '+attempt+'/3 · '+Math.round(pct)+'%');if(v.currentTime>=end||v.ended){v.pause();if(recorder.state!=='inactive')recorder.stop()}};
+  await v.play();await stopped;v.ontimeupdate=null;const blob=new Blob(chunks,{type:recorder.mimeType||mime});if(!blob.size)throw new Error('No se generó el archivo.');
+  return new File([blob],'hot-comprimido.mp4',{type:'video/mp4',lastModified:Date.now()});
+ }finally{if(frame)cancelAnimationFrame(frame);v.ontimeupdate=null;if(recorder&&recorder.state!=='inactive'){try{recorder.stop()}catch(e){}}if(stream)stream.getTracks().forEach(t=>t.stop())}
+}
+$('hotTrimExport').addEventListener('click',async()=>{
+ if(!hotTrimSource)return;const start=Number($('hotTrimStart').value),end=Number($('hotTrimEnd').value),duration=end-start;
+ if(duration<1){hotTrimStatus('Selecciona al menos 1 segundo.');return}
+ if(!HTMLCanvasElement.prototype.captureStream||typeof MediaRecorder==='undefined'){hotTrimStatus('Este navegador no admite la compresión integrada. Actualiza Brave/Safari.');return}
+ const button=$('hotTrimExport');button.disabled=true;$('hotTrimProgress').hidden=false;$('hotTrimProgress').value=0;hotPreparedVideo=null;
+ try{let bitrate=Math.min(4500000,Math.max(180000,Math.floor((HOT_TARGET_BYTES*8*.88/duration)-96000)));
+  for(let attempt=1;attempt<=3;attempt++){hotTrimStatus('Preparando compresión a '+Math.round(bitrate/1000)+' kbps…');const output=await hotExportAttempt(start,end,bitrate,attempt);
+   if(output.size<=HOT_TARGET_BYTES){hotPreparedVideo=output;break}
+   bitrate=Math.max(120000,Math.floor(bitrate*HOT_TARGET_BYTES/output.size*.88));hotTrimStatus('Ajustando la calidad automáticamente para reducir el tamaño…')}
+  if(!hotPreparedVideo)throw new Error('No se logró bajar de 44 MB. Selecciona un fragmento más corto y vuelve a comprimir.');
+  $('hotTrimProgress').value=100;hotTrimStatus('Listo: '+(hotPreparedVideo.size/1000000).toFixed(1)+' MB · '+hotFmtTime(duration)+'. Ya puedes guardar el vídeo.');
+ }catch(e){hotPreparedVideo=null;hotTrimStatus(e.message||'No se pudo comprimir el vídeo.')}finally{button.disabled=false}
+});
 async function generarPreviewHot(videoFile){
  const url=URL.createObjectURL(videoFile);
  const video=document.createElement('video');
@@ -332,18 +392,18 @@ function editHot(item){
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual; si reemplazas el vídeo y no eliges imagen, se genera automáticamente.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MP4 (H.264) · máximo recomendado 45 MB';$('hotPreviewHint').textContent='Se intenta extraer automáticamente una portada del MP4. Si no funciona, selecciona una imagen JPG, PNG o WebP.';$('hotStatus').textContent='';
+ hotEditing=null;$('hotForm').reset();hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MP4 (H.264) · máximo recomendado 45 MB';$('hotPreviewHint').textContent='Se intenta extraer automáticamente una portada del MP4. Si no funciona, selecciona una imagen JPG, PNG o WebP.';$('hotStatus').textContent='';
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
  event.preventDefault();const button=$('saveHot');button.disabled=true;button.textContent='Subiendo…';
  const uploaded=[];let resetWarning='';
  try{
-  const day=Number($('hotDay').value),video=$('hotVideo').files?.[0],preview=$('hotPreview').files?.[0];
+  const day=Number($('hotDay').value),originalVideo=$('hotVideo').files?.[0],video=hotPreparedVideo||originalVideo,preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
-  if(!hotEditing&&!video)throw new Error('Selecciona el vídeo MP4.');
-  if(video&&!hotIsMp4(video))throw new Error('El archivo debe ser MP4. Convierte el vídeo usando códec H.264.');
-  if(video&&video.size>HOT_MAX_BYTES)throw new Error('El MP4 pesa '+(video.size/1000000).toFixed(1)+' MB. El límite global actual de Supabase parece ser 50 MB; exporta una versión de 45 MB o menos.');
+  if(!hotEditing&&!video)throw new Error('Selecciona un vídeo.');
+  if(originalVideo&&!hotPreparedVideo&&originalVideo.size>HOT_MAX_BYTES)throw new Error('El vídeo original supera 45 MB. Recórtalo y pulsa “Recortar y comprimir a máximo 45 MB” antes de guardar.');
+  if(video&&(!video.type.includes('video/mp4')||video.size>HOT_MAX_BYTES))throw new Error('El vídeo final debe ser MP4 y no superar 45 MB.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
   if(video){videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.mp4';const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:'video/mp4',upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
