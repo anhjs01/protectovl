@@ -121,7 +121,7 @@ button{font:inherit}
 .leyenda-punto{width:8px;height:8px;border-radius:50%;background:#b78cff;box-shadow:0 0 10px #b78cff}
 .leyenda-punto.completado{background:#e9b7dc}.leyenda-punto.bloqueado{background:#746984;box-shadow:none}
 .dias-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(7px,1.1vw,13px);width:min(1180px,100%);margin:0 auto}
-.dia-nodo{position:relative;min-width:0;aspect-ratio:1/1.05;border-radius:clamp(12px,1.5vw,20px);border:1px solid rgba(224,203,255,.14);background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;cursor:default;color:#e8dcf5;font-size:.75rem;transition:transform .22s,border-color .22s,box-shadow .22s,background .22s;overflow:visible;backdrop-filter:blur(8px)}
+.dia-nodo{position:relative;min-width:0;aspect-ratio:1/1.05;border-radius:clamp(12px,1.5vw,20px);border:1px solid rgba(224,203,255,.14);background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;cursor:default;color:#e8dcf5;font-size:.75rem;transition:transform .22s,border-color .22s,box-shadow .22s,background .22s;overflow:visible}
 .dia-nodo::before{content:"";position:absolute;inset:5px;border-radius:inherit;border:1px solid rgba(255,255,255,.035);pointer-events:none}
 .dia-nodo__numero{font-family:Inter,system-ui,sans-serif;font-size:clamp(.62rem,1vw,.78rem);letter-spacing:.04em;opacity:.75;font-variant-numeric:tabular-nums}
 .dia-nodo__icono{font-size:clamp(1.15rem,2.2vw,1.75rem);filter:drop-shadow(0 4px 9px #0005);transition:transform .25s}
