@@ -22,12 +22,28 @@
   const ACTIVITY_SPACE_ID = "3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
   let activityClient = null;
   let activitiesByDay = new Map();
+
+  let hotByDay = new Map();
+  async function cargarSorpresasHot() {
+    try { const {data,error}=await activityClient.functions.invoke("hot-video-access",{body:{action:"list"}});if(error)throw error;hotByDay=new Map((data?.items||[]).map(item=>[Number(item.day_number),item])); }
+    catch(error){console.warn("No se pudieron cargar las sorpresas HOT:",error)}
+  }
+  function agregarBotonHot(dia,contenedor){
+    const item=hotByDay.get(Number(dia));if(!item)return;
+    const link=document.createElement("a");link.className="actividad-dia actividad-hot";
+    link.href="arma-recuerdo.html?hot="+encodeURIComponent(item.id)+"&dia="+encodeURIComponent(item.day_number);
+    const title=document.createElement("strong");title.textContent=item.already_viewed?"✦ Sorpresa HOT abierta":"✦ "+(item.title||"Una sorpresa para ti");
+    const desc=document.createElement("span");desc.textContent=item.already_viewed?"Esta sorpresa ya fue descubierta.":(item.caption||"Reconstruye la imagen para descubrir lo que preparé.");
+    link.append(title,desc);contenedor.append(link);
+  }
+
   async function cargarActividadesPersonalizadas() {
     try {
       const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
       activityClient = createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
       const { data: { session } } = await activityClient.auth.getSession();
       if (!session) return;
+      await cargarSorpresasHot();
       const { data: activities, error } = await activityClient.from("calendar_activities")
         .select("id,day_number,activity_type,title,description,puzzle_size,enabled")
         .eq("space_id", ACTIVITY_SPACE_ID).eq("enabled", true);
@@ -78,6 +94,7 @@
     contenedor.appendChild(button);
   }
 
+  const hotStyle=document.createElement('style');hotStyle.textContent='.actividad-hot{border-color:#b77c4b!important;background:linear-gradient(120deg,#26180f,#17100d)!important}.actividad-hot strong{color:#ffd2a0!important}';document.head.append(hotStyle);
   function unirDias(...listas) {
     return [...new Set(listas.flat().map(Number).filter(n =>
       Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS
@@ -418,7 +435,7 @@
         song.textContent = "🎵 Canción de hoy";
         elContenido.appendChild(song);
       }
-      agregarBotonActividad(d.dia, elContenido);
+      agregarBotonActividad(d.dia, elContenido);agregarBotonHot(d.dia, elContenido);
       elDecoracion.textContent = "";
     } else if (pasoActual === 2) {
       const palabra = PALABRAS_DIA[d.dia - 1];
