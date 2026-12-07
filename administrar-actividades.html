@@ -32,6 +32,7 @@
 <p class="admin-note">Crea preguntas propias con cuatro respuestas, pistas y mensajes. Solo el administrador puede modificarlas; ambos miembros pueden jugar con ellas.</p>
 <form id="musicQuestionForm"><div class="admin-grid">
 <label class="admin-field full">Pregunta<textarea id="musicPrompt" maxlength="300" minlength="8" required placeholder="Ej. ¿Qué canción escuchábamos en aquel viaje?"></textarea></label>
+<label class="admin-field full">Canción asociada (opcional)<select id="musicTrack"><option value="">Sin canción asociada</option></select><small>Si eliges una, se reproducirá cuando aparezca esta pregunta y después de la primera respuesta.</small></label>
 <label class="admin-field">Respuesta correcta<input id="musicAnswer" maxlength="120" required placeholder="La respuesta correcta"></label>
 <label class="admin-field">Otras opciones (separadas por comas)<input id="musicDistractors" maxlength="400" required placeholder="Opción 2, Opción 3, Opción 4"></label>
 <label class="admin-field full">Pista (opcional)<input id="musicHint" maxlength="240" placeholder="Una pequeña pista para ayudarla…"></label>
@@ -51,7 +52,8 @@
 <label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="hotEnabled" type="checkbox" checked style="width:auto"> Activar esta sorpresa en el día elegido</label>
 </div><div class="admin-actions"><button class="primary" id="saveHot" type="submit">Guardar vídeo HOT</button><button type="button" id="clearHot">Limpiar</button></div></form><p id="hotStatus" class="admin-status" role="status"></p><div class="activity-list" id="hotList"><p class="admin-note">Cargando vídeos…</p></div></section>
 <section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
-<script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script type="module">
+<script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script src="catalogo-canciones.js"></script>
+<script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 const URL='https://pvwxkobyyzgjqjcphwoi.supabase.co',KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',SPACE='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226',BUCKET='valentina-activities';
 const db=createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
@@ -64,7 +66,7 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();$('hotEditor').classList.remove('admin-hidden');await loadHotVideos();$('musicQuestionsEditor').classList.remove('admin-hidden');await loadMusicQuestions();
+ $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();$('hotEditor').classList.remove('admin-hidden');await loadHotVideos();$('musicQuestionsEditor').classList.remove('admin-hidden');populateMusicTrackOptions();await loadMusicQuestions();
 }
 const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
 function populateContentDays(){
@@ -169,6 +171,31 @@ $('activityForm').addEventListener('submit',async event=>{
 });
 
 
+function populateMusicTrackOptions(){
+ const select=$('musicTrack');if(!select||typeof CATALOGO_CANCIONES==='undefined')return;
+ const current=select.value;select.replaceChildren();
+ const none=document.createElement('option');none.value='';none.textContent='Sin canción asociada';select.append(none);
+ Object.keys(CATALOGO_CANCIONES).forEach(category=>{
+  const group=document.createElement('optgroup');group.label=category.charAt(0).toUpperCase()+category.slice(1);
+  (CATALOGO_CANCIONES[category]||[]).forEach(song=>{
+   if(!song||!song.youtubeId||!song.titulo||!song.artista)return;
+   const option=document.createElement('option');option.value=song.youtubeId;
+   option.textContent=song.titulo+' · '+song.artista;option.dataset.category=category;
+   group.append(option);
+  });
+  if(group.children.length)select.append(group);
+ });
+ select.value=current;
+}
+function getSelectedMusicTrack(){
+ const select=$('musicTrack');if(!select||!select.value)return null;
+ const option=select.selectedOptions[0];const category=option?.parentElement?.label?.toLowerCase()||'amor';
+ for(const key of Object.keys(CATALOGO_CANCIONES||{})){
+  const song=(CATALOGO_CANCIONES[key]||[]).find(item=>item.youtubeId===select.value);
+  if(song)return {titulo:song.titulo,artista:song.artista,youtubeId:song.youtubeId,categoria:key};
+ }
+ return null;
+}
 async function loadMusicQuestions(){
  const {data,error}=await db.from('music_game_questions').select('*').eq('space_id',SPACE).order('created_at',{ascending:false});
  if(error)throw error;musicQuestions=data||[];renderMusicQuestions();
@@ -180,7 +207,7 @@ function renderMusicQuestions(){
   const row=document.createElement('article');row.className='activity-item';
   const meta=document.createElement('div');meta.className='meta';
   const title=document.createElement('strong');title.textContent=item.prompt;
-  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Respuesta: '+item.answer+' · '+(Array.isArray(item.options)?item.options.length:0)+' opciones';
+  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Respuesta: '+item.answer+' · '+(Array.isArray(item.options)?item.options.length:0)+' opciones'+(item.track_data?' · '+item.track_data.titulo+' / '+item.track_data.artista:' · Sin canción');
   meta.append(title,detail);
   const edit=document.createElement('button');edit.type='button';edit.textContent='Editar';edit.addEventListener('click',()=>editMusicQuestion(item));
   const toggle=document.createElement('button');toggle.type='button';toggle.textContent=item.enabled?'Desactivar':'Activar';toggle.addEventListener('click',()=>toggleMusicQuestion(item));
@@ -193,12 +220,12 @@ function editMusicQuestion(item){
  $('musicPrompt').value=item.prompt;$('musicAnswer').value=item.answer;
  $('musicDistractors').value=(item.options||[]).filter(x=>x!==item.answer).join(', ');
  $('musicHint').value=item.hint||'';$('musicSuccess').value=item.success_message||'¡Eso era!';
- $('musicExplanation').value=item.explanation||'';$('musicEnabled').checked=item.enabled;
+ $('musicExplanation').value=item.explanation||'';$('musicTrack').value=item.track_data?.youtubeId||'';$('musicEnabled').checked=item.enabled;
  $('musicQuestionStatus').textContent='Editando pregunta existente.';window.scrollTo({top:$('musicQuestionsEditor').offsetTop,behavior:'smooth'});
 }
 function clearMusicQuestion(){
  musicQuestionEditing=null;$('musicQuestionForm').reset();$('musicEnabled').checked=true;
- $('musicSuccess').value='¡Sabía que lo recordarías!';$('musicQuestionStatus').textContent='';
+ $('musicSuccess').value='¡Sabía que lo recordarías!';$('musicTrack').value='';$('musicQuestionStatus').textContent='';
 }
 $('clearMusicQuestion').addEventListener('click',clearMusicQuestion);
 $('musicQuestionForm').addEventListener('submit',async event=>{
@@ -208,7 +235,7 @@ $('musicQuestionForm').addEventListener('submit',async event=>{
   const distractors=$('musicDistractors').value.split(',').map(x=>x.trim()).filter(Boolean);
   const options=Array.from(new Set([answer,...distractors]));
   if(!answer||options.length<3||options.length>6||options.length!==distractors.length+1)throw new Error('Escribe una respuesta correcta y entre 2 y 5 opciones distintas, separadas por comas.');
-  const payload={space_id:SPACE,prompt:$('musicPrompt').value.trim(),answer,options,hint:$('musicHint').value.trim(),success_message:$('musicSuccess').value.trim()||'¡Eso era!',explanation:$('musicExplanation').value.trim(),enabled:$('musicEnabled').checked,created_by:session.user.id,updated_at:new Date().toISOString()};
+  const payload={space_id:SPACE,prompt:$('musicPrompt').value.trim(),answer,options,hint:$('musicHint').value.trim(),success_message:$('musicSuccess').value.trim()||'¡Eso era!',explanation:$('musicExplanation').value.trim(),track_data:getSelectedMusicTrack(),enabled:$('musicEnabled').checked,created_by:session.user.id,updated_at:new Date().toISOString()};
   const result=musicQuestionEditing?await db.from('music_game_questions').update(payload).eq('id',musicQuestionEditing.id):await db.from('music_game_questions').insert(payload);
   if(result.error)throw result.error;
   $('musicQuestionStatus').textContent='Pregunta guardada. Ya aparecerá en las próximas partidas.';clearMusicQuestion();await loadMusicQuestions();
