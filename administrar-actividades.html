@@ -49,7 +49,7 @@
 <label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
 <label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">MP4 o WebM · máximo 200 MB</small></label>
-<label class="admin-field">Imagen previa / rompecabezas<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp" required><small id="hotPreviewHint">JPG, PNG o WebP · máximo 50 MB</small></label>
+<label class="admin-field">Imagen previa / rompecabezas (opcional)<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp"><small id="hotPreviewHint">Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). Si quieres, puedes seleccionar otra imagen manualmente.</small></label>
 <label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="hotEnabled" type="checkbox" checked style="width:auto"> Activar esta sorpresa en el día elegido</label>
 </div><div class="admin-actions"><button class="primary" id="saveHot" type="submit">Guardar vídeo HOT</button><button type="button" id="clearHot">Limpiar</button></div></form><p id="hotStatus" class="admin-status" role="status"></p><div class="activity-list" id="hotList"><p class="admin-note">Cargando vídeos…</p></div></section>
 <section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
@@ -274,6 +274,37 @@ async function deleteMusicQuestion(item){
  $('musicQuestionStatus').textContent='Pregunta eliminada.';await loadMusicQuestions();
 }
 
+async function generarPreviewHot(videoFile){
+ const url=URL.createObjectURL(videoFile);
+ const video=document.createElement('video');
+ video.preload='metadata';video.muted=true;video.playsInline=true;video.src=url;
+ try{
+  await new Promise((resolve,reject)=>{
+   const timer=setTimeout(()=>reject(new Error('El vídeo tardó demasiado en prepararse para generar la portada.')),15000);
+   video.onloadedmetadata=()=>{clearTimeout(timer);resolve()};
+   video.onerror=()=>{clearTimeout(timer);reject(new Error('No se pudo leer el vídeo para generar su portada.'))};
+   video.load();
+  });
+  if(!Number.isFinite(video.duration)||video.duration<=0)throw new Error('El vídeo no tiene una duración válida.');
+  const target=Math.min(6,Math.max(0.1,video.duration-0.15));
+  await new Promise((resolve,reject)=>{
+   const timer=setTimeout(()=>reject(new Error('No se pudo extraer un fotograma del vídeo. Puedes seleccionar una imagen manualmente.')),10000);
+   video.onseeked=()=>{clearTimeout(timer);resolve()};
+   video.onerror=()=>{clearTimeout(timer);reject(new Error('El navegador no pudo decodificar el fotograma.'))};
+   video.currentTime=target;
+  });
+  const width=video.videoWidth,height=video.videoHeight;
+  if(!width||!height)throw new Error('El vídeo no proporcionó dimensiones para la portada.');
+  const scale=Math.min(1,1280/Math.max(width,height));
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(width*scale));canvas.height=Math.max(1,Math.round(height*scale));
+  const context=canvas.getContext('2d');if(!context)throw new Error('No se pudo preparar la imagen previa.');
+  context.drawImage(video,0,0,canvas.width,canvas.height);
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',0.84));
+  if(!blob)throw new Error('No se pudo convertir el fotograma en imagen.');
+  return new File([blob],'hot-preview.jpg',{type:'image/jpeg',lastModified:Date.now()});
+ }finally{video.pause();video.removeAttribute('src');video.load();URL.revokeObjectURL(url)}
+}
 async function loadHotVideos(){
  const {data,error}=await db.from('hot_day_videos').select('*').eq('space_id',SPACE).order('day_number');
  if(error)throw error;hotVideos=data||[];await renderHotVideos();
@@ -296,10 +327,10 @@ async function renderHotVideos(){
 }
 function editHot(item){
  hotEditing=item;setControlDay(item.day_number);$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotPuzzleSize').value=String(item.puzzle_size||3);$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
- $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
+ $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual; si reemplazas el vídeo y no eliges imagen, se genera automáticamente.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
@@ -308,12 +339,18 @@ $('hotForm').addEventListener('submit',async event=>{
  try{
   const day=Number($('hotDay').value),video=$('hotVideo').files?.[0],preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
-  if(!hotEditing&&(!video||!preview))throw new Error('Selecciona el vídeo y su imagen previa.');
+  if(!hotEditing&&!video)throw new Error('Selecciona el vídeo. La imagen previa se generará automáticamente.');
   if(video&&(!['video/mp4','video/webm'].includes(video.type)||video.size>200*1024*1024))throw new Error('El vídeo debe ser MP4 o WebM y no superar 200 MB.');
-  if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa debe ser JPG, PNG o WebP y no superar 50 MB.');
+  if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
   if(video){const ext=video.type==='video/webm'?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
-  if(preview){const ext=preview.type==='image/png'?'png':preview.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,preview,{contentType:preview.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
+  let previewFile=preview;
+  if(!previewFile&&video){
+   $('hotStatus').textContent='Generando portada automáticamente desde el vídeo…';
+   previewFile=await generarPreviewHot(video);
+  }
+  if(previewFile){const ext=previewFile.type==='image/png'?'png':previewFile.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,previewFile,{contentType:previewFile.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
+  if(!previewPath)throw new Error('No hay imagen previa disponible. Selecciona una imagen manual o vuelve a subir el vídeo para generarla automáticamente.');
   const payload={space_id:SPACE,day_number:day,puzzle_size:Number($('hotPuzzleSize').value),title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
   const result=hotEditing?await db.from('hot_day_videos').update(payload).eq('id',hotEditing.id):await db.from('hot_day_videos').insert(payload);
   if(result.error)throw result.error;
