@@ -402,7 +402,7 @@ $('hotForm').addEventListener('submit',async event=>{
   const day=Number($('hotDay').value),originalVideo=$('hotVideo').files?.[0],video=hotPreparedVideo||originalVideo,preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
   if(!hotEditing&&!video)throw new Error('Selecciona un vídeo.');
-  if(originalVideo&&!hotPreparedVideo&&originalVideo.size>HOT_MAX_BYTES)throw new Error('El vídeo original supera 45 MB. Recórtalo y pulsa “Recortar y comprimir a máximo 45 MB” antes de guardar.');
+  if(originalVideo&&!hotPreparedVideo&&(!originalVideo.type.includes('video/mp4')||originalVideo.size>HOT_MAX_BYTES))throw new Error('Para subir este vídeo debes prepararlo primero. Recórtalo y pulsa “Recortar y comprimir a máximo 45 MB”; así también convertimos MOV a MP4.');
   if(video&&(!video.type.includes('video/mp4')||video.size>HOT_MAX_BYTES))throw new Error('El vídeo final debe ser MP4 y no superar 45 MB.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
