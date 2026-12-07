@@ -75,6 +75,8 @@ $('dayContentForm').addEventListener('submit',async event=>{
   const content={};
   const fields=[['categoria','contentCategory'],['icono','contentIcon'],['buenosDias','contentMorning'],['detalle','contentDetail'],['buenasNoches','contentNight'],['cancionUrl','contentSong']];
   fields.forEach(([key,id])=>{const value=$(id).value.trim();if(value)content[key]=value});
+  const songUrl=$('contentSong').value.trim();
+  if(songUrl && new URL(songUrl).protocol!=='https:')throw new Error('El enlace de canción debe usar HTTPS.');
   const tone=$('contentTone').value;if(tone)content.tono=tone;
   const paragraphs=$('contentMain').value.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);if(paragraphs.length)content.poema=paragraphs;
   const colors={principal:$('contentColorMain').value,suave:$('contentColorSoft').value,oscuro:$('contentColorDark').value};
