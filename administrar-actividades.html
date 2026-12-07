@@ -297,22 +297,37 @@ function hotTrimLabels(){
  $('hotTrimInfo').textContent='Fragmento seleccionado: '+hotFmtTime(start)+' – '+hotFmtTime(end)+' ('+(end-start).toFixed(1)+' s). Máximo 3 minutos.';
 }
 function hotTrimLoad(file){
- hotPreparedVideo=null;hotTrimSource=file;
+ hotPreparedVideo=null;hotTrimSource=file;hotTrimDuration=0;
  if(hotTrimUrl)URL.revokeObjectURL(hotTrimUrl);
- hotTrimUrl=URL.createObjectURL(file);const video=$('hotTrimVideo');video.pause();video.preload='auto';video.src=hotTrimUrl;$('hotTrimEditor').hidden=false;
- $('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;hotTrimStatus('Abriendo vídeo del iPhone…');
+ const video=$('hotTrimVideo');
+ video.pause();video.removeAttribute('src');video.load();
+ hotTrimUrl=URL.createObjectURL(file);video.preload='auto';video.src=hotTrimUrl;
+ $('hotTrimEditor').hidden=false;$('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;
+ $('hotTrimExport').disabled=true;$('hotTrimReset').disabled=true;
+ $('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;
+ hotTrimStatus('Archivo detectado: '+file.name+' ('+(file.size/1048576).toFixed(1)+' MB). Intentando leer el vídeo…');
+ let settled=false;
+ const fail=message=>{if(settled)return;settled=true;hotTrimDuration=0;$('hotTrimExport').disabled=true;$('hotTrimReset').disabled=false;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;hotTrimStatus(message)};
+ const timer=setTimeout(()=>fail('Brave detectó el archivo, pero no pudo cargar sus fotogramas. Es posible que este MOV use HEVC/HDR u otro códec que el reproductor no puede decodificar. No se puede convertir desde esta pantalla mientras el vídeo no se pueda reproducir.'),20000);
  video.onloadedmetadata=()=>{
+  if(settled)return;
   hotTrimDuration=video.duration;
-  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){hotTrimStatus('No se pudo leer la duración del vídeo.');return}
+  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){clearTimeout(timer);fail('El archivo se abrió, pero no se pudo leer la duración. Prueba con una exportación MP4.');return}
+  settled=true;clearTimeout(timer);
   const max=Math.max(1,Math.ceil(hotTrimDuration*10)/10);
   $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';
   $('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));
+  $('hotTrimStart').disabled=false;$('hotTrimEnd').disabled=false;$('hotTrimExport').disabled=false;$('hotTrimReset').disabled=false;
   hotTrimLabels();
-  hotTrimStatus('Original: '+(file.size/1048576).toFixed(1)+' MB · '+hotFmtTime(hotTrimDuration)+'. '+(hotIsMov(file)?'Es un MOV de iPhone: prepara el fragmento para convertirlo a MP4/WebM.':(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.')));
+  hotTrimStatus('Vídeo leído correctamente · '+hotFmtTime(hotTrimDuration)+'. '+(hotIsMov(file)?'Es un MOV de iPhone: prepara el fragmento para convertirlo a MP4/WebM.':(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.')));
  };
  $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
  $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
- video.onerror=()=>{const code=video.error?.code;const detail=code===3?'El iPhone guardó el vídeo con un códec que Safari no pudo decodificar.':code===4?'Formato o códec no compatible.':'Safari no pudo leer el archivo seleccionado.';hotTrimStatus(detail+' Prueba exportarlo desde Fotos como vídeo más compatible o selecciona otro MOV.');};
+ video.onerror=()=>{
+  clearTimeout(timer);const code=video.error?.code;
+  const detail=code===3?'Brave no pudo decodificar el vídeo (error de decodificación).':code===4?'Brave no reconoce el formato o códec de este MOV.':'Brave no pudo leer el archivo seleccionado.';
+  fail(detail+' El archivo sí fue seleccionado, pero el navegador no puede reproducirlo para convertirlo. Necesitamos una versión MP4 compatible (H.264).');
+ };
  video.load();
 }
 $('hotVideo').addEventListener('change',()=>{const file=$('hotVideo').files?.[0];hotPreparedVideo=null;if(file)hotTrimLoad(file);else $('hotTrimEditor').hidden=true});
