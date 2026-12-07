@@ -37,7 +37,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
     const meta=row.metadata||{},item={id:String(row.id),source:'chat',createdAt:new Date(row.created_at).getTime(),text:row.body||'',mediaType:row.attachment_type||undefined,mediaBlob,trimStart:meta.trimStart||0,trimEnd:meta.trimEnd||0,remoteSynced:true,authorId:row.sender_id,reactions:{}};
     await put(item);
    }
-   if(typeof window.load==='function')window.load();
+   // El evento centralizado actualiza la interfaz una sola vez.
    document.dispatchEvent(new Event('vl-chat-sync-updated'));
    status('Mensajes sincronizados en el espacio compartido.');
   }catch(error){console.warn('No se pudo sincronizar el chat:',error);status('El mensaje queda guardado en este dispositivo y se reintentará al recuperar la conexión.')}
@@ -47,8 +47,10 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
  document.addEventListener('vl-chat-sync-updated',()=>{if(typeof window.load==='function')window.load()});
  await sync();
  const channel=client.channel('vl-chat-'+user.id).on('postgres_changes',{event:'*',schema:'public',table:'chat_messages',filter:'space_id=eq.'+space},sync).subscribe();
- setInterval(sync,12000);
- window.addEventListener('beforeunload',()=>{client.removeChannel(channel);db.close()});
+ // Realtime cubre los cambios normales; este sondeo solo actúa como respaldo.
+ const chatSyncTimer=setInterval(()=>{if(!document.hidden)sync()},60000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
+ window.addEventListener('beforeunload',()=>{clearInterval(chatSyncTimer);client.removeChannel(channel);db.close()});
 })();
 </script>
 
