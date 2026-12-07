@@ -136,7 +136,7 @@ async function loadHotActivity(){
   activeHotActivity=item;uploadedImage=item.preview_url;imageMode='upload';imageModeSelect.value='upload';uploadWrap.hidden=true;cropControls.hidden=true;
   document.getElementById('image-name').textContent='Imagen secreta preparada para el Día '+item.day_number+'.';
   document.querySelector('.puzzle-options').hidden=true;document.getElementById('memories').hidden=true;saveMemoryButton.hidden=true;
-  difficultySelect.value='3';n=3;levelStartN=3;level=1;updateDifficultyCount();updatePreview();shuffle(true);
+  const hotSize=Math.max(3,Math.min(6,Number(item.puzzle_size)||3));difficultySelect.value=String(hotSize);n=hotSize;levelStartN=hotSize;level=1;updateDifficultyCount();updatePreview();shuffle(true);
   document.querySelector('.intro h1').textContent='DESCUBRE LA SORPRESA.';
   const intro=document.querySelector('.intro p');if(intro)intro.textContent=item.caption||'Reconstruye la imagen. Cuando todas las piezas encajen, descubrirás lo que preparé.';
   status.textContent='Día '+item.day_number+' · Completa el rompecabezas para descubrir tu sorpresa.';
