@@ -48,7 +48,7 @@
 <label class="admin-field">Dificultad del rompecabezas<select id="hotPuzzleSize"><option value="3">3 × 3 · Fácil</option><option value="4">4 × 4 · Normal</option><option value="5">5 × 5 · Difícil</option><option value="6">6 × 6 · Experto</option></select></label>
 <label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
-<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">MP4 o WebM · máximo 200 MB</small></label>
+<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">MP4 o WebM · máximo 500 MB</small></label>
 <label class="admin-field">Imagen previa / rompecabezas (opcional)<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp"><small id="hotPreviewHint">Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). Si quieres, puedes seleccionar otra imagen manualmente.</small></label>
 <label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="hotEnabled" type="checkbox" checked style="width:auto"> Activar esta sorpresa en el día elegido</label>
 </div><div class="admin-actions"><button class="primary" id="saveHot" type="submit">Guardar vídeo HOT</button><button type="button" id="clearHot">Limpiar</button></div></form><p id="hotStatus" class="admin-status" role="status"></p><div class="activity-list" id="hotList"><p class="admin-note">Cargando vídeos…</p></div></section>
@@ -340,7 +340,7 @@ $('hotForm').addEventListener('submit',async event=>{
   const day=Number($('hotDay').value),video=$('hotVideo').files?.[0],preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
   if(!hotEditing&&!video)throw new Error('Selecciona el vídeo. La imagen previa se generará automáticamente.');
-  if(video&&(!['video/mp4','video/webm'].includes(video.type)||video.size>200*1024*1024))throw new Error('El vídeo debe ser MP4 o WebM y no superar 200 MB.');
+  if(video&&(!['video/mp4','video/webm'].includes(video.type)||video.size>500*1024*1024))throw new Error('El vídeo debe ser MP4 o WebM y no superar 500 MB.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
   if(video){const ext=video.type==='video/webm'?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
