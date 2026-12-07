@@ -14,8 +14,21 @@
 <label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="activityEnabled" type="checkbox" checked style="width:auto"> Activar esta actividad en el calendario</label>
 </div><div class="admin-actions"><button class="primary" id="saveActivity" type="submit">Guardar actividad</button><button type="button" id="cancelEdit">Limpiar formulario</button></div></form><p id="adminStatus" class="admin-status" role="status"></p></section>
 <section class="admin-card admin-hidden" id="activitiesPanel"><h2>Actividades configuradas</h2><p class="admin-note">Puedes editar una actividad para cambiar su texto, imagen o dificultad, o desactivarla sin borrar su configuración.</p><div class="activity-list" id="activityList"><p>Cargando…</p></div></section>
-<section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
-<script type="module">
+<section class="admin-card admin-hidden" id="dayContentEditor"><h2>Personalizar el contenido de un día</h2><p class="admin-note">Los cambios se guardan en la nube y reemplazan solo los campos que completes. El contenido original se conserva si eliminas la personalización.</p><form id="dayContentForm"><div class="admin-grid">
+<label class="admin-field">Día que quieres editar<select id="contentDay" required></select></label>
+<label class="admin-field">Categoría o tema<input id="contentCategory" maxlength="70" placeholder="Ej. Una noche de cine"></label>
+<label class="admin-field">Icono del día<input id="contentIcon" maxlength="8" placeholder="🌙"></label>
+<label class="admin-field">Ambiente musical<select id="contentTone"><option value="">Conservar original</option><option value="amor">Amor</option><option value="filosofica">Filosófica</option><option value="hot">HOT</option></select></label>
+<label class="admin-field full">Buenos días<textarea id="contentMorning" maxlength="1800" placeholder="Saludo de la mañana…"></textarea></label>
+<label class="admin-field full">Mensaje principal<textarea id="contentMain" maxlength="4000" placeholder="Puedes escribir varios párrafos; separa cada uno con una línea en blanco."></textarea></label>
+<label class="admin-field full">Detalle o actividad<textarea id="contentDetail" maxlength="1800" placeholder="Una propuesta, una pregunta o un detalle especial…"></textarea></label>
+<label class="admin-field full">Buenas noches<textarea id="contentNight" maxlength="1800" placeholder="Despedida de la noche…"></textarea></label>
+<label class="admin-field full">Enlace de canción<input id="contentSong" type="url" placeholder="https://…"></label>
+<label class="admin-field">Color principal<input id="contentColorMain" type="color" value="#c9a7df"></label>
+<label class="admin-field">Color suave<input id="contentColorSoft" type="color" value="#f1e4fa"></label>
+<label class="admin-field">Color oscuro<input id="contentColorDark" type="color" value="#1a1024"></label>
+</div><div class="admin-actions"><button class="primary" id="saveDayContent" type="submit">Guardar contenido del día</button><button type="button" id="clearDayContent">Restaurar contenido original</button></div></form><p id="contentStatus" class="admin-status" role="status"></p></section><section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
+<script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 const URL='https://pvwxkobyyzgjqjcphwoi.supabase.co',KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',SPACE='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226',BUCKET='valentina-activities';
 const db=createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
@@ -28,8 +41,54 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');await loadActivities();
+ $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();
 }
+const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
+function populateContentDays(){
+ const select=$('contentDay');select.replaceChildren();
+ allCalendarDays.forEach(day=>{const option=document.createElement('option');option.value=String(day.dia);option.textContent='Día '+day.dia+' · '+day.categoria;select.append(option)});
+ select.addEventListener('change',loadDayContent);loadDayContent();
+}
+function originalDay(dayNumber){return allCalendarDays.find(item=>Number(item.dia)===Number(dayNumber))}
+async function loadDayContent(){
+ const day=Number($('contentDay').value),base=originalDay(day);if(!base)return;
+ const {data:row,error}=await db.from('calendar_day_overrides').select('content').eq('space_id',SPACE).eq('day_number',day).maybeSingle();
+ if(error){$('contentStatus').textContent=error.message;return}
+ const c=row?.content||{};
+ $('contentCategory').value=c.categoria??base.categoria??'';
+ $('contentIcon').value=c.icono??base.icono??'';
+ $('contentTone').value=c.tono??'';
+ $('contentMorning').value=c.buenosDias??base.buenosDias??'';
+ $('contentMain').value=Array.isArray(c.poema)?c.poema.join('\n\n'):(base.poema||[]).join('\n\n');
+ $('contentDetail').value=c.detalle??base.detalle??'';
+ $('contentNight').value=c.buenasNoches??base.buenasNoches??'';
+ $('contentSong').value=c.cancionUrl??base.cancionUrl??'';
+ $('contentColorMain').value=c.color?.principal??base.color?.principal??'#c9a7df';
+ $('contentColorSoft').value=c.color?.suave??base.color?.suave??'#f1e4fa';
+ $('contentColorDark').value=c.color?.oscuro??base.color?.oscuro??'#1a1024';
+ $('contentStatus').textContent=row?'Este día tiene cambios guardados.':'Mostrando el contenido original. Puedes modificar solo lo que quieras.';
+}
+$('dayContentForm').addEventListener('submit',async event=>{
+ event.preventDefault();const button=$('saveDayContent');button.disabled=true;button.textContent='Guardando…';
+ try{
+  const day=Number($('contentDay').value),base=originalDay(day);if(!base)throw new Error('Selecciona un día válido.');
+  const content={};
+  const fields=[['categoria','contentCategory'],['icono','contentIcon'],['buenosDias','contentMorning'],['detalle','contentDetail'],['buenasNoches','contentNight'],['cancionUrl','contentSong']];
+  fields.forEach(([key,id])=>{const value=$(id).value.trim();if(value)content[key]=value});
+  const tone=$('contentTone').value;if(tone)content.tono=tone;
+  const paragraphs=$('contentMain').value.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);if(paragraphs.length)content.poema=paragraphs;
+  const colors={principal:$('contentColorMain').value,suave:$('contentColorSoft').value,oscuro:$('contentColorDark').value};
+  if(colors.principal!==base.color?.principal||colors.suave!==base.color?.suave||colors.oscuro!==base.color?.oscuro)content.color=colors;
+  const {error}=await db.from('calendar_day_overrides').upsert({space_id:SPACE,day_number:day,content,updated_by:session.user.id,updated_at:new Date().toISOString()},{onConflict:'space_id,day_number'});
+  if(error)throw error;$('contentStatus').textContent='Cambios guardados. Al volver a abrir el calendario se mostrará esta versión.'; 
+ }catch(error){$('contentStatus').textContent=error.message||'No se pudo guardar.'}
+ finally{button.disabled=false;button.textContent='Guardar contenido del día'}
+});
+$('clearDayContent').addEventListener('click',async()=>{
+ const day=Number($('contentDay').value);if(!confirm('¿Restaurar el contenido original del Día '+day+'?'))return;
+ const {error}=await db.from('calendar_day_overrides').delete().eq('space_id',SPACE).eq('day_number',day);
+ if(error){$('contentStatus').textContent=error.message;return}await loadDayContent();$('contentStatus').textContent='Se restauró el contenido original del día.';
+});
 async function loadActivities(){
  const {data,error}=await db.from('calendar_activities').select('*').eq('space_id',SPACE).order('day_number');
  if(error)throw error;activities=data||[];renderActivities();
