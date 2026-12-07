@@ -6,7 +6,7 @@
   function crearFondo() {
     const contenedor = document.getElementById("stars");
     if (!contenedor) return;
-    const totalEstrellas = window.innerWidth < 560 ? 70 : 130;
+    const totalEstrellas = window.innerWidth < 560 ? 38 : 75;
     const frag = document.createDocumentFragment();
     for (let i = 0; i < totalEstrellas; i++) {
       const estrella = document.createElement("span");
@@ -20,7 +20,7 @@
       frag.appendChild(estrella);
     }
     const petalos = ["🌸", "✨", "🌷"];
-    const totalPetalos = window.innerWidth < 560 ? 6 : 10;
+    const totalPetalos = window.innerWidth < 560 ? 3 : 5;
     for (let i = 0; i < totalPetalos; i++) {
       const p = document.createElement("span"); p.className = "petalo";
       p.textContent = petalos[i % petalos.length]; p.style.left = Math.random() * 100 + "%";
@@ -47,6 +47,12 @@
     }
   }
   crearFondo();
+  // Detiene las animaciones decorativas cuando la página queda en segundo plano.
+  function sincronizarVisibilidad() {
+    document.body.classList.toggle("pagina-en-segundo-plano", document.hidden);
+  }
+  document.addEventListener("visibilitychange", sincronizarVisibilidad, { passive: true });
+  sincronizarVisibilidad();
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     window.addEventListener("load", () => navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(err => console.warn("No se pudo activar el modo instalable:", err)));
   }
