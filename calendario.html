@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-</head>
+<style>.actividad-dia{display:block;width:100%;margin:16px 0 4px;padding:15px 17px;border:1px solid rgba(224,203,255,.38);border-radius:16px;background:linear-gradient(120deg,rgba(116,74,160,.3),rgba(35,25,55,.8));color:#fff;text-align:left;cursor:pointer}.actividad-dia strong{display:block;color:#f4ddff;margin-bottom:5px}.actividad-dia span{display:block;color:#e1d3ed;font-size:.9rem;line-height:1.45}.actividad-dia:hover{border-color:#e6c3ff;transform:translateY(-1px)}</style></head>
 <body class="calendario-page">
 <div class="sky" aria-hidden="true"><div class="glow glow--1"></div><div class="glow glow--2"></div><div class="glow glow--3"></div><div id="stars" class="stars"></div></div>
 <main class="calendario-scene">
@@ -24,7 +24,7 @@
         <p class="calendario-progreso" id="textoProgreso">Día 1 de 400</p>
         <div class="barra-progreso" aria-label="Progreso del calendario"><div class="barra-progreso__relleno" id="barraRelleno"></div></div>
       </div>
-      <div class="calendario-acciones">
+      <div class="calendario-acciones"><a class="btn-instalar" id="activityAdminLink" href="administrar-actividades.html" hidden>Administrar actividades ↗</a>
         <a class="btn-lienzo" href="studio/index.html"><span aria-hidden="true">✧</span> Abrir Lienzo <span aria-hidden="true">↗</span></a>
         <a class="btn-instalar" href="cuenta.html" style="text-decoration:none">Mi cuenta ↗</a>
         <button type="button" class="btn-instalar" id="installHelpBtn"><span aria-hidden="true">▣</span> Instalar en mi teléfono</button>
