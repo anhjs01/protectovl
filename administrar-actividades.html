@@ -27,12 +27,20 @@
 <label class="admin-field">Color principal<input id="contentColorMain" type="color" value="#c9a7df"></label>
 <label class="admin-field">Color suave<input id="contentColorSoft" type="color" value="#f1e4fa"></label>
 <label class="admin-field">Color oscuro<input id="contentColorDark" type="color" value="#1a1024"></label>
-</div><div class="admin-actions"><button class="primary" id="saveDayContent" type="submit">Guardar contenido del día</button><button type="button" id="clearDayContent">Restaurar contenido original</button></div></form><p id="contentStatus" class="admin-status" role="status"></p></section><section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
+</div><div class="admin-actions"><button class="primary" id="saveDayContent" type="submit">Guardar contenido del día</button><button type="button" id="clearDayContent">Restaurar contenido original</button></div></form><p id="contentStatus" class="admin-status" role="status"></p></section><section class="admin-card admin-hidden" id="hotEditor"><h2>Días HOT · vídeos privados</h2><p class="admin-note">Estos vídeos se guardan en un bucket privado. Solo el administrador puede listarlos, reemplazarlos o eliminarlos. La reproducción para ella se conectará mediante autorización del servidor en la siguiente parte.</p><form id="hotForm"><div class="admin-grid">
+<label class="admin-field">Día del calendario<input id="hotDay" type="number" min="1" max="400" required></label>
+<label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
+<label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
+<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">MP4 o WebM · máximo 200 MB</small></label>
+<label class="admin-field">Imagen previa / rompecabezas<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp" required><small id="hotPreviewHint">JPG, PNG o WebP · máximo 50 MB</small></label>
+<label class="admin-field full" style="display:flex;align-items:center;gap:10px"><input id="hotEnabled" type="checkbox" checked style="width:auto"> Activar esta sorpresa en el día elegido</label>
+</div><div class="admin-actions"><button class="primary" id="saveHot" type="submit">Guardar vídeo HOT</button><button type="button" id="clearHot">Limpiar</button></div></form><p id="hotStatus" class="admin-status" role="status"></p><div class="activity-list" id="hotList"><p class="admin-note">Cargando vídeos…</p></div></section>
+<section class="admin-card" id="accessCard"><h2>Comprobando acceso…</h2><p class="admin-note" id="accessMessage">Se necesita una sesión de administrador para editar los días.</p></section></main>
 <script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 const URL='https://pvwxkobyyzgjqjcphwoi.supabase.co',KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',SPACE='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226',BUCKET='valentina-activities';
 const db=createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-const $=id=>document.getElementById(id);let session=null,editing=null,activities=[];
+const $=id=>document.getElementById(id);let session=null,editing=null,activities=[],hotEditing=null,hotVideos=[];
 function say(message){$('adminStatus').textContent=message}
 function safeText(node,value){node.textContent=value??''}
 async function boot(){
@@ -41,7 +49,7 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();
+ $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();$('hotEditor').classList.remove('admin-hidden');await loadHotVideos();
 }
 const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
 function populateContentDays(){
@@ -144,5 +152,60 @@ $('activityForm').addEventListener('submit',async event=>{
  }catch(error){if(uploadedPath)await db.storage.from(BUCKET).remove([uploadedPath]);say(error.message||'No se pudo guardar la actividad.');}
  finally{button.disabled=false;button.textContent='Guardar actividad'}
 });
+
+async function loadHotVideos(){
+ const {data,error}=await db.from('hot_day_videos').select('*').eq('space_id',SPACE).order('day_number');
+ if(error)throw error;hotVideos=data||[];await renderHotVideos();
+}
+async function renderHotVideos(){
+ const list=$('hotList');list.replaceChildren();
+ if(!hotVideos.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Aún no has subido vídeos HOT.';list.append(p);return}
+ for(const item of hotVideos){
+  const row=document.createElement('article');row.className='activity-item';
+  const {data:signed}=await db.storage.from('valentina-hot').createSignedUrl(item.preview_path,600);
+  const img=document.createElement('img');img.alt='Vista previa del día '+item.day_number;img.src=signed?.signedUrl||'';
+  const meta=document.createElement('div');meta.className='meta';const title=document.createElement('strong');title.textContent='Día '+item.day_number+' · '+item.title;
+  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Vídeo privado';meta.append(title,detail);
+  const edit=document.createElement('button');edit.type='button';edit.textContent='Editar';edit.addEventListener('click',()=>editHot(item));
+  const toggle=document.createElement('button');toggle.type='button';toggle.textContent=item.enabled?'Desactivar':'Activar';toggle.addEventListener('click',async()=>{const {error}=await db.from('hot_day_videos').update({enabled:!item.enabled,updated_at:new Date().toISOString()}).eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}await loadHotVideos()});
+  const remove=document.createElement('button');remove.type='button';remove.textContent='Eliminar';remove.addEventListener('click',()=>deleteHot(item));
+  row.append(img,meta,edit,toggle,remove);list.append(row);
+ }
+}
+function editHot(item){
+ hotEditing=item;$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
+ $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
+}
+function clearHotForm(){
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
+}
+$('clearHot').addEventListener('click',clearHotForm);
+$('hotForm').addEventListener('submit',async event=>{
+ event.preventDefault();const button=$('saveHot');button.disabled=true;button.textContent='Subiendo…';
+ const uploaded=[];
+ try{
+  const day=Number($('hotDay').value),video=$('hotVideo').files?.[0],preview=$('hotPreview').files?.[0];
+  if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
+  if(!hotEditing&&(!video||!preview))throw new Error('Selecciona el vídeo y su imagen previa.');
+  if(video&&(!['video/mp4','video/webm'].includes(video.type)||video.size>200*1024*1024))throw new Error('El vídeo debe ser MP4 o WebM y no superar 200 MB.');
+  if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa debe ser JPG, PNG o WebP y no superar 50 MB.');
+  let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
+  if(video){const ext=video.type==='video/webm'?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
+  if(preview){const ext=preview.type==='image/png'?'png':preview.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,preview,{contentType:preview.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
+  const payload={space_id:SPACE,day_number:day,title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
+  const result=hotEditing?await db.from('hot_day_videos').update(payload).eq('id',hotEditing.id):await db.from('hot_day_videos').insert(payload);
+  if(result.error)throw result.error;
+  const oldPaths=[];if(hotEditing){if(video&&hotEditing.video_path!==videoPath)oldPaths.push(hotEditing.video_path);if(preview&&hotEditing.preview_path!==previewPath)oldPaths.push(hotEditing.preview_path)}
+  if(oldPaths.length)await db.storage.from('valentina-hot').remove(oldPaths);
+  $('hotStatus').textContent='Vídeo y vista previa guardados en almacenamiento privado.';clearHotForm();await loadHotVideos();
+ }catch(error){if(uploaded.length)await db.storage.from('valentina-hot').remove(uploaded);$('hotStatus').textContent=error.message||'No se pudo guardar el vídeo.'}
+ finally{button.disabled=false;button.textContent='Guardar vídeo HOT'}
+});
+async function deleteHot(item){
+ if(!confirm('¿Eliminar el vídeo privado del Día '+item.day_number+' y su imagen previa?'))return;
+ const {error}=await db.from('hot_day_videos').delete().eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}
+ await db.storage.from('valentina-hot').remove([item.video_path,item.preview_path]);$('hotStatus').textContent='Sorpresa eliminada.';await loadHotVideos();
+}
+
 boot().catch(error=>{$('accessCard').querySelector('h2').textContent='No se pudo abrir el administrador';$('accessMessage').textContent=error.message||'Error de conexión';});
 </script><script src="comun.js"></script></body></html>
