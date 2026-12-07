@@ -323,7 +323,7 @@ $('hotTrimExport').addEventListener('click',async()=>{
  const formats=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm'];
  const mime=formats.find(type=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(type));
  if(!mime){hotTrimStatus('No hay un formato de exportación compatible en este navegador.');return}
- let stream=null,recorder=null,chunks=[];
+ let stream=null,recorder=null,chunks=[],animationFrame=0;
  try{
   $('hotTrimExport').disabled=true;$('hotTrimProgress').hidden=false;$('hotTrimProgress').value=0;
   hotTrimStatus('Preparando el vídeo en tiempo real. Mantén esta pantalla abierta.');
@@ -346,7 +346,6 @@ $('hotTrimExport').addEventListener('click',async()=>{
    hotAudioDestination.stream.getAudioTracks().forEach(track=>stream.addTrack(track));
   }
   if(!stream.getVideoTracks().length)throw new Error('No se pudo capturar la imagen del vídeo.');
-  let animationFrame=0;
   const drawFrame=()=>{if(video.readyState>=2){try{context.drawImage(video,0,0,canvas.width,canvas.height)}catch(e){}}if(!video.paused&&!video.ended)animationFrame=requestAnimationFrame(drawFrame)};
   animationFrame=requestAnimationFrame(drawFrame);
   recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:2200000,audioBitsPerSecond:96000});
@@ -377,6 +376,7 @@ $('hotTrimExport').addEventListener('click',async()=>{
   if(recorder&&recorder.state!=='inactive'){try{recorder.stop()}catch(e){}}
   hotTrimStatus(error.message||'No se pudo preparar el vídeo.');
  }finally{
+  video.pause();video.ontimeupdate=null;if(animationFrame)cancelAnimationFrame(animationFrame);
   if(stream)stream.getTracks().forEach(track=>track.stop());
   $('hotTrimExport').disabled=false;
  }
