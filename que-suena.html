@@ -53,14 +53,17 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
  <p class="game-question" id="game-question">Preparando una pregunta del catálogo…</p>
  <div class="game-options" id="game-options" role="group" aria-label="Respuestas posibles"></div>
  <p class="game-feedback" id="game-feedback" role="status" aria-live="polite">Elige una respuesta para empezar a jugar.</p>
- <div class="game-actions"><button class="primary" id="game-next" type="button" disabled>SIGUIENTE PREGUNTA →</button><button id="game-reset" type="button">REINICIAR JUEGO ↺</button></div>
+ <div class="game-actions"><button id="game-hint" type="button" disabled>VER PISTA</button><button class="primary" id="game-next" type="button" disabled>SIGUIENTE PREGUNTA →</button><button id="game-reset" type="button">REINICIAR JUEGO ↺</button></div>
  <div class="game-meta"><span id="question-count">PREGUNTAS DISPONIBLES: —</span><span>CATÁLOGO <strong>PROYECTO VL</strong></span></div>
 </section>
 </main>
 <footer>PROYECTO VL · CADA PREGUNTA TIENE SU PROPIA BANDA SONORA</footer>
 <script src="catalogo-canciones.js"></script>
 <script src="reproductor.js"></script>
-<script>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const supabase=createClient("https://pvwxkobyyzgjqjcphwoi.supabase.co","sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_");
+const SPACE="3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
 (function(){
  "use strict";
  const root=document.querySelector(".music-game");
@@ -69,6 +72,7 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
  const feedback=document.getElementById("game-feedback");
  const scoreEl=document.getElementById("game-score");
  const next=document.getElementById("game-next");
+ const hintButton=document.getElementById("game-hint");
  const reset=document.getElementById("game-reset");
  const streakEl=document.getElementById("game-streak");
  const musicNote=document.getElementById("music-note");
@@ -130,8 +134,7 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
    return shuffled(pool);
  }
  let questions=buildQuestions();
- let used=new Set(),current=null,round=0,score=0,streak=0,answered=false,musicStarted=false;
- countEl.textContent="PREGUNTAS DISPONIBLES: "+questions.length;
+ let used=new Set(),current=null,round=0,score=0,streak=0,answered=false,musicStarted=false,hintUsed=false;
  function updateScore(){
    scoreEl.textContent="PUNTOS "+score+" · RONDA "+(round+1);
    root.classList.remove("streak-2","streak-3","streak-4","streak-5");
@@ -152,7 +155,8 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
    return questions[index];
  }
  function render(){
-   current=pickQuestion();answered=false;
+   current=pickQuestion();answered=false;hintUsed=false;
+   hintButton.disabled=!current.hint;hintButton.textContent="VER PISTA";
    q.textContent=current.question;
    opts.replaceChildren();
    shuffled(current.options).forEach(function(answer){
@@ -174,7 +178,7 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
    root.classList.remove("is-correct","is-wrong","celebrate");
    if(answer===current.answer){
      score++;streak++;
-     feedback.textContent="¡Correcto! ✨ "+current.fact;
+     feedback.textContent=(current.successMessage||"¡Correcto! ✨")+(current.fact?" "+current.fact:"");
      root.classList.add("is-correct","celebrate");
      next.textContent="¡VAMOS CON OTRA! →";
    }else{
@@ -183,6 +187,7 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
      root.classList.add("is-wrong");
      next.textContent="INTENTAR OTRA VEZ →";
    }
+   hintButton.disabled=true;
    if(!musicStarted){
      musicStarted=true;
      musicText.textContent="Preparando la canción de esta pregunta…";
@@ -190,6 +195,7 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
    playCurrentTrack();
    updateScore();next.disabled=false;
  }
+ hintButton.addEventListener("click",function(){if(answered||hintUsed||!current||!current.hint)return;hintUsed=true;feedback.textContent="Pista: "+current.hint;hintButton.disabled=true;hintButton.textContent="PISTA MOSTRADA";});
  next.addEventListener("click",function(){if(!answered)return;render();});
  reset.addEventListener("click",function(){
    round=0;score=0;streak=0;used.clear();answered=false;
@@ -197,7 +203,25 @@ footer{max-width:920px;margin:32px auto 0;text-align:center;color:#b9a9d0;font:.
    feedback.textContent="Partida reiniciada. Vamos con otra ronda.";
    render();
  });
- render();
+ async function loadCustomQuestions(){
+   const {data:{session}}=await supabase.auth.getSession();
+   if(!session)return [];
+   const {data,error}=await supabase.from("music_game_questions").select("id,prompt,answer,options,hint,success_message,explanation").eq("space_id",SPACE).eq("enabled",true);
+   if(error)throw error;
+   return (data||[]).filter(item=>Array.isArray(item.options)&&item.options.includes(item.answer)).map(item=>({
+     type:"PERSONALIZADA",question:item.prompt,answer:item.answer,options:item.options,
+     hint:item.hint||"",successMessage:item.success_message||"¡Eso era!",
+     fact:item.explanation||"",track:null
+   }));
+ }
+ loadCustomQuestions().then(function(custom){
+   questions=shuffled(questions.concat(custom));
+   countEl.textContent="PREGUNTAS DISPONIBLES: "+questions.length;
+   render();
+ }).catch(function(){
+   countEl.textContent="PREGUNTAS DISPONIBLES: "+questions.length;
+   render();
+ });
 })();
 </script>
 </body>
