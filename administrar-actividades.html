@@ -287,7 +287,7 @@ async function deleteMusicQuestion(item){
 
 const HOT_MAX_BYTES=500*1024*1024,HOT_MAX_SECONDS=180;
 const hotIsMov=file=>!!file&&(/\.mov$/i.test(file.name||'')||String(file.type||'').toLowerCase()==='video/quicktime');
-const hotIsUploadFormat=file=>!!file&&['video/mp4','video/webm'].includes(String(file.type||'').toLowerCase());
+const hotIsUploadFormat=file=>!!file&&['video/mp4','video/webm','video/quicktime'].includes(String(file.type||'').toLowerCase());
 let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0,hotAudioContext=null,hotAudioSource=null,hotAudioDestination=null;
 const hotFmtTime=value=>{const n=Math.max(0,Math.floor(Number(value)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 function hotTrimStatus(message){$('hotTrimStatus').textContent=message}
@@ -299,38 +299,38 @@ function hotTrimLabels(){
 function hotTrimLoad(file){
  hotPreparedVideo=null;hotTrimSource=file;hotTrimDuration=0;
  if(hotTrimUrl)URL.revokeObjectURL(hotTrimUrl);
- const video=$('hotTrimVideo');
+ const video=$('hotTrimVideo'),controls=$('hotTrimEditor').querySelector('.hot-trim-controls');
  video.pause();video.removeAttribute('src');video.load();
- hotTrimUrl=URL.createObjectURL(file);video.preload='auto';video.src=hotTrimUrl;
  $('hotTrimEditor').hidden=false;$('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;
- $('hotTrimExport').disabled=true;$('hotTrimReset').disabled=true;
- $('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;
+ $('hotTrimExport').disabled=true;$('hotTrimReset').disabled=true;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;
+ if(hotIsMov(file)){
+  video.style.display='none';controls.hidden=true;$('hotTrimExport').hidden=true;$('hotTrimReset').hidden=true;
+  $('hotPreview').required=true;
+  $('hotPreviewHint').textContent='Obligatoria para archivos MOV: selecciona una imagen JPG, PNG o WebP para la portada y el rompecabezas.';
+  hotTrimStatus('MOV de iPhone detectado. No necesitas convertirlo: se subirá el archivo original de forma privada. Selecciona también una imagen de portada. Límite: 500 MB.');
+  return;
+ }
+ video.style.display='';controls.hidden=false;$('hotTrimExport').hidden=false;$('hotTrimReset').hidden=false;$('hotPreview').required=false;
+ $('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes seleccionar otra imagen manualmente.';
+ hotTrimUrl=URL.createObjectURL(file);video.preload='auto';video.src=hotTrimUrl;
  hotTrimStatus('Archivo detectado: '+file.name+' ('+(file.size/1048576).toFixed(1)+' MB). Intentando leer el vídeo…');
  let settled=false;
  const fail=message=>{if(settled)return;settled=true;hotTrimDuration=0;$('hotTrimExport').disabled=true;$('hotTrimReset').disabled=false;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;hotTrimStatus(message)};
- const timer=setTimeout(()=>fail('Brave detectó el archivo, pero no pudo cargar sus fotogramas. Es posible que este MOV use HEVC/HDR u otro códec que el reproductor no puede decodificar. No se puede convertir desde esta pantalla mientras el vídeo no se pueda reproducir.'),20000);
+ const timer=setTimeout(()=>fail('El navegador detectó el archivo, pero no pudo cargar sus fotogramas. Si es un MOV, puedes subirlo original y añadir una portada manual.'),20000);
  video.onloadedmetadata=()=>{
-  if(settled)return;
-  hotTrimDuration=video.duration;
-  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){clearTimeout(timer);fail('El archivo se abrió, pero no se pudo leer la duración. Prueba con una exportación MP4.');return}
-  settled=true;clearTimeout(timer);
-  const max=Math.max(1,Math.ceil(hotTrimDuration*10)/10);
-  $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';
-  $('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));
-  $('hotTrimStart').disabled=false;$('hotTrimEnd').disabled=false;$('hotTrimExport').disabled=false;$('hotTrimReset').disabled=false;
-  hotTrimLabels();
-  hotTrimStatus('Vídeo leído correctamente · '+hotFmtTime(hotTrimDuration)+'. '+(hotIsMov(file)?'Es un MOV de iPhone: prepara el fragmento para convertirlo a MP4/WebM.':(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.')));
+  if(settled)return;hotTrimDuration=video.duration;
+  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){clearTimeout(timer);fail('El archivo se abrió, pero no se pudo leer la duración.');return}
+  settled=true;clearTimeout(timer);const max=Math.max(1,Math.ceil(hotTrimDuration*10)/10);
+  $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';$('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));
+  $('hotTrimStart').disabled=false;$('hotTrimEnd').disabled=false;$('hotTrimExport').disabled=false;$('hotTrimReset').disabled=false;hotTrimLabels();
+  hotTrimStatus('Vídeo leído correctamente · '+hotFmtTime(hotTrimDuration)+'. '+(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.'));
  };
  $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
  $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
- video.onerror=()=>{
-  clearTimeout(timer);const code=video.error?.code;
-  const detail=code===3?'Brave no pudo decodificar el vídeo (error de decodificación).':code===4?'Brave no reconoce el formato o códec de este MOV.':'Brave no pudo leer el archivo seleccionado.';
-  fail(detail+' El archivo sí fue seleccionado, pero el navegador no puede reproducirlo para convertirlo. Necesitamos una versión MP4 compatible (H.264).');
- };
+ video.onerror=()=>{clearTimeout(timer);const code=video.error?.code;const detail=code===3?'El navegador no pudo decodificar el vídeo.':code===4?'El navegador no reconoce el formato o códec.':'El navegador no pudo leer el archivo seleccionado.';fail(detail+' Si es un MOV de iPhone, vuelve a seleccionarlo: podrás subirlo original con una portada manual.')};
  video.load();
 }
-$('hotVideo').addEventListener('change',()=>{const file=$('hotVideo').files?.[0];hotPreparedVideo=null;if(file)hotTrimLoad(file);else $('hotTrimEditor').hidden=true});
+$('hotVideo').addEventListener('change',()=>{const file=$('hotVideo').files?.[0];hotPreparedVideo=null;if(file)hotTrimLoad(file);else{$('hotTrimEditor').hidden=true;$('hotPreview').required=false;$('hotTrimVideo').style.display='';$('hotTrimEditor').querySelector('.hot-trim-controls').hidden=false;$('hotTrimExport').hidden=false;$('hotTrimReset').hidden=false}});
 $('hotTrimReset').addEventListener('click',()=>{hotPreparedVideo=null;if(hotTrimSource)hotTrimStatus('Se usará el original. Si supera 500 MB o 3 minutos, debes preparar un fragmento.')});
 $('hotTrimExport').addEventListener('click',async()=>{
  if(!hotTrimSource)return;
@@ -465,7 +465,7 @@ function editHot(item){
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual; si reemplazas el vídeo y no eliges imagen, se genera automáticamente.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MOV de iPhone, MP4 o WebM · prepara los MOV antes de subir';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MOV de iPhone, MP4 o WebM · prepara los MOV antes de subir';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;$('hotPreview').required=false;$('hotTrimVideo').style.display='';$('hotTrimEditor').querySelector('.hot-trim-controls').hidden=false;$('hotTrimExport').hidden=false;$('hotTrimReset').hidden=false;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
@@ -479,10 +479,11 @@ $('hotForm').addEventListener('submit',async event=>{
   if(originalVideo&&!hotPreparedVideo&&(hotIsMov(originalVideo)||!hotIsUploadFormat(originalVideo)||originalVideo.size>HOT_MAX_BYTES||Number($('hotTrimVideo').duration)>HOT_MAX_SECONDS))throw new Error(hotIsMov(originalVideo)?'El iPhone entregó un MOV. Pulsa “Preparar fragmento para subir” para convertirlo a MP4/WebM.':'Este vídeo debe prepararse antes de subir. Selecciona el fragmento y pulsa “Preparar fragmento para subir”.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
-  if(video){const ext=video.type.includes('webm')?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
+  if(video){const ext=video.type.includes('webm')?'webm':video.type.includes('quicktime')?'mov':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
   let previewFile=preview;
   if(!previewFile&&video){
-   $('hotStatus').textContent='Generando portada automáticamente desde el vídeo…';
+   if(hotIsMov(video))throw new Error('El MOV se puede subir original, pero necesitas seleccionar una imagen de portada manual (JPG, PNG o WebP).');
+   $('hotStatus').textContent='Generando portada automáticamente desde el vídeo…'
    previewFile=await generarPreviewHot(video);
   }
   if(previewFile){const ext=previewFile.type==='image/png'?'png':previewFile.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,previewFile,{contentType:previewFile.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
