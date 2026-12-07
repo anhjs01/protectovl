@@ -26,15 +26,17 @@ a{color:inherit}
 button{font:inherit}
 :focus-visible{outline:2px solid var(--violet-bright);outline-offset:4px}
 .sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.glow{position:absolute;border-radius:50%;filter:blur(72px);mix-blend-mode:screen;opacity:.55}
+.glow{position:absolute;border-radius:50%;filter:blur(58px);mix-blend-mode:screen;opacity:.48}
 .glow--1{width:48vmax;height:48vmax;left:-22vmax;top:-18vmax;background:radial-gradient(circle,#7041b4,transparent 68%)}
 .glow--2{width:48vmax;height:48vmax;right:-24vmax;bottom:-22vmax;background:radial-gradient(circle,#75366f,transparent 68%)}
 .glow--3{width:38vmax;height:38vmax;left:50%;top:45%;transform:translate(-50%,-50%);background:radial-gradient(circle,#9a70d51c,transparent 70%);opacity:.6}
 .stars{position:absolute;inset:0}
-.star{position:absolute;border-radius:50%;background:#fff4ff;box-shadow:0 0 8px #d9bdff;animation:twinkle ease-in-out infinite}
+.star{position:absolute;border-radius:50%;background:#fff4ff;box-shadow:0 0 5px #d9bdff;animation:twinkle ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:var(--min-op,.12);transform:scale(.8)}50%{opacity:var(--max-op,.9);transform:scale(1.35)}}
 .petalo{position:absolute;top:-5%;font-size:1.1rem;opacity:.38;filter:drop-shadow(0 0 8px #d9baff55);animation:caer linear infinite}
 @keyframes caer{0%{transform:translateY(0) translateX(0) rotate(0)}100%{transform:translateY(115vh) translateX(var(--drift,40px)) rotate(360deg)}}
+.pagina-en-segundo-plano .star,.pagina-en-segundo-plano .petalo{animation-play-state:paused!important}
+@media(max-width:640px){.glow{filter:blur(44px);opacity:.4}.star{box-shadow:0 0 4px #d9bdff}.petalo{filter:none}}
 .particula-vuelo{position:fixed;pointer-events:none;z-index:50;animation:estallar .9s ease-out forwards;will-change:transform,opacity}
 @keyframes estallar{0%{transform:translate(0,0) scale(.5);opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(1.2);opacity:0}}
 .titulo-grande,.modal-title{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600}
