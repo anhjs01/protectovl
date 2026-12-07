@@ -18,6 +18,44 @@
   let cloudProgressId = null;
   let cloudQueue = Promise.resolve();
 
+  /* ACTIVIDADES PERSONALIZADAS */
+  const ACTIVITY_SPACE_ID = "3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
+  let activityClient = null;
+  let activitiesByDay = new Map();
+  async function cargarActividadesPersonalizadas() {
+    try {
+      const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
+      activityClient = createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+      const { data: { session } } = await activityClient.auth.getSession();
+      if (!session) return;
+      const { data: activities, error } = await activityClient.from("calendar_activities")
+        .select("id,day_number,activity_type,title,description,puzzle_size,enabled")
+        .eq("space_id", ACTIVITY_SPACE_ID).eq("enabled", true);
+      if (error) throw error;
+      activitiesByDay = new Map((activities || []).map(item => [Number(item.day_number), item]));
+      if (diaAbierto && pasoActual === 1) renderPaso();
+      const adminLink = document.getElementById("activityAdminLink");
+      if (adminLink) {
+        const { data: member } = await activityClient.from("space_members").select("role")
+          .eq("space_id", ACTIVITY_SPACE_ID).eq("user_id", session.user.id).maybeSingle();
+        if (member?.role === "owner") adminLink.hidden = false;
+      }
+    } catch (error) { console.warn("No se pudieron cargar las actividades personalizadas:", error); }
+  }
+  function agregarBotonActividad(dia, contenedor) {
+    const activity = activitiesByDay.get(Number(dia));
+    if (!activity || activity.activity_type !== "puzzle") return;
+    const button = document.createElement("a");
+    button.className = "actividad-dia";
+    button.href = "arma-recuerdo.html?actividad=" + encodeURIComponent(activity.id) + "&dia=" + encodeURIComponent(activity.day_number);
+    const title = document.createElement("strong");
+    title.textContent = "✧ " + (activity.title || "Arma nuestro recuerdo");
+    const description = document.createElement("span");
+    description.textContent = activity.description || "He preparado un recuerdo para que lo reconstruyas pieza por pieza.";
+    button.append(title, description);
+    contenedor.appendChild(button);
+  }
+
   function unirDias(...listas) {
     return [...new Set(listas.flat().map(Number).filter(n =>
       Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS
@@ -339,6 +377,7 @@
           '" target="_blank" rel="noopener noreferrer">🎵 Canción de hoy</a>';
       }
       elContenido.innerHTML = html;
+      agregarBotonActividad(d.dia, elContenido);
       elDecoracion.textContent = "";
     } else if (pasoActual === 2) {
       const palabra = PALABRAS_DIA[d.dia - 1];
@@ -439,4 +478,5 @@
      6) INICIO
      ----------------------------------------------------------------- */
   iniciarSincronizacionCloud().finally(renderGrid);
+  cargarActividadesPersonalizadas();
 })();
