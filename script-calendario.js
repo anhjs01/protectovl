@@ -48,7 +48,14 @@
         if (Array.isArray(c.poema) && c.poema.length && c.poema.every(p => typeof p === "string")) day.poema = c.poema;
         if (c.color && ["principal", "suave", "oscuro"].every(k => /^#[0-9a-f]{6}$/i.test(c.color[k] || ""))) day.color = c.color;
       });
-      if (diaAbierto && pasoActual === 1) renderPaso();
+      if (diaAbierto) {
+        card.style.setProperty("--card-principal", diaAbierto.color.principal);
+        card.style.setProperty("--card-suave", diaAbierto.color.suave);
+        card.style.setProperty("--card-oscuro", diaAbierto.color.oscuro);
+        elIcono.textContent = diaAbierto.icono;
+        elChip.textContent = "Día " + diaAbierto.dia + " · " + diaAbierto.categoria;
+        renderPaso();
+      }
       const adminLink = document.getElementById("activityAdminLink");
       if (adminLink) {
         const { data: member } = await activityClient.from("space_members").select("role")
