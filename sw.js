@@ -1,33 +1,28 @@
-const CACHE_NAME = "para-ti-pwa-v92";
+const CACHE_NAME = "para-ti-pwa-v93";
 const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
+
+// Solo se precarga lo necesario para abrir la portada y el calendario.
+// Biblioteca, Lienzo, chat, instantáneas y juegos se guardan al visitarlos,
+// evitando descargar todas esas secciones durante la instalación/actualización.
 const CORE = [
   asset("./"),
   asset("index.html"),
   asset("cuenta.html"),
   asset("auth.js"),
-  asset("biblioteca/index.html"),
-  asset("studio/index.html"),
-  asset("instantaneas.html"),
-  asset("chat.html"),
-  asset("instantaneas.webmanifest"),
-  asset("chat.webmanifest"),
-  asset("icon-instantaneas.svg"),
-  asset("icon-chat.svg"),
   asset("calendario.html"),
-  asset("administrar-actividades.html"),
   asset("script-calendario.js"),
-  asset("atrapa-estrellas.html"),
-  asset("arma-recuerdo.html"),
-  asset("que-suena.html"),
-  asset("juegos.css"),
+  asset("contenido-calendario.js"),
+  asset("dias-extra-366-400.js"),
+  asset("palabras-del-dia.js"),
+  asset("comun.js"),
   asset("catalogo-canciones.js"),
   asset("reproductor.js"),
   asset("style.css"),
+  asset("app.webmanifest"),
   asset("icon-192.png"),
   asset("icon-512.png"),
   asset("apple-touch-icon.png"),
-  asset("app.webmanifest"),
   asset("instalacion.js")
 ];
 self.addEventListener("install", event => {
