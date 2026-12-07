@@ -23,6 +23,7 @@
   let activityClient = null;
   let activitiesByDay = new Map();
   let musicQuestionsByDay = new Map();
+  let bookLinksByDay = new Map();
 
   let hotByDay = new Map();
   async function cargarSorpresasHot() {
@@ -35,7 +36,7 @@
     link.href="arma-recuerdo.html?hot="+encodeURIComponent(item.id)+"&dia="+encodeURIComponent(item.day_number);
     const title=document.createElement("strong");title.textContent=item.already_viewed?"✦ Sorpresa HOT abierta":"✦ "+(item.title||"Una sorpresa para ti");
     const desc=document.createElement("span");desc.textContent=item.already_viewed?"Esta sorpresa ya fue descubierta.":(item.caption||"Reconstruye la imagen para descubrir lo que preparé.");
-    link.append(title,desc);contenedor.append(link);
+    link.append(title,desc);aplicarAmbienteBoton(link,CALENDARIO.find(d=>Number(d.dia)===Number(item.day_number)),"hot");contenedor.append(link);
   }
 
   async function cargarActividadesPersonalizadas() {
@@ -57,10 +58,12 @@
         .select("day_number,content").eq("space_id", ACTIVITY_SPACE_ID);
       if (overrideError) throw overrideError;
       const allDays = [...CALENDARIO, ...(typeof DIAS_EXTRA !== "undefined" ? DIAS_EXTRA : [])];
+      bookLinksByDay = new Map();
       (overrides || []).forEach(row => {
         const day = allDays.find(item => Number(item.dia) === Number(row.day_number));
         if (!day || !row.content || typeof row.content !== "object") return;
         const c = row.content;
+        if (typeof c.bookId === "string" && c.bookId.trim()) bookLinksByDay.set(Number(row.day_number), { id: c.bookId.trim(), title: typeof c.bookTitle === "string" ? c.bookTitle : "Abrir libro" });
         ["categoria", "icono", "buenosDias", "detalle", "buenasNoches", "cancionUrl"].forEach(key => {
           if (typeof c[key] === "string" && c[key].trim()) day[key] = c[key].trim();
         });
@@ -87,22 +90,53 @@
   function agregarBotonActividad(dia, contenedor) {
     const items=activitiesByDay.get(Number(dia))||[];
     items.filter(activity=>activity.activity_type==="puzzle").forEach(activity=>{
-      const button=document.createElement("a");button.className="actividad-dia";
+      const button=document.createElement("a");button.className="actividad-dia actividad-puzzle";
       button.href="arma-recuerdo.html?actividad="+encodeURIComponent(activity.id)+"&dia="+encodeURIComponent(activity.day_number);
       const title=document.createElement("strong");title.textContent="✧ "+(activity.title||"Arma nuestro recuerdo");
       const description=document.createElement("span");description.textContent=activity.description||"He preparado un recuerdo para que lo reconstruyas pieza por pieza.";
-      button.append(title,description);contenedor.appendChild(button);
+      button.append(title,description);aplicarAmbienteBoton(button,CALENDARIO.find(d=>Number(d.dia)===Number(activity.day_number)),"puzzle");contenedor.appendChild(button);
     });
+  }
+  function aplicarAmbienteBoton(button, dia, kind) {
+    const tone = dia?.tono || "";
+    const palettes = {
+      hot: ["#ff5b67", "#3a1018", "#ffb0b7"],
+      amor: ["#e9a0c5", "#32182b", "#ffd2e8"],
+      filosofica: ["#b9a2f3", "#211936", "#e1d5ff"]
+    };
+    const palette = palettes[kind === "hot" ? "hot" : tone] || [
+      dia?.color?.principal || "#c9a7df",
+      dia?.color?.oscuro || "#1a1024",
+      dia?.color?.suave || "#f1e4fa"
+    ];
+    button.style.borderColor = palette[0] + "99";
+    button.style.background = "linear-gradient(120deg," + palette[1] + ",#171321)";
+    button.style.setProperty("--actividad-acento", palette[2]);
+  }
+  function agregarBotonLibro(dia, contenedor) {
+    const book = bookLinksByDay.get(Number(dia));
+    if (!book) return;
+    const link = document.createElement("a");
+    link.className = "actividad-dia actividad-libro";
+    link.href = "biblioteca/index.html?book=" + encodeURIComponent(book.id);
+    const title = document.createElement("strong");
+    title.textContent = "📖 " + (book.title || "Abrir libro");
+    const desc = document.createElement("span");
+    desc.textContent = "Continuar leyendo directamente en la Biblioteca.";
+    link.append(title, desc);
+    const day = CALENDARIO.find(item => Number(item.dia) === Number(dia));
+    aplicarAmbienteBoton(link, day, "book");
+    contenedor.append(link);
   }
   function agregarBotonQueSuena(dia,contenedor){
     const items=musicQuestionsByDay.get(Number(dia))||[];if(!items.length)return;
     const link=document.createElement("a");link.className="actividad-dia actividad-musica";link.href="que-suena.html?dia="+encodeURIComponent(dia);
     const title=document.createElement("strong");title.textContent="♫ Qué Suena · "+items.length+" pregunta"+(items.length===1?"":"s");
     const desc=document.createElement("span");desc.textContent="Un reto musical preparado para este día.";
-    link.append(title,desc);contenedor.append(link);
+    link.append(title,desc);aplicarAmbienteBoton(link,CALENDARIO.find(d=>Number(d.dia)===Number(dia)),"music");contenedor.append(link);
   }
 
-  const hotStyle=document.createElement('style');hotStyle.textContent='.actividad-musica{border-color:#8d7ac7!important;background:linear-gradient(120deg,#1d1830,#171321)!important}.actividad-musica strong{color:#d9cbff!important}.actividad-hot{border-color:#b77c4b!important;background:linear-gradient(120deg,#26180f,#17100d)!important}.actividad-hot strong{color:#ffd2a0!important}';document.head.append(hotStyle);
+  const hotStyle=document.createElement('style');hotStyle.textContent='.actividad-musica{border-color:#8d7ac7!important;background:linear-gradient(120deg,#1d1830,#171321)!important}.actividad-musica strong{color:#d9cbff!important}.actividad-hot{border-color:#b77c4b!important;background:linear-gradient(120deg,#26180f,#17100d)!important}.actividad-hot strong{color:#ffb0b7!important}.actividad-libro strong{color:var(--actividad-acento,#e1d5ff)!important}.actividad-puzzle strong{color:var(--actividad-acento,#f1e4fa)!important}';document.head.append(hotStyle);
   function unirDias(...listas) {
     return [...new Set(listas.flat().map(Number).filter(n =>
       Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS
@@ -443,7 +477,7 @@
         song.textContent = "🎵 Canción de hoy";
         elContenido.appendChild(song);
       }
-      agregarBotonActividad(d.dia, elContenido);agregarBotonHot(d.dia, elContenido);agregarBotonQueSuena(d.dia, elContenido);
+      agregarBotonActividad(d.dia, elContenido);agregarBotonHot(d.dia, elContenido);agregarBotonQueSuena(d.dia, elContenido);agregarBotonLibro(d.dia, elContenido);
       elDecoracion.textContent = "";
     } else if (pasoActual === 2) {
       const palabra = PALABRAS_DIA[d.dia - 1];
