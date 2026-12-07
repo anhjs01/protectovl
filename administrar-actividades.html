@@ -29,7 +29,7 @@
 <label class="admin-field">Color oscuro<input id="contentColorDark" type="color" value="#1a1024"></label>
 </div><div class="admin-actions"><button class="primary" id="saveDayContent" type="submit">Guardar contenido del día</button><button type="button" id="clearDayContent">Restaurar contenido original</button></div></form><p id="contentStatus" class="admin-status" role="status"></p></section><section class="admin-card admin-hidden" id="hotEditor"><h2>Días HOT · vídeos privados</h2><p class="admin-note">Estos vídeos se guardan en un bucket privado. Solo el administrador puede listarlos, reemplazarlos o eliminarlos. La reproducción para ella se conectará mediante autorización del servidor en la siguiente parte.</p><form id="hotForm"><div class="admin-grid">
 <label class="admin-field">Día del calendario<input id="hotDay" type="number" min="1" max="400" required></label>
-<label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
+<label class="admin-field">Dificultad del rompecabezas<select id="hotPuzzleSize"><option value="3">3 × 3 · Fácil</option><option value="4">4 × 4 · Normal</option><option value="5">5 × 5 · Difícil</option><option value="6">6 × 6 · Experto</option></select></label>\n<label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
 <label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">MP4 o WebM · máximo 200 MB</small></label>
 <label class="admin-field">Imagen previa / rompecabezas<input id="hotPreview" type="file" accept="image/jpeg,image/png,image/webp" required><small id="hotPreviewHint">JPG, PNG o WebP · máximo 50 MB</small></label>
@@ -165,7 +165,7 @@ async function renderHotVideos(){
   const {data:signed}=await db.storage.from('valentina-hot').createSignedUrl(item.preview_path,600);
   const img=document.createElement('img');img.alt='Vista previa del día '+item.day_number;img.src=signed?.signedUrl||'';
   const meta=document.createElement('div');meta.className='meta';const title=document.createElement('strong');title.textContent='Día '+item.day_number+' · '+item.title;
-  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Vídeo privado';meta.append(title,detail);
+  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · '+(item.puzzle_size||3)+' × '+(item.puzzle_size||3)+' · Vídeo privado';meta.append(title,detail);
   const edit=document.createElement('button');edit.type='button';edit.textContent='Editar';edit.addEventListener('click',()=>editHot(item));
   const toggle=document.createElement('button');toggle.type='button';toggle.textContent=item.enabled?'Desactivar':'Activar';toggle.addEventListener('click',async()=>{const {error}=await db.from('hot_day_videos').update({enabled:!item.enabled,updated_at:new Date().toISOString()}).eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}await loadHotVideos()});
   const remove=document.createElement('button');remove.type='button';remove.textContent='Eliminar';remove.addEventListener('click',()=>deleteHot(item));
@@ -173,11 +173,11 @@ async function renderHotVideos(){
  }
 }
 function editHot(item){
- hotEditing=item;$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
+ hotEditing=item;$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotPuzzleSize').value=String(item.puzzle_size||3);$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
@@ -192,7 +192,7 @@ $('hotForm').addEventListener('submit',async event=>{
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
   if(video){const ext=video.type==='video/webm'?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
   if(preview){const ext=preview.type==='image/png'?'png':preview.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,preview,{contentType:preview.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
-  const payload={space_id:SPACE,day_number:day,title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
+  const payload={space_id:SPACE,day_number:day,puzzle_size:Number($('hotPuzzleSize').value),title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
   const result=hotEditing?await db.from('hot_day_videos').update(payload).eq('id',hotEditing.id):await db.from('hot_day_videos').insert(payload);
   if(result.error)throw result.error;
   const oldPaths=[];if(hotEditing){if(video&&hotEditing.video_path!==videoPath)oldPaths.push(hotEditing.video_path);if(preview&&hotEditing.preview_path!==previewPath)oldPaths.push(hotEditing.preview_path)}
@@ -201,7 +201,14 @@ $('hotForm').addEventListener('submit',async event=>{
  }catch(error){if(uploaded.length)await db.storage.from('valentina-hot').remove(uploaded);$('hotStatus').textContent=error.message||'No se pudo guardar el vídeo.'}
  finally{button.disabled=false;button.textContent='Guardar vídeo HOT'}
 });
-async function deleteHot(item){
+
+async function resetHot(item){
+ if(!confirm('¿Rearmar la sorpresa del Día '+item.day_number+'? Las personas que ya la abrieron podrán descubrir esta nueva versión una vez.'))return;
+ const {data,error}=await db.functions.invoke('hot-video-access',{body:{action:'reset',video_id:item.id}});
+ if(error||data?.error){$('hotStatus').textContent=data?.error||error.message||'No se pudo rearmar la sorpresa.';return}
+ $('hotStatus').textContent='Sorpresa rearmada. Ahora puede descubrirse de nuevo.';await loadHotVideos();
+}
+\nasync function deleteHot(item){
  if(!confirm('¿Eliminar el vídeo privado del Día '+item.day_number+' y su imagen previa?'))return;
  const {error}=await db.from('hot_day_videos').delete().eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}
  await db.storage.from('valentina-hot').remove([item.video_path,item.preview_path]);$('hotStatus').textContent='Sorpresa eliminada.';await loadHotVideos();
