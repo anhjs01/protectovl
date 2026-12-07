@@ -195,6 +195,7 @@ $('hotForm').addEventListener('submit',async event=>{
   const payload={space_id:SPACE,day_number:day,puzzle_size:Number($('hotPuzzleSize').value),title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
   const result=hotEditing?await db.from('hot_day_videos').update(payload).eq('id',hotEditing.id):await db.from('hot_day_videos').insert(payload);
   if(result.error)throw result.error;
+  if(hotEditing&&(video||preview)){const {data:resetData,error:resetError}=await db.functions.invoke('hot-video-access',{body:{action:'reset',video_id:hotEditing.id}});if(resetError||resetData?.error)throw new Error('El contenido se guardó, pero no se pudieron reiniciar los desbloqueos: '+(resetData?.error||resetError.message));}
   const oldPaths=[];if(hotEditing){if(video&&hotEditing.video_path!==videoPath)oldPaths.push(hotEditing.video_path);if(preview&&hotEditing.preview_path!==previewPath)oldPaths.push(hotEditing.preview_path)}
   if(oldPaths.length)await db.storage.from('valentina-hot').remove(oldPaths);
   $('hotStatus').textContent='Vídeo y vista previa guardados en almacenamiento privado.';clearHotForm();await loadHotVideos();
