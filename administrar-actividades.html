@@ -287,7 +287,7 @@ async function deleteMusicQuestion(item){
 
 const HOT_MAX_BYTES=500*1024*1024,HOT_MAX_SECONDS=180;
 const hotIsMov=file=>!!file&&(/\.mov$/i.test(file.name||'')||String(file.type||'').toLowerCase()==='video/quicktime');
-const hotIsUploadFormat=file=>!!file&&['video/mp4','video/webm','video/quicktime'].includes(String(file.type||'').toLowerCase());
+const hotIsUploadFormat=file=>!!file&&(['video/mp4','video/webm'].includes(String(file.type||'').toLowerCase())||hotIsMov(file));
 let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0,hotAudioContext=null,hotAudioSource=null,hotAudioDestination=null;
 const hotFmtTime=value=>{const n=Math.max(0,Math.floor(Number(value)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 function hotTrimStatus(message){$('hotTrimStatus').textContent=message}
@@ -305,7 +305,7 @@ function hotTrimLoad(file){
  $('hotTrimExport').disabled=true;$('hotTrimReset').disabled=true;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;
  if(hotIsMov(file)){
   video.style.display='none';controls.hidden=true;$('hotTrimExport').hidden=true;$('hotTrimReset').hidden=true;
-  $('hotPreview').required=true;
+  $('hotPreview').required=!hotEditing;
   $('hotPreviewHint').textContent='Obligatoria para archivos MOV: selecciona una imagen JPG, PNG o WebP para la portada y el rompecabezas.';
   hotTrimStatus('MOV de iPhone detectado. No necesitas convertirlo: se subirá el archivo original de forma privada. Selecciona también una imagen de portada. Límite: 500 MB.');
   return;
@@ -479,12 +479,11 @@ $('hotForm').addEventListener('submit',async event=>{
   if(originalVideo&&!hotPreparedVideo&&(!hotIsUploadFormat(originalVideo)||originalVideo.size>HOT_MAX_BYTES||(!hotIsMov(originalVideo)&&Number($('hotTrimVideo').duration)>HOT_MAX_SECONDS)))throw new Error('Este vídeo debe prepararse antes de subir. Selecciona un fragmento de hasta 3 minutos y pulsa “Preparar fragmento para subir”.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
-  if(video){const ext=video.type.includes('webm')?'webm':video.type.includes('quicktime')?'mov':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
+  if(video){const ext=video.type.includes('webm')?'webm':hotIsMov(video)?'mov':'mp4';const videoMime=hotIsMov(video)?'video/quicktime':video.type;videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:videoMime,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
   let previewFile=preview;
   if(!previewFile&&video){
-   if(hotIsMov(video))throw new Error('El MOV se puede subir original, pero necesitas seleccionar una imagen de portada manual (JPG, PNG o WebP).');
-   $('hotStatus').textContent='Generando portada automáticamente desde el vídeo…'
-   previewFile=await generarPreviewHot(video);
+   if(hotIsMov(video)){if(!previewPath)throw new Error('El MOV se puede subir original, pero necesitas seleccionar una imagen de portada manual (JPG, PNG o WebP).')}
+   else{$('hotStatus').textContent='Generando portada automáticamente desde el vídeo…';previewFile=await generarPreviewHot(video)}
   }
   if(previewFile){const ext=previewFile.type==='image/png'?'png':previewFile.type==='image/webp'?'webp':'jpg';previewPath=SPACE+'/day-'+day+'/preview/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(previewPath,previewFile,{contentType:previewFile.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(previewPath)}
   if(!previewPath)throw new Error('No hay imagen previa disponible. Selecciona una imagen manual o vuelve a subir el vídeo para generarla automáticamente.');
