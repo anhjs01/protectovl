@@ -327,11 +327,19 @@ $('hotTrimExport').addEventListener('click',async()=>{
  try{
   $('hotTrimExport').disabled=true;$('hotTrimProgress').hidden=false;$('hotTrimProgress').value=0;
   hotTrimStatus('Preparando el vídeo en tiempo real. Mantén esta pantalla abierta.');
-  video.pause();video.currentTime=start;
-  await new Promise((resolve,reject)=>{
-   const timer=setTimeout(()=>reject(new Error('El vídeo tardó demasiado en posicionarse.')),12000);
-   video.addEventListener('seeked',()=>{clearTimeout(timer);resolve()},{once:true});
-   video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo leer el fragmento.'))},{once:true});
+  video.pause();
+  if(Math.abs(video.currentTime-start)>0.05){
+   video.currentTime=start;
+   await new Promise((resolve,reject)=>{
+    const timer=setTimeout(()=>reject(new Error('El vídeo tardó demasiado en posicionarse.')),12000);
+    video.addEventListener('seeked',()=>{clearTimeout(timer);resolve()},{once:true});
+    video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo leer el fragmento.'))},{once:true});
+   });
+  }
+  if(video.readyState<2)await new Promise((resolve,reject)=>{
+   const timer=setTimeout(()=>reject(new Error('El vídeo no terminó de cargar.')),12000);
+   video.addEventListener('canplay',()=>{clearTimeout(timer);resolve()},{once:true});
+   video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo decodificar el vídeo.'))},{once:true});
   });
   const canvas=document.createElement('canvas');
   const scale=Math.min(1,1280/video.videoWidth,720/video.videoHeight);
