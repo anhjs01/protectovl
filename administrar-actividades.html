@@ -3,8 +3,8 @@
 <style>
 .admin-wrap{position:relative;z-index:1;max-width:1000px;margin:auto;padding:28px 16px 70px}.admin-head{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:24px}.admin-head h1{font:600 clamp(2rem,6vw,3.4rem) "Playfair Display",Georgia,serif;margin:8px 0}.admin-card{padding:clamp(18px,4vw,30px);border:1px solid #e0cbff30;border-radius:24px;background:linear-gradient(145deg,#25183df2,#100a1df5);margin:16px 0}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.admin-field{display:grid;gap:7px;color:#eadcf7;font-size:.9rem}.admin-field input,.admin-field select,.admin-field textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ffffff2a;background:#0c0816;color:white;font:inherit}.admin-field textarea{min-height:90px;resize:vertical}.admin-field.full{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.admin-actions button,.activity-item button{border:1px solid #d8baff55;border-radius:12px;padding:11px 15px;color:#f8efff;background:#ffffff0b;cursor:pointer}.admin-actions .primary{background:#d7baff;color:#211333;font-weight:800}.admin-status{min-height:25px;color:#e7d8f7;line-height:1.5}.activity-list{display:grid;gap:10px}.activity-item{display:flex;align-items:center;gap:12px;padding:10px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff08}.activity-item img{width:64px;height:64px;object-fit:cover;border-radius:10px}.activity-item .meta{flex:1;min-width:0}.activity-item small{display:block;color:#b9a9d0;margin-top:4px}.activity-item button{padding:8px 10px}.admin-note{color:#cbbbdc;line-height:1.55}.admin-hidden{display:none!important}@media(max-width:600px){.admin-grid{grid-template-columns:1fr}.admin-field.full{grid-column:auto}.activity-item{align-items:flex-start;flex-wrap:wrap}.activity-item .meta{min-width:calc(100% - 90px)}}
 </style></head><body><div class="sky" aria-hidden="true"><div class="glow glow--1"></div><div class="glow glow--2"></div><div class="glow glow--3"></div><div id="stars" class="stars"></div></div>
-<main class="admin-wrap"><header class="admin-head"><div><a href="calendario.html" style="color:#eadbff;text-decoration:none">← Volver al calendario</a><p class="calendario-kicker">✦ PANEL PRIVADO</p><h1>Actividades del calendario</h1><p class="admin-note">Prepara un reto para un día. La fotografía queda privada y solo los miembros del espacio pueden verla.</p></div><a class="btn" href="calendario.html">Ver calendario ↗</a></header>
-<section class="admin-card admin-hidden" id="editor"><h2 id="formTitle">Crear actividad</h2><form id="activityForm"><div class="admin-grid">
+<main class="admin-wrap"><header class="admin-head"><div><a href="calendario.html" style="color:#eadbff;text-decoration:none">← Volver al calendario</a><p class="calendario-kicker">✦ PANEL PRIVADO</p><h1>Centro de control del calendario</h1><p class="admin-note">Prepara un reto para un día. La fotografía queda privada y solo los miembros del espacio pueden verla.</p></div><a class="btn" href="calendario.html">Ver calendario ↗</a></header>
+<section class="admin-card admin-hidden" id="dayControlCenter"><h2>Centro de control de días</h2><p class="admin-note">Elige un día, personaliza su contenido y añade los eventos que quieras desde aquí. Las configuraciones cambian según el tipo de evento.</p><div class="admin-grid"><label class="admin-field">Día del calendario<select id="controlDay" required></select></label><label class="admin-field">Añadir o editar evento<select id="controlEventType"><option value="puzzle">Arma Recuerdo · collage</option><option value="music">Qué Suena · preguntas</option><option value="hot">HOT · sorpresa privada</option></select></label></div><div id="controlDaySummary" class="admin-note" aria-live="polite"></div><div id="controlContentSlot"></div><div id="controlEventSlot"><div id="controlPuzzleSlot"></div><div id="controlMusicSlot"></div><div id="controlHotSlot"></div></div></section><section class="admin-card admin-hidden" id="editor"><h2 id="formTitle">Crear actividad</h2><form id="activityForm"><div class="admin-grid">
 <label class="admin-field">Día del calendario<input id="dayNumber" type="number" min="1" max="400" required></label>
 <label class="admin-field">Tipo de actividad<select id="activityType"><option value="puzzle">Arma Recuerdo · fotografía</option></select></label>
 <label class="admin-field">Título del botón<input id="activityTitle" maxlength="90" required value="Arma nuestro recuerdo"></label>
@@ -66,7 +66,7 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('editor').classList.remove('admin-hidden');$('activitiesPanel').classList.remove('admin-hidden');$('dayContentEditor').classList.remove('admin-hidden');populateContentDays();await loadActivities();$('hotEditor').classList.remove('admin-hidden');await loadHotVideos();$('musicQuestionsEditor').classList.remove('admin-hidden');populateMusicTrackOptions();await loadMusicQuestions();
+ $('accessCard').classList.add('admin-hidden');$('dayControlCenter').classList.remove('admin-hidden');populateContentDays();await loadActivities();await loadHotVideos();populateMusicTrackOptions();await loadMusicQuestions();mountDayControlCenter();
 }
 const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
 function populateContentDays(){
@@ -74,6 +74,19 @@ function populateContentDays(){
  allCalendarDays.forEach(day=>{const option=document.createElement('option');option.value=String(day.dia);option.textContent='Día '+day.dia+' · '+day.categoria;select.append(option)});
  select.addEventListener('change',loadDayContent);loadDayContent();
 }
+let selectedDay=1;
+function mountDayControlCenter(){
+ const control=$('controlDay');control.replaceChildren();
+ allCalendarDays.forEach(day=>{const option=document.createElement('option');option.value=String(day.dia);option.textContent='Día '+day.dia+' · '+day.categoria;control.append(option)});
+ [['dayContentEditor','controlContentSlot'],['editor','controlPuzzleSlot'],['activitiesPanel','controlPuzzleSlot'],['musicQuestionsEditor','controlMusicSlot'],['hotEditor','controlHotSlot']].forEach(([panel,slot])=>{const node=$(panel);node.classList.remove('admin-hidden');$(slot).append(node)});
+ $('controlEventType').addEventListener('change',renderControlEvent);
+ control.addEventListener('change',()=>{selectedDay=Number(control.value);syncDayFields();loadDayContent();renderActivities();renderMusicQuestions();renderHotVideos();updateDaySummary()});
+ selectedDay=Number(control.value)||1;syncDayFields();loadDayContent();renderControlEvent();updateDaySummary();
+}
+function syncDayFields(){$('contentDay').value=String(selectedDay);$('dayNumber').value=String(selectedDay);$('dayNumber').disabled=!!editing;$('hotDay').value=String(selectedDay);$('hotDay').disabled=!!hotEditing;}
+function setControlDay(day){const control=$('controlDay');if(!control)return;control.value=String(day);selectedDay=Number(control.value)||1;syncDayFields();loadDayContent();renderActivities();renderMusicQuestions();renderHotVideos();updateDaySummary();}
+function renderControlEvent(){const active=$('controlEventType').value;$('controlPuzzleSlot').hidden=active!=='puzzle';$('controlMusicSlot').hidden=active!=='music';$('controlHotSlot').hidden=active!=='hot';}
+function updateDaySummary(){const base=originalDay(selectedDay);$('controlDaySummary').textContent='Día '+selectedDay+' · '+(base?.categoria||'Contenido personalizado')+' · Puedes guardar el contenido del día y combinarlo con más de un evento.';}
 function originalDay(dayNumber){return allCalendarDays.find(item=>Number(item.dia)===Number(dayNumber))}
 async function loadDayContent(){
  const day=Number($('contentDay').value),base=originalDay(day);if(!base)return;
@@ -121,9 +134,9 @@ async function loadActivities(){
  if(error)throw error;activities=data||[];renderActivities();
 }
 async function renderActivities(){
- const list=$('activityList');list.replaceChildren();
- if(!activities.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Todavía no has configurado actividades.';list.append(p);return}
- for(const item of activities){
+ const list=$('activityList');list.replaceChildren();const visible=activities.filter(item=>Number(item.day_number)===Number(selectedDay));
+ if(!visible.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Todavía no has configurado actividades.';list.append(p);return}
+ for(const item of visible){
   const row=document.createElement('article');row.className='activity-item';
   const img=document.createElement('img');img.alt='Vista previa del día '+item.day_number;
   const {data:signed}=await db.storage.from(BUCKET).createSignedUrl(item.image_path,900);img.src=signed?.signedUrl||'';
@@ -134,10 +147,10 @@ async function renderActivities(){
  }
 }
 function editActivity(item){
- editing=item;$('formTitle').textContent='Editar actividad del día '+item.day_number;
+ editing=item;setControlDay(item.day_number);$('formTitle').textContent='Editar actividad del día '+item.day_number;
  $('dayNumber').value=item.day_number;$('dayNumber').disabled=true;$('activityTitle').value=item.title;$('activityDescription').value=item.description||'';$('puzzleSize').value=String(item.puzzle_size);$('activityEnabled').checked=item.enabled;$('imageHint').textContent='Deja el campo vacío para conservar la fotografía actual.';window.scrollTo({top:0,behavior:'smooth'});
 }
-function clearForm(){editing=null;$('activityForm').reset();$('dayNumber').disabled=false;$('activityTitle').value='Arma nuestro recuerdo';$('formTitle').textContent='Crear actividad';$('imageHint').textContent='JPG, PNG o WebP. Máximo 50 MB.';say('')}
+function clearForm(){editing=null;$('activityForm').reset();$('dayNumber').disabled=false;$('dayNumber').value=String(selectedDay);$('activityTitle').value='Arma nuestro recuerdo';$('formTitle').textContent='Crear actividad';$('imageHint').textContent='JPG, PNG o WebP. Máximo 50 MB.';say('')}
 $('cancelEdit').addEventListener('click',clearForm);
 async function toggleActivity(item){
  const {error}=await db.from('calendar_activities').update({enabled:!item.enabled,updated_by:session.user.id,updated_at:new Date().toISOString()}).eq('id',item.id);
@@ -201,13 +214,13 @@ async function loadMusicQuestions(){
  if(error)throw error;musicQuestions=data||[];renderMusicQuestions();
 }
 function renderMusicQuestions(){
- const list=$('musicQuestionList');list.replaceChildren();
- if(!musicQuestions.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Todavía no hay preguntas personalizadas. Puedes crear la primera arriba.';list.append(p);return}
- musicQuestions.forEach(item=>{
+ const list=$('musicQuestionList');list.replaceChildren();const visible=musicQuestions.filter(item=>Number(item.day_number)===Number(selectedDay));
+ if(!visible.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Todavía no hay preguntas personalizadas. Puedes crear la primera arriba.';list.append(p);return}
+ visible.forEach(item=>{
   const row=document.createElement('article');row.className='activity-item';
   const meta=document.createElement('div');meta.className='meta';
   const title=document.createElement('strong');title.textContent=item.prompt;
-  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Respuesta: '+item.answer+' · '+(Array.isArray(item.options)?item.options.length:0)+' opciones'+(item.track_data?' · '+item.track_data.titulo+' / '+item.track_data.artista:' · Sin canción');
+  const detail=document.createElement('small');detail.textContent=(item.enabled?'Activa':'Desactivada')+' · Respuesta: '+item.answer+' · '+(Array.isArray(item.options)?item.options.length:0)+' opciones'+(item.track_data?' · '+item.track_data.titulo+' / '+item.track_data.artista:' · Sin canción')+' · Día '+(item.day_number||'sin asignar');
   meta.append(title,detail);
   const edit=document.createElement('button');edit.type='button';edit.textContent='Editar';edit.addEventListener('click',()=>editMusicQuestion(item));
   const toggle=document.createElement('button');toggle.type='button';toggle.textContent=item.enabled?'Desactivar':'Activar';toggle.addEventListener('click',()=>toggleMusicQuestion(item));
@@ -216,7 +229,7 @@ function renderMusicQuestions(){
  });
 }
 function editMusicQuestion(item){
- musicQuestionEditing=item;
+ musicQuestionEditing=item;setControlDay(item.day_number||selectedDay);
  $('musicPrompt').value=item.prompt;$('musicAnswer').value=item.answer;
  $('musicDistractors').value=(item.options||[]).filter(x=>x!==item.answer).join(', ');
  $('musicHint').value=item.hint||'';$('musicSuccess').value=item.success_message||'¡Eso era!';
@@ -235,7 +248,7 @@ $('musicQuestionForm').addEventListener('submit',async event=>{
   const distractors=$('musicDistractors').value.split(',').map(x=>x.trim()).filter(Boolean);
   const options=Array.from(new Set([answer,...distractors]));
   if(!answer||options.length<3||options.length>6||options.length!==distractors.length+1)throw new Error('Escribe una respuesta correcta y entre 2 y 5 opciones distintas, separadas por comas.');
-  const payload={space_id:SPACE,prompt:$('musicPrompt').value.trim(),answer,options,hint:$('musicHint').value.trim(),success_message:$('musicSuccess').value.trim()||'¡Eso era!',explanation:$('musicExplanation').value.trim(),track_data:getSelectedMusicTrack(),enabled:$('musicEnabled').checked,created_by:session.user.id,updated_at:new Date().toISOString()};
+  const payload={space_id:SPACE,day_number:selectedDay,prompt:$('musicPrompt').value.trim(),answer,options,hint:$('musicHint').value.trim(),success_message:$('musicSuccess').value.trim()||'¡Eso era!',explanation:$('musicExplanation').value.trim(),track_data:getSelectedMusicTrack(),enabled:$('musicEnabled').checked,created_by:session.user.id,updated_at:new Date().toISOString()};
   const result=musicQuestionEditing?await db.from('music_game_questions').update(payload).eq('id',musicQuestionEditing.id):await db.from('music_game_questions').insert(payload);
   if(result.error)throw result.error;
   $('musicQuestionStatus').textContent='Pregunta guardada. Ya aparecerá en las próximas partidas.';clearMusicQuestion();await loadMusicQuestions();
@@ -258,9 +271,9 @@ async function loadHotVideos(){
  if(error)throw error;hotVideos=data||[];await renderHotVideos();
 }
 async function renderHotVideos(){
- const list=$('hotList');list.replaceChildren();
- if(!hotVideos.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Aún no has subido vídeos HOT.';list.append(p);return}
- for(const item of hotVideos){
+ const list=$('hotList');list.replaceChildren();const visible=hotVideos.filter(item=>Number(item.day_number)===Number(selectedDay));
+ if(!visible.length){const p=document.createElement('p');p.className='admin-note';p.textContent='Aún no has subido vídeos HOT.';list.append(p);return}
+ for(const item of visible){
   const row=document.createElement('article');row.className='activity-item';
   const {data:signed}=await db.storage.from('valentina-hot').createSignedUrl(item.preview_path,600);
   const img=document.createElement('img');img.alt='Vista previa del día '+item.day_number;img.src=signed?.signedUrl||'';
@@ -274,11 +287,11 @@ async function renderHotVideos(){
  }
 }
 function editHot(item){
- hotEditing=item;$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotPuzzleSize').value=String(item.puzzle_size||3);$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
+ hotEditing=item;setControlDay(item.day_number);$('hotDay').value=item.day_number;$('hotDay').disabled=true;$('hotPuzzleSize').value=String(item.puzzle_size||3);$('hotTitle').value=item.title;$('hotCaption').value=item.caption||'';$('hotEnabled').checked=item.enabled;
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=true;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='JPG, PNG o WebP · máximo 50 MB';$('hotStatus').textContent='';
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
