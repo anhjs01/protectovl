@@ -348,6 +348,7 @@
         "dia-nodo " +
         (completado ? "esta-completado" : esActual ? "esta-actual" : "esta-bloqueado");
       nodo.disabled = bloqueado;
+      nodo.dataset.day = String(dia.dia);
       nodo.setAttribute("aria-label", "Día " + dia.dia);
 
       if (completado || esActual) {
@@ -361,10 +362,6 @@
         '<span class="dia-nodo__icono">' + icono + "</span>" +
         '<span class="dia-nodo__numero">Día ' + dia.dia + "</span>" +
         (completado ? '<span class="dia-nodo__check">✓</span>' : "");
-
-      if (!bloqueado) {
-        nodo.addEventListener("click", (e) => abrirDia(dia.dia, e.currentTarget));
-      }
 
       fragment.appendChild(nodo);
     });
