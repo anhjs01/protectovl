@@ -80,7 +80,7 @@ function mountDayControlCenter(){
  allCalendarDays.forEach(day=>{const option=document.createElement('option');option.value=String(day.dia);option.textContent='Día '+day.dia+' · '+day.categoria;control.append(option)});
  const activityList=$('activityList');$('activitiesPanel').remove();const activityHeading=document.createElement('h3');activityHeading.className='admin-subheading';activityHeading.textContent='Eventos de Arma Recuerdo en este día';$('editor').append(activityHeading,activityList);[['dayContentEditor','controlContentSlot'],['editor','controlPuzzleSlot'],['musicQuestionsEditor','controlMusicSlot'],['hotEditor','controlHotSlot']].forEach(([panel,slot])=>{const node=$(panel);node.classList.remove('admin-hidden');$(slot).append(node)});
  $('controlEventType').addEventListener('change',renderControlEvent);
- control.addEventListener('change',()=>{selectedDay=Number(control.value);syncDayFields();loadDayContent();renderActivities();renderMusicQuestions();renderHotVideos();updateDaySummary()});
+ control.addEventListener('change',()=>{const nextDay=Number(control.value);if(editing)clearForm();if(hotEditing)clearHotForm();if(musicQuestionEditing)clearMusicQuestion();selectedDay=nextDay;syncDayFields();loadDayContent();renderActivities();renderMusicQuestions();renderHotVideos();updateDaySummary()});
  selectedDay=Number(control.value)||1;syncDayFields();loadDayContent();renderControlEvent();updateDaySummary();
 }
 function syncDayFields(){$('contentDay').value=String(selectedDay);$('dayNumber').value=String(selectedDay);$('dayNumber').disabled=!!editing;$('hotDay').value=String(selectedDay);$('hotDay').disabled=!!hotEditing;}
