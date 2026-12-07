@@ -206,7 +206,10 @@ const SPACE="3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
  async function loadCustomQuestions(){
    const {data:{session}}=await supabase.auth.getSession();
    if(!session)return [];
-   const {data,error}=await supabase.from("music_game_questions").select("id,prompt,answer,options,hint,success_message,explanation,track_data").eq("space_id",SPACE).eq("enabled",true);
+   let query=supabase.from("music_game_questions").select("id,prompt,answer,options,hint,success_message,explanation,track_data,day_number").eq("space_id",SPACE).eq("enabled",true);
+   const requestedDay=Number(new URLSearchParams(location.search).get("dia"));
+   if(Number.isInteger(requestedDay)&&requestedDay>=1&&requestedDay<=400)query=query.eq("day_number",requestedDay);
+   const {data,error}=await query;
    if(error)throw error;
    return (data||[]).filter(item=>Array.isArray(item.options)&&item.options.includes(item.answer)).map(item=>({
      type:"PERSONALIZADA",question:item.prompt,answer:item.answer,options:item.options,
