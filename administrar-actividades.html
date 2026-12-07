@@ -169,7 +169,8 @@ async function renderHotVideos(){
   const edit=document.createElement('button');edit.type='button';edit.textContent='Editar';edit.addEventListener('click',()=>editHot(item));
   const toggle=document.createElement('button');toggle.type='button';toggle.textContent=item.enabled?'Desactivar':'Activar';toggle.addEventListener('click',async()=>{const {error}=await db.from('hot_day_videos').update({enabled:!item.enabled,updated_at:new Date().toISOString()}).eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}await loadHotVideos()});
   const remove=document.createElement('button');remove.type='button';remove.textContent='Eliminar';remove.addEventListener('click',()=>deleteHot(item));
-  const reset=document.createElement('button');reset.type='button';reset.textContent='Rearmar';reset.addEventListener('click',()=>resetHot(item));\n  row.append(img,meta,edit,toggle,reset,remove);list.append(row);
+  const reset=document.createElement('button');reset.type='button';reset.textContent='Rearmar';reset.addEventListener('click',()=>resetHot(item));
+  row.append(img,meta,edit,toggle,reset,remove);list.append(row);
  }
 }
 function editHot(item){
@@ -209,7 +210,8 @@ async function resetHot(item){
  if(error||data?.error){$('hotStatus').textContent=data?.error||error.message||'No se pudo rearmar la sorpresa.';return}
  $('hotStatus').textContent='Sorpresa rearmada. Ahora puede descubrirse de nuevo.';await loadHotVideos();
 }
-\nasync function deleteHot(item){
+
+async function deleteHot(item){
  if(!confirm('¿Eliminar el vídeo privado del Día '+item.day_number+' y su imagen previa?'))return;
  const {error}=await db.from('hot_day_videos').delete().eq('id',item.id);if(error){$('hotStatus').textContent=error.message;return}
  await db.storage.from('valentina-hot').remove([item.video_path,item.preview_path]);$('hotStatus').textContent='Sorpresa eliminada.';await loadHotVideos();
