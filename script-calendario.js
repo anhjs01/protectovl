@@ -36,7 +36,7 @@
     link.href="arma-recuerdo.html?hot="+encodeURIComponent(item.id)+"&dia="+encodeURIComponent(item.day_number);
     const title=document.createElement("strong");title.textContent=item.already_viewed?"✦ Sorpresa HOT abierta":"✦ "+(item.title||"Una sorpresa para ti");
     const desc=document.createElement("span");desc.textContent=item.already_viewed?"Esta sorpresa ya fue descubierta.":(item.caption||"Reconstruye la imagen para descubrir lo que preparé.");
-    link.append(title,desc);aplicarAmbienteBoton(link,CALENDARIO.find(d=>Number(d.dia)===Number(item.day_number)),"hot");contenedor.append(link);
+    link.append(title,desc);aplicarAmbienteBoton(link,([...CALENDARIO,...(typeof DIAS_EXTRA!=="undefined"?DIAS_EXTRA:[])]).find(d=>Number(d.dia)===Number(item.day_number)),"hot");contenedor.append(link);
   }
 
   async function cargarActividadesPersonalizadas() {
@@ -94,7 +94,7 @@
       button.href="arma-recuerdo.html?actividad="+encodeURIComponent(activity.id)+"&dia="+encodeURIComponent(activity.day_number);
       const title=document.createElement("strong");title.textContent="✧ "+(activity.title||"Arma nuestro recuerdo");
       const description=document.createElement("span");description.textContent=activity.description||"He preparado un recuerdo para que lo reconstruyas pieza por pieza.";
-      button.append(title,description);aplicarAmbienteBoton(button,CALENDARIO.find(d=>Number(d.dia)===Number(activity.day_number)),"puzzle");contenedor.appendChild(button);
+      button.append(title,description);aplicarAmbienteBoton(button,([...CALENDARIO,...(typeof DIAS_EXTRA!=="undefined"?DIAS_EXTRA:[])]).find(d=>Number(d.dia)===Number(activity.day_number)),"puzzle");contenedor.appendChild(button);
     });
   }
   function aplicarAmbienteBoton(button, dia, kind) {
@@ -124,7 +124,7 @@
     const desc = document.createElement("span");
     desc.textContent = "Continuar leyendo directamente en la Biblioteca.";
     link.append(title, desc);
-    const day = CALENDARIO.find(item => Number(item.dia) === Number(dia));
+    const day = [...CALENDARIO, ...(typeof DIAS_EXTRA !== "undefined" ? DIAS_EXTRA : [])].find(item => Number(item.dia) === Number(dia));
     aplicarAmbienteBoton(link, day, "book");
     contenedor.append(link);
   }
@@ -133,10 +133,10 @@
     const link=document.createElement("a");link.className="actividad-dia actividad-musica";link.href="que-suena.html?dia="+encodeURIComponent(dia);
     const title=document.createElement("strong");title.textContent="♫ Qué Suena · "+items.length+" pregunta"+(items.length===1?"":"s");
     const desc=document.createElement("span");desc.textContent="Un reto musical preparado para este día.";
-    link.append(title,desc);aplicarAmbienteBoton(link,CALENDARIO.find(d=>Number(d.dia)===Number(dia)),"music");contenedor.append(link);
+    link.append(title,desc);aplicarAmbienteBoton(link,([...CALENDARIO,...(typeof DIAS_EXTRA!=="undefined"?DIAS_EXTRA:[])]).find(d=>Number(d.dia)===Number(dia)),"music");contenedor.append(link);
   }
 
-  const hotStyle=document.createElement('style');hotStyle.textContent='.actividad-musica{border-color:#8d7ac7!important;background:linear-gradient(120deg,#1d1830,#171321)!important}.actividad-musica strong{color:#d9cbff!important}.actividad-hot{border-color:#b77c4b!important;background:linear-gradient(120deg,#26180f,#17100d)!important}.actividad-hot strong{color:#ffb0b7!important}.actividad-libro strong{color:var(--actividad-acento,#e1d5ff)!important}.actividad-puzzle strong{color:var(--actividad-acento,#f1e4fa)!important}';document.head.append(hotStyle);
+  const hotStyle=document.createElement('style');hotStyle.textContent='.actividad-musica strong,.actividad-libro strong,.actividad-puzzle strong{color:var(--actividad-acento,#e1d5ff)!important}.actividad-hot{border-color:#ff5b6799;background:linear-gradient(120deg,#3a1018,#1b1018)}.actividad-hot strong{color:#ffb0b7!important}';document.head.append(hotStyle);
   function unirDias(...listas) {
     return [...new Set(listas.flat().map(Number).filter(n =>
       Number.isInteger(n) && n >= 1 && n <= TOTAL_DIAS
