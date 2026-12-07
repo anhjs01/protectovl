@@ -33,6 +33,21 @@
         .eq("space_id", ACTIVITY_SPACE_ID).eq("enabled", true);
       if (error) throw error;
       activitiesByDay = new Map((activities || []).map(item => [Number(item.day_number), item]));
+      const { data: overrides, error: overrideError } = await activityClient.from("calendar_day_overrides")
+        .select("day_number,content").eq("space_id", ACTIVITY_SPACE_ID);
+      if (overrideError) throw overrideError;
+      const allDays = [...CALENDARIO, ...(typeof DIAS_EXTRA !== "undefined" ? DIAS_EXTRA : [])];
+      (overrides || []).forEach(row => {
+        const day = allDays.find(item => Number(item.dia) === Number(row.day_number));
+        if (!day || !row.content || typeof row.content !== "object") return;
+        const c = row.content;
+        ["categoria", "icono", "buenosDias", "detalle", "buenasNoches", "cancionUrl"].forEach(key => {
+          if (typeof c[key] === "string" && c[key].trim()) day[key] = c[key].trim();
+        });
+        if (["amor", "filosofica", "hot"].includes(c.tono)) day.tono = c.tono;
+        if (Array.isArray(c.poema) && c.poema.length && c.poema.every(p => typeof p === "string")) day.poema = c.poema;
+        if (c.color && ["principal", "suave", "oscuro"].every(k => /^#[0-9a-f]{6}$/i.test(c.color[k] || ""))) day.color = c.color;
+      });
       if (diaAbierto && pasoActual === 1) renderPaso();
       const adminLink = document.getElementById("activityAdminLink");
       if (adminLink) {
