@@ -23,7 +23,7 @@
 <label class="admin-field full">Mensaje principal<textarea id="contentMain" maxlength="4000" placeholder="Puedes escribir varios párrafos; separa cada uno con una línea en blanco."></textarea></label>
 <label class="admin-field full">Detalle o actividad<textarea id="contentDetail" maxlength="1800" placeholder="Una propuesta, una pregunta o un detalle especial…"></textarea></label>
 <label class="admin-field full">Buenas noches<textarea id="contentNight" maxlength="1800" placeholder="Despedida de la noche…"></textarea></label>
-<label class="admin-field full">Enlace de canción<input id="contentSong" type="url" placeholder="https://…"></label>
+<label class="admin-field full">Enlace de canción<input id="contentSong" type="url" placeholder="https://…"></label>\n<label class="admin-field full">Libro de la Biblioteca (opcional)<select id="contentBook"><option value="">Sin libro vinculado</option></select><small>Al abrir este día aparecerá un botón que llevará directamente al PDF de este libro.</small></label>
 <label class="admin-field">Color principal<input id="contentColorMain" type="color" value="#c9a7df"></label>
 <label class="admin-field">Color suave<input id="contentColorSoft" type="color" value="#f1e4fa"></label>
 <label class="admin-field">Color oscuro<input id="contentColorDark" type="color" value="#1a1024"></label>
@@ -57,7 +57,7 @@
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 const URL='https://pvwxkobyyzgjqjcphwoi.supabase.co',KEY='sb_publishable_iQLPANIsNe57UnOmFg1SVQ_4vjpD92_',SPACE='3d2aeb8b-c741-4dc6-9a4f-8cb71900c226',BUCKET='valentina-activities';
 const db=createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-const $=id=>document.getElementById(id);let session=null,editing=null,activities=[],hotEditing=null,hotVideos=[],musicQuestionEditing=null,musicQuestions=[];
+const $=id=>document.getElementById(id);let session=null,editing=null,activities=[],hotEditing=null,hotVideos=[],musicQuestionEditing=null,musicQuestions=[],libraryBooks=[];
 function say(message){$('adminStatus').textContent=message}
 function safeText(node,value){node.textContent=value??''}
 async function boot(){
@@ -66,10 +66,10 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('dayControlCenter').classList.remove('admin-hidden');populateContentDays();await loadActivities();await loadHotVideos();populateMusicTrackOptions();await loadMusicQuestions();mountDayControlCenter();
+ $('accessCard').classList.add('admin-hidden');$('dayControlCenter').classList.remove('admin-hidden');populateContentDays();await loadLibraryBooks();await loadActivities();await loadHotVideos();populateMusicTrackOptions();await loadMusicQuestions();mountDayControlCenter();
 }
 const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
-function populateContentDays(){
+async function loadLibraryBooks(){\n const select=$('contentBook');if(!select)return;\n try{const {data,error}=await db.from('books').select('id,title,author').eq('space_id',SPACE).order('title',{ascending:true});if(error)throw error;libraryBooks=data||[];select.replaceChildren(new Option('Sin libro vinculado',''));libraryBooks.forEach(book=>select.add(new Option(book.title+(book.author?' · '+book.author:''),String(book.id))));}\n catch(error){console.warn('No se pudo cargar el catálogo de la Biblioteca:',error);select.replaceChildren(new Option('No se pudo cargar la Biblioteca',''));$('contentStatus').textContent='No se pudo cargar la lista de libros: '+(error.message||error);}\n}\nfunction populateContentDays(){
  const select=$('contentDay');select.replaceChildren();
  allCalendarDays.forEach(day=>{const option=document.createElement('option');option.value=String(day.dia);option.textContent='Día '+day.dia+' · '+day.categoria;select.append(option)});
  select.addEventListener('change',loadDayContent);loadDayContent();
@@ -100,7 +100,7 @@ async function loadDayContent(){
  $('contentMain').value=Array.isArray(c.poema)?c.poema.join('\n\n'):(base.poema||[]).join('\n\n');
  $('contentDetail').value=c.detalle??base.detalle??'';
  $('contentNight').value=c.buenasNoches??base.buenasNoches??'';
- $('contentSong').value=c.cancionUrl??base.cancionUrl??'';
+ $('contentSong').value=c.cancionUrl??base.cancionUrl??'';\n $('contentBook').value=c.bookId?String(c.bookId):'';
  $('contentColorMain').value=c.color?.principal??base.color?.principal??'#c9a7df';
  $('contentColorSoft').value=c.color?.suave??base.color?.suave??'#f1e4fa';
  $('contentColorDark').value=c.color?.oscuro??base.color?.oscuro??'#1a1024';
@@ -115,7 +115,7 @@ $('dayContentForm').addEventListener('submit',async event=>{
   fields.forEach(([key,id])=>{const value=$(id).value.trim();if(value)content[key]=value});
   const songUrl=$('contentSong').value.trim();
   if(songUrl && new URL(songUrl).protocol!=='https:')throw new Error('El enlace de canción debe usar HTTPS.');
-  const tone=$('contentTone').value;if(tone)content.tono=tone;
+  const tone=$('contentTone').value;if(tone)content.tono=tone;\n  const bookId=$('contentBook').value;if(bookId){const linkedBook=libraryBooks.find(book=>String(book.id)===String(bookId));if(!linkedBook)throw new Error('El libro seleccionado ya no está en la Biblioteca.');content.bookId=String(linkedBook.id);content.bookTitle=linkedBook.title;}
   const paragraphs=$('contentMain').value.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);if(paragraphs.length)content.poema=paragraphs;
   const colors={principal:$('contentColorMain').value,suave:$('contentColorSoft').value,oscuro:$('contentColorDark').value};
   if(colors.principal!==base.color?.principal||colors.suave!==base.color?.suave||colors.oscuro!==base.color?.oscuro)content.color=colors;
