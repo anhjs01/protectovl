@@ -308,8 +308,8 @@ function hotTrimLoad(file){
   hotTrimLabels();
   hotTrimStatus('Original: '+(file.size/1048576).toFixed(1)+' MB · '+hotFmtTime(hotTrimDuration)+'. '+(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.'));
  };
- $('hotTrimStart').oninput=()=>{const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();video.currentTime=start};
- $('hotTrimEnd').oninput=()=>{const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels()};
+ $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
+ $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
  video.onerror=()=>hotTrimStatus('No se pudo abrir este formato de vídeo en el navegador.');
 }
 $('hotVideo').addEventListener('change',()=>{const file=$('hotVideo').files?.[0];hotPreparedVideo=null;if(file)hotTrimLoad(file);else $('hotTrimEditor').hidden=true});
