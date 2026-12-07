@@ -17,6 +17,18 @@
   let cloudClient = null;
   let cloudProgressId = null;
   let cloudQueue = Promise.resolve();
+  let supabaseClientPromise = null;
+  let inicioCalendarioListo = false;
+
+  async function obtenerClienteSupabase() {
+    if (!supabaseClientPromise) {
+      supabaseClientPromise = import("https://esm.sh/@supabase/supabase-js@2")
+        .then(({ createClient }) => createClient(SUPABASE_URL, SUPABASE_KEY, {
+          auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+        }));
+    }
+    return supabaseClientPromise;
+  }
 
   /* ACTIVIDADES PERSONALIZADAS */
   const ACTIVITY_SPACE_ID = "3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
@@ -41,8 +53,7 @@
 
   async function cargarActividadesPersonalizadas() {
     try {
-      const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
-      activityClient = createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+      activityClient = await obtenerClienteSupabase();
       const { data: { session } } = await activityClient.auth.getSession();
       if (!session) return;
       await cargarSorpresasHot();
@@ -150,13 +161,19 @@
         .from("calendar_progress").select("completed_days")
         .eq("id", cloudProgressId).single();
       if (lecturaError) throw lecturaError;
-      const finales = reemplazar ? unirDias(dias) : unirDias(remoto.completed_days || [], dias);
+      const diasRemotos = unirDias(remoto.completed_days || []);
+      const finales = reemplazar ? unirDias(dias) : unirDias(diasRemotos, dias);
+      const diasLocales = leerProgreso().completados;
+      const cambioLocal = JSON.stringify(diasLocales) !== JSON.stringify(finales);
+      if (cambioLocal) {
+        localStorage.setItem(CLAVE_PROGRESO, JSON.stringify({ completados: finales }));
+        if (inicioCalendarioListo) renderGrid();
+      }
+      if (!reemplazar && JSON.stringify(diasRemotos) === JSON.stringify(finales)) return;
       const { error } = await cloudClient.from("calendar_progress")
         .update({ completed_days: finales, updated_at: new Date().toISOString() })
         .eq("id", cloudProgressId);
       if (error) throw error;
-      localStorage.setItem(CLAVE_PROGRESO, JSON.stringify({ completados: finales }));
-      renderGrid();
     }).catch(error => {
       console.warn("No se pudo sincronizar el progreso; se conserva el respaldo local:", error);
     });
@@ -165,10 +182,7 @@
 
   async function iniciarSincronizacionCloud() {
     try {
-      const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
-      cloudClient = createClient(SUPABASE_URL, SUPABASE_KEY, {
-        auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
-      });
+      cloudClient = await obtenerClienteSupabase();
       const { data: sesionData, error: sesionError } = await cloudClient.auth.getSession();
       if (sesionError) throw sesionError;
       if (!sesionData.session) { cloudClient = null; return; }
@@ -585,6 +599,9 @@
   /* -----------------------------------------------------------------
      6) INICIO
      ----------------------------------------------------------------- */
-  iniciarSincronizacionCloud().finally(renderGrid);
+  iniciarSincronizacionCloud().finally(() => {
+    inicioCalendarioListo = true;
+    renderGrid();
+  });
   cargarActividadesPersonalizadas();
 })();
