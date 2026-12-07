@@ -48,7 +48,7 @@
 <label class="admin-field">Dificultad del rompecabezas<select id="hotPuzzleSize"><option value="3">3 × 3 · Fácil</option><option value="4">4 × 4 · Normal</option><option value="5">5 × 5 · Difícil</option><option value="6">6 × 6 · Experto</option></select></label>
 <label class="admin-field">Título de la sorpresa<input id="hotTitle" maxlength="90" required value="Una sorpresa para ti"></label>
 <label class="admin-field full">Texto que acompaña el reto<textarea id="hotCaption" maxlength="500" placeholder="Primero tendrás que descubrir la imagen…"></textarea></label>
-<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/mp4,video/webm" required><small id="hotVideoHint">Selecciona un vídeo; puedes recortarlo y comprimirlo hasta 500 MB</small></label>
+<label class="admin-field">Vídeo privado<input id="hotVideo" type="file" accept="video/*,.mov,.mp4,.webm" required><small id="hotVideoHint">Acepta vídeos del iPhone (.MOV), MP4 y WebM. Los MOV se convierten antes de subir.</small></label>
 <div class="admin-field full hot-trim" id="hotTrimEditor" hidden>
 <strong>Editor de vídeo · recorta y comprime antes de subir</strong>
 <video id="hotTrimVideo" controls playsinline preload="metadata"></video>
@@ -286,6 +286,8 @@ async function deleteMusicQuestion(item){
 }
 
 const HOT_MAX_BYTES=500*1024*1024,HOT_MAX_SECONDS=180;
+const hotIsMov=file=>!!file&&(/\.mov$/i.test(file.name||'')||String(file.type||'').toLowerCase()==='video/quicktime');
+const hotIsUploadFormat=file=>!!file&&['video/mp4','video/webm'].includes(String(file.type||'').toLowerCase());
 let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0,hotAudioContext=null,hotAudioSource=null,hotAudioDestination=null;
 const hotFmtTime=value=>{const n=Math.max(0,Math.floor(Number(value)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 function hotTrimStatus(message){$('hotTrimStatus').textContent=message}
@@ -306,7 +308,7 @@ function hotTrimLoad(file){
   $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';
   $('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));
   hotTrimLabels();
-  hotTrimStatus('Original: '+(file.size/1048576).toFixed(1)+' MB · '+hotFmtTime(hotTrimDuration)+'. '+(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.'));
+  hotTrimStatus('Original: '+(file.size/1048576).toFixed(1)+' MB · '+hotFmtTime(hotTrimDuration)+'. '+(hotIsMov(file)?'Es un MOV de iPhone: prepara el fragmento para convertirlo a MP4/WebM.':(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.')));
  };
  $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
  $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
@@ -323,7 +325,7 @@ $('hotTrimExport').addEventListener('click',async()=>{
  const formats=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm'];
  const mime=formats.find(type=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(type));
  if(!mime){hotTrimStatus('No hay un formato de exportación compatible en este navegador.');return}
- let stream=null,recorder=null,chunks=[],animationFrame=0;
+ let stream=null,recorder=null,chunks=[];let animationFrame=0;
  try{
   $('hotTrimExport').disabled=true;$('hotTrimProgress').hidden=false;$('hotTrimProgress').value=0;
   hotTrimStatus('Preparando el vídeo en tiempo real. Mantén esta pantalla abierta.');
@@ -445,7 +447,7 @@ function editHot(item){
  $('hotVideo').required=false;$('hotPreview').required=false;$('hotVideoHint').textContent='Vacío = conservar el vídeo actual.';$('hotPreviewHint').textContent='Vacío = conservar la imagen actual; si reemplazas el vídeo y no eliges imagen, se genera automáticamente.';$('hotStatus').textContent='Editando sorpresa existente.';window.scrollTo({top:0,behavior:'smooth'});
 }
 function clearHotForm(){
- hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MP4 o WebM · máximo 200 MB';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
+ hotEditing=null;$('hotForm').reset();$('hotDay').disabled=false;$('hotDay').value=String(selectedDay);$('hotPuzzleSize').value='3';$('hotTitle').value='Una sorpresa para ti';$('hotVideo').required=true;$('hotPreview').required=false;$('hotVideoHint').textContent='MOV de iPhone, MP4 o WebM · prepara los MOV antes de subir';$('hotPreviewHint').textContent='Se extrae automáticamente del vídeo (fotograma aproximado del segundo 6). También puedes elegir una imagen manual.';$('hotStatus').textContent='';hotPreparedVideo=null;hotTrimSource=null;$('hotTrimEditor').hidden=true;if(hotTrimUrl){URL.revokeObjectURL(hotTrimUrl);hotTrimUrl=null}hotTrimStatus('');
 }
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
@@ -455,8 +457,8 @@ $('hotForm').addEventListener('submit',async event=>{
   const day=Number($('hotDay').value),originalVideo=$('hotVideo').files?.[0],video=hotPreparedVideo||originalVideo,preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
   if(!hotEditing&&!video)throw new Error('Selecciona el vídeo. La imagen previa se generará automáticamente.');
-  if(video&&(!video.type.includes('video/mp4')&&!video.type.includes('video/webm')||video.size>HOT_MAX_BYTES))throw new Error('El vídeo preparado debe ser MP4 o WebM y no superar 500 MB.');
-  if(originalVideo&&!hotPreparedVideo&&(originalVideo.size>HOT_MAX_BYTES||Number($('hotTrimVideo').duration)>HOT_MAX_SECONDS))throw new Error('Este vídeo supera el límite de tamaño o duración. Selecciona el fragmento y pulsa “Preparar fragmento para subir”.');
+  if(video&&(!hotIsUploadFormat(video)||video.size>HOT_MAX_BYTES))throw new Error('El vídeo que se subirá debe estar preparado en MP4 o WebM y no superar 500 MB.');
+  if(originalVideo&&!hotPreparedVideo&&(hotIsMov(originalVideo)||!hotIsUploadFormat(originalVideo)||originalVideo.size>HOT_MAX_BYTES||Number($('hotTrimVideo').duration)>HOT_MAX_SECONDS))throw new Error(hotIsMov(originalVideo)?'El iPhone entregó un MOV. Pulsa “Preparar fragmento para subir” para convertirlo a MP4/WebM.':'Este vídeo debe prepararse antes de subir. Selecciona el fragmento y pulsa “Preparar fragmento para subir”.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
   if(video){const ext=video.type.includes('webm')?'webm':'mp4';videoPath=SPACE+'/day-'+day+'/video/'+crypto.randomUUID()+'.'+ext;const {error}=await db.storage.from('valentina-hot').upload(videoPath,video,{contentType:video.type,upsert:false,cacheControl:'0'});if(error)throw error;uploaded.push(videoPath)}
