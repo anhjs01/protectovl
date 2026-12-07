@@ -67,7 +67,7 @@ async function boot(){
  const {data:member,error:memberError}=await db.from('space_members').select('role').eq('space_id',SPACE).eq('user_id',session.user.id).maybeSingle();
  if(memberError)throw memberError;
  if(!member||member.role!=='owner'){$('accessCard').querySelector('h2').textContent='Acceso restringido';$('accessMessage').textContent='Esta sección solo está disponible para el administrador del espacio.';return}
- $('accessCard').classList.add('admin-hidden');$('dayControlCenter').classList.remove('admin-hidden');populateContentDays();await loadLibraryBooks();await loadActivities();await loadHotVideos();populateMusicTrackOptions();await loadMusicQuestions();mountDayControlCenter();
+ $('accessCard').classList.add('admin-hidden');$('dayControlCenter').classList.remove('admin-hidden');await loadLibraryBooks();populateContentDays();await loadActivities();await loadHotVideos();populateMusicTrackOptions();await loadMusicQuestions();mountDayControlCenter();
 }
 const allCalendarDays=[...(typeof CALENDARIO!=='undefined'?CALENDARIO:[]),...(typeof DIAS_EXTRA!=='undefined'?DIAS_EXTRA:[])];
 async function loadLibraryBooks(){
