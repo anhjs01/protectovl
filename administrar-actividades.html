@@ -475,7 +475,7 @@ $('hotForm').addEventListener('submit',async event=>{
   const day=Number($('hotDay').value),originalVideo=$('hotVideo').files?.[0],video=hotPreparedVideo||originalVideo,preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
   if(!hotEditing&&!video)throw new Error('Selecciona el vídeo. La imagen previa se generará automáticamente.');
-  if(video&&(!hotIsUploadFormat(video)||video.size>HOT_MAX_BYTES))throw new Error('El vídeo que se subirá debe estar preparado en MP4 o WebM y no superar 500 MB.');
+  if(video&&(!hotIsUploadFormat(video)||video.size>HOT_MAX_BYTES))throw new Error('El vídeo debe ser MOV, MP4 o WebM y no superar 500 MB.');
   if(originalVideo&&!hotPreparedVideo&&(!hotIsUploadFormat(originalVideo)||originalVideo.size>HOT_MAX_BYTES||(!hotIsMov(originalVideo)&&Number($('hotTrimVideo').duration)>HOT_MAX_SECONDS)))throw new Error('Este vídeo debe prepararse antes de subir. Selecciona un fragmento de hasta 3 minutos y pulsa “Preparar fragmento para subir”.');
   if(preview&&(!['image/jpeg','image/png','image/webp'].includes(preview.type)||preview.size>50*1024*1024))throw new Error('La vista previa manual debe ser JPG, PNG o WebP y no superar 50 MB.');
   let videoPath=hotEditing?.video_path||'',previewPath=hotEditing?.preview_path||'';
