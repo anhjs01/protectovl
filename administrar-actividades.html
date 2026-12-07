@@ -299,8 +299,8 @@ function hotTrimLabels(){
 function hotTrimLoad(file){
  hotPreparedVideo=null;hotTrimSource=file;
  if(hotTrimUrl)URL.revokeObjectURL(hotTrimUrl);
- hotTrimUrl=URL.createObjectURL(file);const video=$('hotTrimVideo');video.src=hotTrimUrl;$('hotTrimEditor').hidden=false;
- $('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;hotTrimStatus('Leyendo vídeo…');
+ hotTrimUrl=URL.createObjectURL(file);const video=$('hotTrimVideo');video.pause();video.preload='auto';video.src=hotTrimUrl;$('hotTrimEditor').hidden=false;
+ $('hotTrimProgress').hidden=true;$('hotTrimProgress').value=0;hotTrimStatus('Abriendo vídeo del iPhone…');
  video.onloadedmetadata=()=>{
   hotTrimDuration=video.duration;
   if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){hotTrimStatus('No se pudo leer la duración del vídeo.');return}
@@ -312,7 +312,8 @@ function hotTrimLoad(file){
  };
  $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
  $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
- video.onerror=()=>hotTrimStatus('No se pudo abrir este formato de vídeo en el navegador.');
+ video.onerror=()=>{const code=video.error?.code;const detail=code===3?'El iPhone guardó el vídeo con un códec que Safari no pudo decodificar.':code===4?'Formato o códec no compatible.':'Safari no pudo leer el archivo seleccionado.';hotTrimStatus(detail+' Prueba exportarlo desde Fotos como vídeo más compatible o selecciona otro MOV.');};
+ video.load();
 }
 $('hotVideo').addEventListener('change',()=>{const file=$('hotVideo').files?.[0];hotPreparedVideo=null;if(file)hotTrimLoad(file);else $('hotTrimEditor').hidden=true});
 $('hotTrimReset').addEventListener('click',()=>{hotPreparedVideo=null;if(hotTrimSource)hotTrimStatus('Se usará el original. Si supera 500 MB o 3 minutos, debes preparar un fragmento.')});
@@ -338,11 +339,13 @@ $('hotTrimExport').addEventListener('click',async()=>{
     video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo leer el fragmento.'))},{once:true});
    });
   }
-  if(video.readyState<2)await new Promise((resolve,reject)=>{
-   const timer=setTimeout(()=>reject(new Error('El vídeo no terminó de cargar.')),12000);
-   video.addEventListener('canplay',()=>{clearTimeout(timer);resolve()},{once:true});
-   video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo decodificar el vídeo.'))},{once:true});
+  if(video.readyState<1)await new Promise((resolve,reject)=>{
+   const timer=setTimeout(()=>reject(new Error('Safari no pudo leer los metadatos del MOV. Puede estar usando un códec no compatible.')),25000);
+   const ready=()=>{clearTimeout(timer);resolve()};
+   video.addEventListener('loadedmetadata',ready,{once:true});
+   video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('Safari no pudo decodificar este MOV. Prueba con un vídeo en formato más compatible.'))},{once:true});
   });
+  if(!video.videoWidth||!video.videoHeight)throw new Error('Safari leyó el archivo, pero no pudo obtener los fotogramas del MOV.');
   const canvas=document.createElement('canvas');
   const scale=Math.min(1,1280/video.videoWidth,720/video.videoHeight);
   canvas.width=Math.max(2,Math.round(video.videoWidth*scale));canvas.height=Math.max(2,Math.round(video.videoHeight*scale));
