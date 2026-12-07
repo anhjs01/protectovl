@@ -320,6 +320,12 @@
      2) RENDER DE LA CUADRÍCULA
      ----------------------------------------------------------------- */
   const grid = document.getElementById("diasGrid");
+  if (grid) grid.addEventListener("click", (event) => {
+    const node = event.target.closest(".dia-nodo");
+    if (!node || !grid.contains(node) || node.disabled) return;
+    const dayNumber = Number(node.dataset.day);
+    if (Number.isInteger(dayNumber)) abrirDia(dayNumber, node);
+  });
   const textoProgreso = document.getElementById("textoProgreso");
   const barraRelleno = document.getElementById("barraRelleno");
 
