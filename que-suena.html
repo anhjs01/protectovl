@@ -142,7 +142,7 @@ const SPACE="3d2aeb8b-c741-4dc6-9a4f-8cb71900c226";
    Array.from(streakEl.children).forEach(function(star,index){star.classList.toggle("lit",index<Math.min(streak,3));});
  }
  function playCurrentTrack(){
-   if(!musicStarted||!current||!window.SorpresaReproductor||typeof window.SorpresaReproductor.reproducirCancion!=="function")return;
+   if(!musicStarted||!current||!current.track||!window.SorpresaReproductor||typeof window.SorpresaReproductor.reproducirCancion!=="function"){if(current&&!current.track){musicNote.classList.remove("is-playing");musicText.textContent="Esta pregunta es un recuerdo creado para ustedes."; }return;}
    window.SorpresaReproductor.reproducirCancion(current.track);
    musicNote.classList.add("is-playing");
    musicText.textContent="Sonando: "+current.track.titulo+" · "+current.track.artista;
