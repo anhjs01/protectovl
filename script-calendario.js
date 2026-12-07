@@ -334,9 +334,10 @@
         : "Día " + actual + " desbloqueado · " + completos + " de " + TOTAL_DIAS + " completados";
     barraRelleno.style.width = Math.round((completos / TOTAL_DIAS) * 100) + "%";
 
-    grid.innerHTML = "";
+    const completadosSet = new Set(progreso.completados);
+    const fragment = document.createDocumentFragment();
     CALENDARIO.forEach((dia) => {
-      const completado = progreso.completados.includes(dia.dia);
+      const completado = completadosSet.has(dia.dia);
       const esActual = !completado && dia.dia === actual;
       // Los días pasados siguen disponibles; los futuros esperan su fecha.
       const bloqueado = dia.dia > actual;
@@ -365,8 +366,9 @@
         nodo.addEventListener("click", (e) => abrirDia(dia.dia, e.currentTarget));
       }
 
-      grid.appendChild(nodo);
+      fragment.appendChild(nodo);
     });
+    grid.replaceChildren(fragment);
   }
 
   /* -----------------------------------------------------------------
