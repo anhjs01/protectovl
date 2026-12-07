@@ -381,24 +381,43 @@
 
     if (pasoActual === 0) {
       elTitulo.textContent = "Buenos días";
-      elContenido.innerHTML = "<p>" + d.buenosDias + "</p>";
+      elContenido.replaceChildren();
+      const morningText = document.createElement("p");
+      morningText.textContent = d.buenosDias;
+      elContenido.appendChild(morningText);
       overlay.classList.add("modo-manana");
       elDecoracion.textContent = "☀️";
     } else if (pasoActual === 1) {
       elTitulo.textContent = "Para hoy";
-      let html = d.poema.map((p) => "<p>" + p + "</p>").join("");
+      elContenido.replaceChildren();
+      (Array.isArray(d.poema) ? d.poema : []).forEach((line) => {
+        const paragraph = document.createElement("p");
+        paragraph.textContent = line;
+        elContenido.appendChild(paragraph);
+      });
       if (d.imagen) {
-        html += '<img class="modal-imagen" src="' + d.imagen + '" alt="">';
+        const image = document.createElement("img");
+        image.className = "modal-imagen";
+        image.src = d.imagen;
+        image.alt = "";
+        image.loading = "lazy";
+        elContenido.appendChild(image);
       }
       if (d.detalle) {
-        html += '<p class="modal-detalle">' + d.detalle + "</p>";
+        const detail = document.createElement("p");
+        detail.className = "modal-detalle";
+        detail.textContent = d.detalle;
+        elContenido.appendChild(detail);
       }
-      if (d.cancionUrl) {
-        html +=
-          '<a class="modal-cancion" href="' + d.cancionUrl +
-          '" target="_blank" rel="noopener noreferrer">🎵 Canción de hoy</a>';
+      if (typeof d.cancionUrl === "string" && /^https:\/\//i.test(d.cancionUrl)) {
+        const song = document.createElement("a");
+        song.className = "modal-cancion";
+        song.href = d.cancionUrl;
+        song.target = "_blank";
+        song.rel = "noopener noreferrer";
+        song.textContent = "🎵 Canción de hoy";
+        elContenido.appendChild(song);
       }
-      elContenido.innerHTML = html;
       agregarBotonActividad(d.dia, elContenido);
       elDecoracion.textContent = "";
     } else if (pasoActual === 2) {
@@ -413,7 +432,10 @@
       elDecoracion.textContent = "✧";
     } else {
       elTitulo.textContent = "Buenas noches";
-      elContenido.innerHTML = "<p>" + d.buenasNoches + "</p>";
+      elContenido.replaceChildren();
+      const nightText = document.createElement("p");
+      nightText.textContent = d.buenasNoches;
+      elContenido.appendChild(nightText);
       overlay.classList.add("modo-noche");
       // una fase de luna distinta cada vez que se abre este paso, sin
       // que tenga que coincidir con la luna real de hoy
