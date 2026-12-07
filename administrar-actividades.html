@@ -183,7 +183,7 @@ function clearHotForm(){
 $('clearHot').addEventListener('click',clearHotForm);
 $('hotForm').addEventListener('submit',async event=>{
  event.preventDefault();const button=$('saveHot');button.disabled=true;button.textContent='Subiendo…';
- const uploaded=[];
+ const uploaded=[];let resetWarning='';
  try{
   const day=Number($('hotDay').value),video=$('hotVideo').files?.[0],preview=$('hotPreview').files?.[0];
   if(!Number.isInteger(day)||day<1||day>400)throw new Error('El día debe estar entre 1 y 400.');
@@ -196,10 +196,10 @@ $('hotForm').addEventListener('submit',async event=>{
   const payload={space_id:SPACE,day_number:day,puzzle_size:Number($('hotPuzzleSize').value),title:$('hotTitle').value.trim(),caption:$('hotCaption').value.trim(),video_path:videoPath,preview_path:previewPath,enabled:$('hotEnabled').checked,uploaded_by:session.user.id,updated_at:new Date().toISOString()};
   const result=hotEditing?await db.from('hot_day_videos').update(payload).eq('id',hotEditing.id):await db.from('hot_day_videos').insert(payload);
   if(result.error)throw result.error;
-  if(hotEditing&&(video||preview)){const {data:resetData,error:resetError}=await db.functions.invoke('hot-video-access',{body:{action:'reset',video_id:hotEditing.id}});if(resetError||resetData?.error)throw new Error('El contenido se guardó, pero no se pudieron reiniciar los desbloqueos: '+(resetData?.error||resetError.message));}
+  if(hotEditing&&(video||preview)){const {data:resetData,error:resetError}=await db.functions.invoke('hot-video-access',{body:{action:'reset',video_id:hotEditing.id}});if(resetError||resetData?.error)resetWarning='El contenido se guardó, pero no se pudieron reiniciar los desbloqueos: '+(resetData?.error||resetError.message);}
   const oldPaths=[];if(hotEditing){if(video&&hotEditing.video_path!==videoPath)oldPaths.push(hotEditing.video_path);if(preview&&hotEditing.preview_path!==previewPath)oldPaths.push(hotEditing.preview_path)}
   if(oldPaths.length)await db.storage.from('valentina-hot').remove(oldPaths);
-  $('hotStatus').textContent='Vídeo y vista previa guardados en almacenamiento privado.';clearHotForm();await loadHotVideos();
+  $('hotStatus').textContent=resetWarning||'Vídeo y vista previa guardados en almacenamiento privado.';clearHotForm();await loadHotVideos();
  }catch(error){if(uploaded.length)await db.storage.from('valentina-hot').remove(uploaded);$('hotStatus').textContent=error.message||'No se pudo guardar el vídeo.'}
  finally{button.disabled=false;button.textContent='Guardar vídeo HOT'}
 });
