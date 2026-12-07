@@ -286,7 +286,7 @@ async function deleteMusicQuestion(item){
 }
 
 const HOT_MAX_BYTES=500*1024*1024,HOT_MAX_SECONDS=180;
-let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0;
+let hotPreparedVideo=null,hotTrimSource=null,hotTrimUrl=null,hotTrimDuration=0,hotAudioContext=null,hotAudioSource=null,hotAudioDestination=null;
 const hotFmtTime=value=>{const n=Math.max(0,Math.floor(Number(value)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 function hotTrimStatus(message){$('hotTrimStatus').textContent=message}
 function hotTrimLabels(){
@@ -319,8 +319,7 @@ $('hotTrimExport').addEventListener('click',async()=>{
  const start=Number($('hotTrimStart').value),end=Number($('hotTrimEnd').value),duration=end-start,video=$('hotTrimVideo');
  if(duration<1){hotTrimStatus('Selecciona al menos 1 segundo.');return}
  if(duration>HOT_MAX_SECONDS){hotTrimStatus('El fragmento no puede superar 3 minutos. Ajusta el punto final.');return}
- const capture=video.captureStream||video.mozCaptureStream;
- if(!capture||typeof MediaRecorder==='undefined'){hotTrimStatus('Este navegador no admite la preparación de vídeo integrada. Actualiza Safari o Chrome e inténtalo de nuevo.');return}
+ if(!HTMLCanvasElement.prototype.captureStream||typeof MediaRecorder==='undefined'){hotTrimStatus('Este navegador no admite la preparación de vídeo integrada. Actualiza Safari o Chrome e inténtalo de nuevo.');return}
  const formats=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm'];
  const mime=formats.find(type=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(type));
  if(!mime){hotTrimStatus('No hay un formato de exportación compatible en este navegador.');return}
@@ -334,8 +333,22 @@ $('hotTrimExport').addEventListener('click',async()=>{
    video.addEventListener('seeked',()=>{clearTimeout(timer);resolve()},{once:true});
    video.addEventListener('error',()=>{clearTimeout(timer);reject(new Error('No se pudo leer el fragmento.'))},{once:true});
   });
-  stream=capture.call(video);
+  const canvas=document.createElement('canvas');
+  const scale=Math.min(1,1280/video.videoWidth,720/video.videoHeight);
+  canvas.width=Math.max(2,Math.round(video.videoWidth*scale));canvas.height=Math.max(2,Math.round(video.videoHeight*scale));
+  const context=canvas.getContext('2d');if(!context)throw new Error('No se pudo preparar el lienzo de vídeo.');
+  context.drawImage(video,0,0,canvas.width,canvas.height);
+  stream=canvas.captureStream(24);
+  const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+  if(AudioContextClass){
+   if(!hotAudioContext){hotAudioContext=new AudioContextClass();hotAudioSource=hotAudioContext.createMediaElementSource(video);hotAudioDestination=hotAudioContext.createMediaStreamDestination();hotAudioSource.connect(hotAudioDestination)}
+   if(hotAudioContext.state==='suspended')await hotAudioContext.resume();
+   hotAudioDestination.stream.getAudioTracks().forEach(track=>stream.addTrack(track));
+  }
   if(!stream.getVideoTracks().length)throw new Error('No se pudo capturar la imagen del vídeo.');
+  let animationFrame=0;
+  const drawFrame=()=>{if(video.readyState>=2){try{context.drawImage(video,0,0,canvas.width,canvas.height)}catch(e){}}if(!video.paused&&!video.ended)animationFrame=requestAnimationFrame(drawFrame)};
+  animationFrame=requestAnimationFrame(drawFrame);
   recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:2200000,audioBitsPerSecond:96000});
   const stopped=new Promise((resolve,reject)=>{
    recorder.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
@@ -349,14 +362,17 @@ $('hotTrimExport').addEventListener('click',async()=>{
    if(video.currentTime>=end||video.ended){video.pause();if(recorder.state!=='inactive')recorder.stop()}
   };
   await video.play();await stopped;video.ontimeupdate=null;
+  if(animationFrame)cancelAnimationFrame(animationFrame);
   const blob=new Blob(chunks,{type:recorder.mimeType||mime});
   if(!blob.size)throw new Error('No se generó el archivo. Prueba otro fragmento.');
-  const ext=blob.type.includes('mp4')?'mp4':'webm';
-  hotPreparedVideo=new File([blob],'hot-recortado.'+ext,{type:blob.type,lastModified:Date.now()});
+  const outputMime=blob.type.includes('mp4')?'video/mp4':'video/webm';
+  const ext=outputMime==='video/mp4'?'mp4':'webm';
+  hotPreparedVideo=new File([blob],'hot-recortado.'+ext,{type:outputMime,lastModified:Date.now()});
   if(hotPreparedVideo.size>HOT_MAX_BYTES)throw new Error('El archivo resultante supera 500 MB. Selecciona una parte más corta.');
   $('hotTrimProgress').value=100;
   hotTrimStatus('Listo: '+(hotPreparedVideo.size/1048576).toFixed(1)+' MB · '+hotFmtTime(duration)+'. Se subirá esta versión.');
  }catch(error){
+  if(typeof animationFrame!=='undefined'&&animationFrame)cancelAnimationFrame(animationFrame);
   hotPreparedVideo=null;video.ontimeupdate=null;
   if(recorder&&recorder.state!=='inactive'){try{recorder.stop()}catch(e){}}
   hotTrimStatus(error.message||'No se pudo preparar el vídeo.');
