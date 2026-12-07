@@ -117,6 +117,29 @@ async function ensureMemoryClient(){
  memorySession=data.session;
  return memoryClient;
 }
+let activeCalendarActivity=null;
+async function loadCalendarActivity(){
+ const activityId=new URLSearchParams(location.search).get('actividad');
+ if(!activityId)return;
+ try{
+  const client=await ensureMemoryClient();
+  const {data:{session}}=await client.auth.getSession();
+  if(!session){status.textContent='Inicia sesión para abrir este recuerdo del calendario.';return;}
+  const {data:activity,error}=await client.from('calendar_activities').select('id,day_number,title,description,image_path,puzzle_size,enabled,space_id').eq('id',activityId).eq('space_id',MEMORY_SPACE_ID).eq('enabled',true).single();
+  if(error)throw error;
+  const {data:signed,error:signedError}=await client.storage.from('valentina-activities').createSignedUrl(activity.image_path,3600);
+  if(signedError)throw signedError;
+  activeCalendarActivity=activity;uploadedImage=signed.signedUrl;imageMode='upload';
+  imageModeSelect.value='upload';uploadWrap.hidden=false;cropControls.hidden=true;
+  document.getElementById('image-name').textContent='Fotografía preparada para el Día '+activity.day_number+'.';
+  difficultySelect.value=String(activity.puzzle_size);updateDifficultyCount();
+  n=Number(activity.puzzle_size)||3;levelStartN=n;level=1;
+  updatePreview();shuffle(true);
+  const intro=document.querySelector('.intro p');if(intro&&activity.description)intro.textContent=activity.description;
+  status.textContent='Reto del Día '+activity.day_number+': '+activity.title+'. ¡Arma el recuerdo!';
+  const back=document.querySelector('.back');if(back)back.textContent='← Volver al Día '+activity.day_number;
+ }catch(error){console.error('No se pudo cargar la actividad del calendario:',error);status.textContent='No se pudo abrir esta actividad. Comprueba tu sesión e inténtalo de nuevo.';}
+}
 async function refreshMemoryGallery(){
  if(!memoryGallery)return;
  try{
@@ -126,12 +149,12 @@ async function refreshMemoryGallery(){
   const {data,error}=await client.from('puzzle_memories').select('id,title,caption,image_path,puzzle_size,created_at').eq('space_id',MEMORY_SPACE_ID).order('created_at',{ascending:false}).limit(18);
   if(error)throw error;
   if(!data||!data.length){memoryGallery.innerHTML='<div class="memory-empty">Todavía no hay recuerdos guardados. El primero puede ser una foto especial de ustedes.</div>';return;}
-  const signed=await client.storage.from('valentina-media').createSignedUrls(data.map(item=>item.image_path),3600);
-  if(signed.error)throw signed.error;
+  const signed=await Promise.all(data.map(item=>client.storage.from(item.storage_bucket||'valentina-media').createSignedUrl(item.image_path,3600)));
+  const signedErrors=signed.find(result=>result.error);if(signedErrors)throw signedErrors.error;
   memoryGallery.replaceChildren();
   data.forEach((item,index)=>{
    const card=document.createElement('article');card.className='memory-card';
-   const img=document.createElement('img');img.loading='lazy';img.alt=item.title||'Recuerdo de ustedes';img.src=signed.data?.[index]?.signedUrl||'';
+   const img=document.createElement('img');img.loading='lazy';img.alt=item.title||'Recuerdo de ustedes';img.src=signed[index]?.data?.signedUrl||'';
    const details=document.createElement('div');const title=document.createElement('strong');title.textContent=item.title||'Un recuerdo nuestro';
    const meta=document.createElement('small');meta.textContent=(item.puzzle_size||3)+' × '+(item.puzzle_size||3)+' piezas · '+new Date(item.created_at).toLocaleDateString('es-CO');
    details.append(title,meta);card.append(img,details);memoryGallery.append(card);
@@ -153,9 +176,9 @@ async function saveCompletedMemory(){
   if(uploadError)throw uploadError;
   const dayParam=Number(new URLSearchParams(location.search).get('dia'));
   const {error:insertError}=await client.from('puzzle_memories').insert({
-   id,space_id:MEMORY_SPACE_ID,created_by:session.user.id,title:'Un recuerdo nuestro',
-   day_number:Number.isInteger(dayParam)&&dayParam>=1&&dayParam<=400?dayParam:null,
-   puzzle_size:n,image_path:imagePath,source_type:'uploaded_photo',
+   id,space_id:MEMORY_SPACE_ID,created_by:session.user.id,title:activeCalendarActivity?.title||'Un recuerdo nuestro',
+   day_number:activeCalendarActivity?.day_number||(Number.isInteger(dayParam)&&dayParam>=1&&dayParam<=400?dayParam:null),
+   puzzle_size:n,image_path:imagePath,storage_bucket:'valentina-media',activity_id:activeCalendarActivity?.id||null,source_type:activeCalendarActivity?'calendar_photo':'uploaded_photo',
    metadata:{level,moves,completed_from:'arma-recuerdo'}
   });
   if(insertError){await client.storage.from('valentina-media').remove([imagePath]);throw insertError;}
@@ -171,5 +194,5 @@ async function saveCompletedMemory(){
 saveMemoryButton?.addEventListener('click',saveCompletedMemory);
 document.getElementById('refresh-memories')?.addEventListener('click',refreshMemoryGallery);
 
-randomizeArt();shuffle();updatePreview();updateDifficultyOptions();updateCropLabels();refreshMemoryGallery()})();
+randomizeArt();shuffle();updatePreview();updateDifficultyOptions();updateCropLabels();refreshMemoryGallery();loadCalendarActivity()})();
 </script></body></html>
