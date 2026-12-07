@@ -308,16 +308,22 @@ function hotTrimLoad(file){
  if(hotIsMov(file))hotTrimStatus('MOV de iPhone detectado. Intentando abrirlo para recortar y comprimir antes de subirlo…');
  hotTrimUrl=URL.createObjectURL(file);video.preload='auto';video.src=hotTrimUrl;
  hotTrimStatus('Archivo detectado: '+file.name+' ('+(file.size/1048576).toFixed(1)+' MB). Intentando leer el vídeo…');
- let settled=false;
- const fail=message=>{if(settled)return;settled=true;hotTrimDuration=0;$('hotTrimExport').disabled=true;$('hotTrimReset').disabled=false;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;hotTrimStatus(hotIsMov(file)?message+' Este MOV no se puede editar en Brave porque el navegador no logra decodificarlo. Convierte una copia a MP4/H.264 desde el iPhone y vuelve a seleccionarla.':' '+message)};
- const timer=setTimeout(()=>fail('El navegador detectó el archivo, pero no pudo cargar sus fotogramas. Si es un MOV, puedes subirlo original y añadir una portada manual.'),20000);
+ let settled=false,metadataReady=false;
+ const fail=message=>{if(settled)return;settled=true;clearTimeout(timer);hotTrimDuration=0;$('hotTrimExport').disabled=true;$('hotTrimReset').disabled=false;$('hotTrimStart').disabled=true;$('hotTrimEnd').disabled=true;hotTrimStatus(hotIsMov(file)?message+' Brave no pudo decodificar los fotogramas de este MOV. Convierte una copia a MP4/H.264 desde el iPhone y vuelve a seleccionarla.':' '+message)};
+ const timer=setTimeout(()=>fail('El archivo se detectó, pero el navegador no consiguió cargar los fotogramas. Prueba con una copia MP4/H.264.'),25000);
  video.onloadedmetadata=()=>{
   if(settled)return;hotTrimDuration=video.duration;
-  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){clearTimeout(timer);fail('El archivo se abrió, pero no se pudo leer la duración.');return}
-  settled=true;clearTimeout(timer);const max=Math.max(1,Math.ceil(hotTrimDuration*10)/10);
-  $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';$('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));
-  $('hotTrimStart').disabled=false;$('hotTrimEnd').disabled=false;$('hotTrimExport').disabled=false;$('hotTrimReset').disabled=false;hotTrimLabels();
-  hotTrimStatus('Vídeo leído correctamente · '+hotFmtTime(hotTrimDuration)+'. '+(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.'));
+  if(!Number.isFinite(hotTrimDuration)||hotTrimDuration<=0){fail('El archivo se abrió, pero no se pudo leer la duración.');return}
+  metadataReady=true;const max=Math.max(1,Math.ceil(hotTrimDuration*10)/10);
+  $('hotTrimStart').max=String(max);$('hotTrimStart').value='0';$('hotTrimEnd').max=String(max);$('hotTrimEnd').value=String(Math.min(HOT_MAX_SECONDS,hotTrimDuration));hotTrimLabels();
+  hotTrimStatus('Duración detectada. Comprobando que el navegador pueda mostrar los fotogramas…');
+ };
+ video.onloadeddata=()=>{
+  if(settled||!metadataReady)return;
+  if(!video.videoWidth||!video.videoHeight){fail('El navegador leyó la duración, pero no pudo decodificar la imagen del vídeo.');return}
+  settled=true;clearTimeout(timer);
+  $('hotTrimStart').disabled=false;$('hotTrimEnd').disabled=false;$('hotTrimExport').disabled=false;$('hotTrimReset').disabled=false;
+  hotTrimStatus('Vídeo cargado y visible · '+hotFmtTime(hotTrimDuration)+'. '+(file.size>HOT_MAX_BYTES||hotTrimDuration>HOT_MAX_SECONDS?'Debes preparar un fragmento antes de subir.':'Puedes subirlo original o preparar una versión recortada.'));
  };
  $('hotTrimStart').oninput=()=>{hotPreparedVideo=null;const start=Number($('hotTrimStart').value);if(Number($('hotTrimEnd').value)<=start)$('hotTrimEnd').value=String(Math.min(hotTrimDuration,start+1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.');video.currentTime=start};
  $('hotTrimEnd').oninput=()=>{hotPreparedVideo=null;const end=Number($('hotTrimEnd').value);if(end<=Number($('hotTrimStart').value))$('hotTrimStart').value=String(Math.max(0,end-1));hotTrimLabels();hotTrimStatus('Cambiaste el fragmento. Vuelve a prepararlo antes de subir.')};
