@@ -22,7 +22,7 @@
     <p class="portada-titulo">Para ti</p>
     <button type="button" id="heartBtn" class="heart-big" aria-label="Tocar el corazón">❤</button>
     <p class="portada-hint" id="hint">Toca el corazón</p>
-    <a href="cuenta.html" style="position:relative;z-index:2;margin-top:.7rem;padding:.7rem 1.2rem;border:1px solid rgba(224,203,255,.28);border-radius:999px;color:#eadbff;text-decoration:none;background:rgba(31,20,53,.55);font-size:.95rem;">Acceder a mi cuenta ↗</a>\n    <a href="biblioteca/index.html" style="position:relative;z-index:2;margin-top:1rem;padding:.75rem 1.2rem;border:1px solid rgba(224,203,255,.28);border-radius:999px;color:#eadbff;text-decoration:none;background:rgba(31,20,53,.55);font-size:.95rem;">Entrar a nuestra biblioteca ↗</a>
+    <a href="cuenta.html" style="position:relative;z-index:2;margin-top:.7rem;padding:.7rem 1.2rem;border:1px solid rgba(224,203,255,.28);border-radius:999px;color:#eadbff;text-decoration:none;background:rgba(31,20,53,.55);font-size:.95rem;">Acceder a mi cuenta ↗</a>\n    <button type="button" class="guide-reopen" id="guideReopen">Guía de uso</button>\n    <a href="biblioteca/index.html" style="position:relative;z-index:2;margin-top:1rem;padding:.75rem 1.2rem;border:1px solid rgba(224,203,255,.28);border-radius:999px;color:#eadbff;text-decoration:none;background:rgba(31,20,53,.55);font-size:.95rem;">Entrar a nuestra biblioteca ↗</a>
   </main>
   <div id="modalOverlay" class="modal-overlay" aria-hidden="true">
     <div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -32,6 +32,81 @@
       <div class="modal-actions"><button type="button" class="btn btn--ghost" id="btnOtroMensaje">Otro mensaje</button><a class="btn" id="btnAbrirCalendario" href="calendario.html">Abrir calendario</a></div>
     </div>
   </div>
+
+  <div id="welcomeGuide" class="guide-overlay" hidden aria-hidden="true">
+    <section class="guide-card" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <button type="button" class="guide-close" id="guideClose" aria-label="Cerrar">×</button>
+      <p class="guide-kicker">ANTES DE COMENZAR</p>
+      <h2 id="guideTitle">Te doy la bienvenida</h2>
+      <p class="guide-intro">Este espacio reúne el calendario de 400 días y una biblioteca compartida. Aquí tienes una guía rápida para entrar y aprovecharlo.</p>
+      <div class="guide-section">
+        <h3>1. Tu cuenta</h3>
+        <ol>
+          <li>Entra en <b>Acceder a mi cuenta</b> y elige <b>Crear cuenta</b>.</li>
+          <li>Escribe el nombre de usuario que te fue asignado, tu propio correo y una contraseña personal de al menos 8 caracteres.</li>
+          <li>Introduce el código de invitación correspondiente. Si te pide confirmar el correo, abre el mensaje que recibirás y después vuelve a iniciar sesión.</li>
+          <li>Si olvidas la contraseña, usa <b>Olvidé mi contraseña</b> desde la pantalla de acceso.</li>
+        </ol>
+        <a class="guide-link" href="cuenta.html">Ir al acceso y registro ↗</a>
+      </div>
+      <div class="guide-section">
+        <h3>2. El calendario</h3>
+        <p>Abre <b>Abrir calendario</b> para recorrer los 400 días. Cada día reúne sus mensajes y contenido; también puedes descubrir los juegos que estén disponibles.</p>
+      </div>
+      <div class="guide-section">
+        <h3>3. La biblioteca compartida</h3>
+        <p>Entra en <b>Nuestra biblioteca</b> para consultar los libros. Para añadir uno, prepara el título, autor, descripción, el archivo PDF y, si quieres, una imagen de portada; después pulsa <b>Añadir a esta biblioteca</b>. Los libros se guardan en el espacio compartido cuando la cuenta tiene acceso y la sincronización termina correctamente.</p>
+        <p class="guide-note">La ficha de lectura, las notas y las marcas pueden tener un alcance distinto al del catálogo. No des por hecho que tus apuntes personales aparecen en la otra cuenta.</p>
+        <a class="guide-link" href="biblioteca/index.html">Abrir nuestra biblioteca ↗</a>
+      </div>
+      <div class="guide-section">
+        <h3>4. Qué está disponible</h3>
+        <ul>
+          <li>Puedes usar el calendario, consultar sus contenidos y jugar las actividades que ya estén publicadas.</li>
+          <li>Puedes consultar y añadir libros en la biblioteca compartida.</li>
+          <li>La administración de actividades y la configuración general quedan reservadas a la cuenta administradora.</li>
+          <li>Las nuevas actividades y eventos están pausados por ahora.</li>
+          <li>El chat está en fase de prueba; algunas funciones pueden no estar terminadas. No lo uses como único medio para guardar información importante.</li>
+        </ul>
+      </div>
+      <p class="guide-foot">Puedes volver a consultar esta guía desde el botón «Guía de uso» de esta pantalla.</p>
+      <div class="guide-actions"><button type="button" class="guide-primary" id="guideStart">Entendido, entrar</button></div>
+    </section>
+  </div>
+  <style>
+    .guide-overlay{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:14px;background:#080510eF;backdrop-filter:blur(8px)}
+    .guide-overlay[hidden]{display:none}
+    .guide-card{position:relative;width:min(680px,100%);max-height:min(90dvh,900px);overflow:auto;padding:clamp(22px,4vw,34px);border:1px solid #dfc6ff44;border-radius:24px;background:linear-gradient(145deg,#25183df7,#100a1dfb);color:#f8efff;box-shadow:0 24px 90px #000b}
+    .guide-close{position:absolute;right:14px;top:12px;border:0;background:transparent;color:#d9c7ee;font-size:28px;cursor:pointer}
+    .guide-kicker{color:#e5cba0;font-size:10px;letter-spacing:.2em;font-weight:700}
+    .guide-card h2{font:600 clamp(28px,6vw,40px) 'Playfair Display',Georgia,serif;margin:7px 36px 8px 0}
+    .guide-intro,.guide-section p,.guide-section li{color:#d3c5e2;line-height:1.6;font-size:13px}
+    .guide-section{border-top:1px solid #ffffff1c;padding:14px 0 4px}
+    .guide-section h3{font:600 18px 'Playfair Display',Georgia,serif;margin:0 0 7px;color:#f6eaff}
+    .guide-section ol,.guide-section ul{padding-left:20px;margin:8px 0}
+    .guide-section li{padding:2px 0}
+    .guide-link{display:inline-block;margin:5px 0 8px;color:#e8d5ff;text-decoration:underline;text-underline-offset:3px;font-size:13px}
+    .guide-note,.guide-foot{font-size:11px!important;color:#bcaaca!important}
+    .guide-actions{display:flex;justify-content:flex-end;padding-top:12px}
+    .guide-primary{border:0;border-radius:999px;padding:12px 22px;background:linear-gradient(120deg,#d7baff,#a979e7);color:#211333;font-weight:700;cursor:pointer}
+    .guide-reopen{position:relative;z-index:2;margin-top:1rem;border:1px solid #e0cbff44;border-radius:999px;padding:10px 16px;background:#1f1435aa;color:#eadbff;cursor:pointer}
+    @media(max-width:560px){.guide-overlay{padding:7px}.guide-card{max-height:94dvh;border-radius:18px;padding:21px 18px}.guide-intro,.guide-section p,.guide-section li{font-size:12px}}
+  </style>
+
+  <script>
+    (() => {
+      const guide = document.getElementById('welcomeGuide');
+      const close = () => { guide.hidden = true; guide.setAttribute('aria-hidden','true'); };
+      const open = () => { guide.hidden = false; guide.setAttribute('aria-hidden','false'); };
+      document.getElementById('guideClose').addEventListener('click', close);
+      document.getElementById('guideStart').addEventListener('click', close);
+      document.getElementById('guideReopen').addEventListener('click', open);
+      if (!sessionStorage.getItem('vl_welcome_guide_seen')) {
+        open();
+        sessionStorage.setItem('vl_welcome_guide_seen','1');
+      }
+    })();
+  </script>
   <script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-portada.js"></script><script src="comun.js"></script><script src="script-portada.js"></script>
 
 </body></html>
