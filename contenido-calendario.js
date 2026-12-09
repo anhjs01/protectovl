@@ -555,7 +555,7 @@ const CALENDARIO = [
       "El mío tiene tu mirada de por medio: esa forma tuya de quedarte observándome hasta que se me olvida lo que estaba haciendo."
     ],
     detalle: "Me acuerdo de cuando estaba en el PC y tú te quedabas mirándome con esa carita irresistible. Tenía cosas por terminar, pero terminé queriendo dejarlo todo por acercarme a ti. Todavía me pregunto cuánto habría durado aquella partida si no me hubieras distraído así. Si te acuerdas, ya sabes qué clase de beso me debes; y si no, podemos refrescar la memoria cuando los dos queramos.",
-    buenasNoches: "Buenas noches. Hay días que uno no necesita ver en un calendario para recordar; basta con pensar en el día en que empezó todo. Como aquí no contamos por meses, la pista está en este día. ✦\n\nSi llegaste hasta aquí, este es el usuario que debes escribir en «Mi cuenta»: claiwysvalen. Al crear tu cuenta, usa ese usuario, tu propio correo electrónico y una contraseña personal de mínimo 8 caracteres. No tienes un correo asignado: escribe el tuyo. Si te solicitan confirmar el correo, revisa tu bandeja de entrada.",
+    buenasNoches: "Buenas noches. Hay comienzos que se quedan guardados en un rincón especial, y este calendario también conserva uno de esos recuerdos. ✦\n\nY por si te lo estabas preguntando, este es el nombre de usuario que debes utilizar para crear tu cuenta en «Mi cuenta»: claiwysvalen. Regístrate con ese usuario, tu propio correo electrónico y una contraseña personal de mínimo 8 caracteres. No tienes un correo asignado: escribe el tuyo. Si te solicitan confirmar el correo, revisa tu bandeja de entrada.",
     notaImagen: "[PARA TI] a tu criterio.",
     notaCancion: "[PARA TI] automática, catálogo 'hot'."
   },
