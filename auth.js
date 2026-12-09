@@ -39,19 +39,19 @@ $('registerForm').addEventListener('submit', async event => {
   const username = $('regUsername').value.trim().toLowerCase();
   const email = $('regEmail').value.trim().toLowerCase();
   const password = $('regPassword').value;
-  const invite_code = $('regInvite').value.trim();
   if (!/^[a-z0-9_]{3,32}$/.test(username)) return message('El usuario debe tener entre 3 y 32 caracteres: letras, números o guion bajo.', 'error');
+  if (!email) return message('Escribe un correo válido para asociarlo a tu cuenta.', 'error');
   message('Creando tu cuenta…');
   const { data, error } = await supabase.auth.signUp({
     email, password,
-    options: { data: { username, display_name: username, invite_code } }
+    options: { data: { username, display_name: username } }
   });
   if (error) return message(error.message, 'error');
   if (data.session) {
     message('Cuenta creada. Ya puedes entrar al calendario.', 'ok');
     location.href = 'calendario.html';
   } else {
-    message('Cuenta creada. Confirma el correo desde el mensaje que te enviamos; después vuelve aquí para iniciar sesión.', 'ok');
+    message('Cuenta creada. Revisa tu correo y confirma la dirección si te llega el mensaje. Después inicia sesión con tu correo y contraseña.', 'ok');
   }
 });
 $('forgotPassword').addEventListener('click', async () => {
