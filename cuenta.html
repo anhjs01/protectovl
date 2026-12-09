@@ -29,7 +29,7 @@
 <section class="auth-card">
 <div class="auth-top"><a href="./">← Volver</a><span class="pill">Espacio privado</span></div>
 <h1>Nuestro espacio</h1>
-<p class="auth-sub">Entra a tu cuenta o crea tu acceso con la invitación que te corresponde. Cada persona tendrá su propia contraseña.</p>
+<p class="auth-sub">Entra con tu correo y contraseña, o crea tu cuenta usando el nombre de usuario que te fue asignado. Al registrarte, asocia tu propio correo y crea una contraseña personal.</p>
 <div class="auth-tabs" role="tablist">
 <button id="tabLogin" type="button" aria-selected="true">Iniciar sesión</button>
 <button id="tabRegister" type="button" aria-selected="false">Crear cuenta</button>
@@ -40,10 +40,10 @@
 <button class="auth-submit" type="submit">Entrar</button>
 </form>
 <form id="registerForm" hidden>
-<label class="auth-field">Nombre de usuario<input id="regUsername" autocomplete="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_]+" placeholder="ej. claiwysvalen"></label>
+<label class="auth-field">Usuario asignado<input id="regUsername" autocomplete="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_]+" placeholder="ej. claiwysvalen"></label>
 <label class="auth-field">Correo electrónico<input id="regEmail" type="email" autocomplete="email" required placeholder="El correo que usarás para entrar"></label>
 <label class="auth-field">Crea tu contraseña<input id="regPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Mínimo 8 caracteres"></label>
-<label class="auth-field">Código de invitación<input id="regInvite" type="password" autocomplete="off" required minlength="24" placeholder="Código privado de invitación"></label>
+<p class="auth-small">No necesitas un código adicional. El sistema comprobará que el usuario asignado tenga una invitación disponible. Tu correo quedará asociado a esa cuenta y será el que uses para iniciar sesión y recuperar la contraseña.</p>
 <button class="auth-submit" type="submit">Crear mi cuenta</button>
 </form>
 <form id="resetForm" hidden>
@@ -52,7 +52,7 @@
 </form>
 <p id="authMessage" class="auth-message" role="status" aria-live="polite"></p>
 <button id="forgotPassword" class="auth-link" type="button">Olvidé mi contraseña</button>
-<p class="auth-small">El registro requiere una invitación válida. Tu contraseña no se comparte con la otra persona. Si Supabase solicita confirmar el correo, revisa tu bandeja de entrada.</p>
+<p class="auth-small">El registro solo está habilitado para los usuarios autorizados. Tu contraseña es personal. Si se solicita confirmar el correo, revisa tu bandeja de entrada antes de iniciar sesión.</p>
 </section>
 </main>
 <script type="module" src="auth.js"></script>
