@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<style>.actividad-dia{display:block;width:100%;margin:16px 0 4px;padding:15px 17px;border:1px solid rgba(224,203,255,.38);border-radius:16px;background:linear-gradient(120deg,rgba(116,74,160,.3),rgba(35,25,55,.8));color:#fff;text-align:left;cursor:pointer}.actividad-dia strong{display:block;color:#f4ddff;margin-bottom:5px}.actividad-dia span{display:block;color:#e1d3ed;font-size:.9rem;line-height:1.45}.actividad-dia:hover{border-color:#e6c3ff;transform:translateY(-1px)}</style></head>
+<style>.actividad-dia{display:block;width:100%;margin:16px 0 4px;padding:15px 17px;border:1px solid rgba(224,203,255,.38);border-radius:16px;background:linear-gradient(120deg,rgba(116,74,160,.3),rgba(35,25,55,.8));color:#fff;text-align:left;cursor:pointer}.actividad-dia strong{display:block;color:#f4ddff;margin-bottom:5px}.actividad-dia span{display:block;color:#e1d3ed;font-size:.9rem;line-height:1.45}.actividad-dia:hover{border-color:#e6c3ff;transform:translateY(-1px)} .guide-secondary{border:1px solid #e0cbff55;border-radius:999px;padding:11px 16px;background:transparent;color:#e8d5ff;font-weight:600;cursor:pointer}.guide-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding-top:12px}</style></head>
 <body class="calendario-page">
 <div class="sky" aria-hidden="true"><div class="glow glow--1"></div><div class="glow glow--2"></div><div class="glow glow--3"></div><div id="stars" class="stars"></div></div>
 <main class="calendario-scene">
@@ -27,7 +27,7 @@
       <div class="calendario-acciones"><a class="btn-instalar" id="activityAdminLink" href="administrar-actividades.html" hidden>Administrar actividades ↗</a>
         <a class="btn-lienzo" href="studio/index.html"><span aria-hidden="true">✧</span> Abrir Lienzo <span aria-hidden="true">↗</span></a>
         <a class="btn-instalar" href="cuenta.html" style="text-decoration:none">Mi cuenta ↗</a>
-        <button type="button" class="btn-instalar" id="installHelpBtn"><span aria-hidden="true">▣</span> Instalar en mi teléfono</button>
+        <button type="button" class="btn-instalar" id="guideReopen" aria-haspopup="dialog"><span aria-hidden="true">✦</span> Guía de uso</button>\n        <button type="button" class="btn-instalar" id="installHelpBtn"><span aria-hidden="true">▣</span> Instalar en mi teléfono</button>
       </div>
     </div>
   </header>
@@ -77,6 +77,66 @@
   </footer>
 </main>
 <div id="modalOverlay" class="modal-overlay" aria-hidden="true"><div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><span class="paso-decoracion" id="pasoDecoracion" aria-hidden="true"></span><button type="button" class="modal-close" id="modalClose" aria-label="Cerrar">✕</button><div class="modal-steps" id="modalSteps"></div><span class="modal-icon" id="modalIcon"></span><p class="modal-chip" id="modalChip"></p><h2 class="modal-title" id="modalTitle"></h2><div id="pasoContenido"></div><div class="modal-actions"><button type="button" class="btn btn--ghost" id="btnAnterior">← Anterior</button><button type="button" class="btn" id="btnSiguiente">Siguiente →</button></div></div></div>
+  <div id="welcomeGuide" class="guide-overlay" hidden aria-hidden="true">
+    <section class="guide-card" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <button type="button" class="guide-close" id="guideClose" aria-label="Cerrar">×</button>
+      <p class="guide-kicker">ANTES DE COMENZAR</p>
+      <h2 id="guideTitle">Te doy la bienvenida</h2>
+      <p class="guide-intro">Este espacio reúne el calendario de 400 días y una biblioteca compartida. Aquí tienes una guía rápida para entrar y aprovecharlo.</p>
+      <div class="guide-section">
+        <h3>1. Tu cuenta</h3>
+        <ol>
+          <li>Entra en <b>Acceder a mi cuenta</b> y elige <b>Crear cuenta</b>.</li>
+          <li>Escribe el nombre de usuario que te fue asignado, tu propio correo y una contraseña personal de al menos 8 caracteres.</li>
+          <li>Escribe tu propio correo y crea una contraseña personal. El sistema reconocerá el usuario asignado; no necesitas un código adicional.</li>
+          <li>Si olvidas la contraseña, usa <b>Olvidé mi contraseña</b> desde la pantalla de acceso.</li>
+        </ol>
+        <a class="guide-link" href="cuenta.html">Ir al acceso y registro ↗</a>
+      </div>
+      <div class="guide-section">
+        <h3>2. El calendario</h3>
+        <p>Abre <b>Abrir calendario</b> para recorrer los 400 días. Cada día reúne sus mensajes y contenido; también puedes descubrir los juegos que estén disponibles.</p>
+      </div>
+      <div class="guide-section">
+        <h3>3. La biblioteca compartida</h3>
+        <p>Entra en <b>Nuestra biblioteca</b> para consultar los libros. Para añadir uno, prepara el título, autor, descripción, el archivo PDF y, si quieres, una imagen de portada; después pulsa <b>Añadir a esta biblioteca</b>. Los libros se guardan en el espacio compartido cuando la cuenta tiene acceso y la sincronización termina correctamente.</p>
+        <p class="guide-note">La ficha de lectura, las notas y las marcas pueden tener un alcance distinto al del catálogo. No des por hecho que tus apuntes personales aparecen en la otra cuenta.</p>
+        <a class="guide-link" href="biblioteca/index.html">Abrir nuestra biblioteca ↗</a>
+      </div>
+      <div class="guide-section">
+        <h3>4. Qué está disponible</h3>
+        <ul>
+          <li>Puedes usar el calendario, consultar sus contenidos y jugar las actividades que ya estén publicadas.</li>
+          <li>Puedes consultar y añadir libros en la biblioteca compartida.</li>
+          <li>La administración de actividades y la configuración general quedan reservadas a la cuenta administradora.</li>
+          <li>Las nuevas actividades y eventos están pausados por ahora.</li>
+          <li>El chat está en fase de prueba; algunas funciones pueden no estar terminadas. No lo uses como único medio para guardar información importante.</li>
+        </ul>
+      </div>
+      <p class="guide-foot">Puedes volver a consultar esta guía desde el botón «Guía de uso» junto a la opción de instalación.</p>
+      <div class="guide-actions"><button type="button" class="guide-secondary" id="guideNever">No volver a mostrar</button><button type="button" class="guide-primary" id="guideStart">Entendido, entrar</button></div>
+    </section>
+  </div>
+  <style>
+    .guide-overlay{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:14px;background:#080510eF;backdrop-filter:blur(8px)}
+    .guide-overlay[hidden]{display:none}
+    .guide-card{position:relative;width:min(680px,100%);max-height:min(90dvh,900px);overflow:auto;padding:clamp(22px,4vw,34px);border:1px solid #dfc6ff44;border-radius:24px;background:linear-gradient(145deg,#25183df7,#100a1dfb);color:#f8efff;box-shadow:0 24px 90px #000b}
+    .guide-close{position:absolute;right:14px;top:12px;border:0;background:transparent;color:#d9c7ee;font-size:28px;cursor:pointer}
+    .guide-kicker{color:#e5cba0;font-size:10px;letter-spacing:.2em;font-weight:700}
+    .guide-card h2{font:600 clamp(28px,6vw,40px) 'Playfair Display',Georgia,serif;margin:7px 36px 8px 0}
+    .guide-intro,.guide-section p,.guide-section li{color:#d3c5e2;line-height:1.6;font-size:13px}
+    .guide-section{border-top:1px solid #ffffff1c;padding:14px 0 4px}
+    .guide-section h3{font:600 18px 'Playfair Display',Georgia,serif;margin:0 0 7px;color:#f6eaff}
+    .guide-section ol,.guide-section ul{padding-left:20px;margin:8px 0}
+    .guide-section li{padding:2px 0}
+    .guide-link{display:inline-block;margin:5px 0 8px;color:#e8d5ff;text-decoration:underline;text-underline-offset:3px;font-size:13px}
+    .guide-note,.guide-foot{font-size:11px!important;color:#bcaaca!important}
+    .guide-actions{display:flex;justify-content:flex-end;padding-top:12px}
+    .guide-primary{border:0;border-radius:999px;padding:12px 22px;background:linear-gradient(120deg,#d7baff,#a979e7);color:#211333;font-weight:700;cursor:pointer}
+    .guide-reopen{position:relative;z-index:2;margin-top:1rem;border:1px solid #e0cbff44;border-radius:999px;padding:10px 16px;background:#1f1435aa;color:#eadbff;cursor:pointer}
+    @media(max-width:560px){.guide-overlay{padding:7px}.guide-card{max-height:94dvh;border-radius:18px;padding:21px 18px}.guide-intro,.guide-section p,.guide-section li{font-size:12px}}
+  </style>
+
 <div id="installOverlay" class="install-overlay" aria-hidden="true">
   <section class="install-card" role="dialog" aria-modal="true" aria-labelledby="installTitle">
     <button type="button" class="install-close" id="installClose" aria-label="Cerrar">✕</button>
@@ -98,7 +158,7 @@
     <div class="install-actions"><button type="button" class="btn btn--ghost" id="installLater">Ahora no</button><button type="button" class="btn" id="installDone">¡Entendido!</button></div>
   </section>
 </div>
-<script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script src="comun.js"></script><script src="instalacion.js"></script><script src="palabras-del-dia.js"></script>
+<script src="guia-uso.js"></script><script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-calendario.js"></script><script src="dias-extra-366-400.js"></script><script src="comun.js"></script><script src="instalacion.js"></script><script src="palabras-del-dia.js"></script>
 <script src="script-calendario.js"></script>
 
 </body></html>
