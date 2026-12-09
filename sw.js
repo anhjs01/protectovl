@@ -1,4 +1,4 @@
-const CACHE_NAME = "para-ti-pwa-v98";
+const CACHE_NAME = "para-ti-pwa-v99";
 const base = self.registration.scope;
 const asset = path => new URL(path, base).href;
 
@@ -10,6 +10,7 @@ const CORE = [
   asset("index.html"),
   asset("cuenta.html"),
   asset("auth.js"),
+  asset("guia-uso.js"),
   asset("calendario.html"),
   asset("script-calendario.js"),
   asset("contenido-calendario.js"),
