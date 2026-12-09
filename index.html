@@ -46,7 +46,7 @@
         <ol>
           <li>Entra en <b>Acceder a mi cuenta</b> y elige <b>Crear cuenta</b>.</li>
           <li>Escribe el nombre de usuario que te fue asignado, tu propio correo y una contraseña personal de al menos 8 caracteres.</li>
-          <li>Introduce el código de invitación correspondiente. Si te pide confirmar el correo, abre el mensaje que recibirás y después vuelve a iniciar sesión.</li>
+          <li>Escribe tu propio correo y crea una contraseña personal. El sistema reconocerá el usuario asignado; no necesitas un código adicional.</li>
           <li>Si olvidas la contraseña, usa <b>Olvidé mi contraseña</b> desde la pantalla de acceso.</li>
         </ol>
         <a class="guide-link" href="cuenta.html">Ir al acceso y registro ↗</a>
@@ -71,8 +71,8 @@
           <li>El chat está en fase de prueba; algunas funciones pueden no estar terminadas. No lo uses como único medio para guardar información importante.</li>
         </ul>
       </div>
-      <p class="guide-foot">Puedes volver a consultar esta guía desde el botón «Guía de uso» de esta pantalla.</p>
-      <div class="guide-actions"><button type="button" class="guide-primary" id="guideStart">Entendido, entrar</button></div>
+      <p class="guide-foot">Puedes volver a consultar esta guía desde el botón «Guía de uso» junto a la opción de instalación.</p>
+      <div class="guide-actions"><button type="button" class="guide-secondary" id="guideNever">No volver a mostrar</button><button type="button" class="guide-primary" id="guideStart">Entendido, entrar</button></div>
     </section>
   </div>
   <style>
@@ -89,26 +89,13 @@
     .guide-section li{padding:2px 0}
     .guide-link{display:inline-block;margin:5px 0 8px;color:#e8d5ff;text-decoration:underline;text-underline-offset:3px;font-size:13px}
     .guide-note,.guide-foot{font-size:11px!important;color:#bcaaca!important}
-    .guide-actions{display:flex;justify-content:flex-end;padding-top:12px}
-    .guide-primary{border:0;border-radius:999px;padding:12px 22px;background:linear-gradient(120deg,#d7baff,#a979e7);color:#211333;font-weight:700;cursor:pointer}
+    .guide-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding-top:12px}
+    .guide-secondary{border:1px solid #e0cbff55;border-radius:999px;padding:11px 16px;background:transparent;color:#e8d5ff;font-weight:600;cursor:pointer}\n    .guide-primary{border:0;border-radius:999px;padding:12px 22px;background:linear-gradient(120deg,#d7baff,#a979e7);color:#211333;font-weight:700;cursor:pointer}
     .guide-reopen{position:relative;z-index:2;margin-top:1rem;border:1px solid #e0cbff44;border-radius:999px;padding:10px 16px;background:#1f1435aa;color:#eadbff;cursor:pointer}
     @media(max-width:560px){.guide-overlay{padding:7px}.guide-card{max-height:94dvh;border-radius:18px;padding:21px 18px}.guide-intro,.guide-section p,.guide-section li{font-size:12px}}
   </style>
 
-  <script>
-    (() => {
-      const guide = document.getElementById('welcomeGuide');
-      const close = () => { guide.hidden = true; guide.setAttribute('aria-hidden','true'); };
-      const open = () => { guide.hidden = false; guide.setAttribute('aria-hidden','false'); };
-      document.getElementById('guideClose').addEventListener('click', close);
-      document.getElementById('guideStart').addEventListener('click', close);
-      document.getElementById('guideReopen').addEventListener('click', open);
-      if (!sessionStorage.getItem('vl_welcome_guide_seen')) {
-        open();
-        sessionStorage.setItem('vl_welcome_guide_seen','1');
-      }
-    })();
-  </script>
+  <script src="guia-uso.js"></script>
   <script src="catalogo-canciones.js"></script><script src="reproductor.js"></script><script src="contenido-portada.js"></script><script src="comun.js"></script><script src="script-portada.js"></script>
 
 </body></html>
