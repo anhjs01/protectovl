@@ -572,7 +572,7 @@
      ----------------------------------------------------------------- */
   document.getElementById("reiniciarLink").addEventListener("click", () => {
     const confirmado = window.confirm(
-      "¿Quieres volver al Día 1? Se borrará únicamente el avance de este navegador; el contenido de los 400 días no se elimina."
+      "¿Quieres volver al Día 1? Se borrará únicamente el avance de este navegador; el contenido de los 600 días no se elimina."
     );
     if (!confirmado) return;
     if (!guardarProgreso({ completados: [] }, true)) {
@@ -599,9 +599,13 @@
   /* -----------------------------------------------------------------
      6) INICIO
      ----------------------------------------------------------------- */
-  iniciarSincronizacionCloud().finally(() => {
-    inicioCalendarioListo = true;
-    renderGrid();
-  });
+  // Primero dibujamos los 600 días con el progreso local: la cuadrícula
+  // no debe esperar a que Supabase cargue o responda.
+  inicioCalendarioListo = true;
+  renderGrid();
+
+  // La sincronización se ejecuta en segundo plano y solo actualiza la
+  // cuadrícula si encuentra cambios en el progreso compartido.
+  iniciarSincronizacionCloud();
   cargarActividadesPersonalizadas();
 })();
