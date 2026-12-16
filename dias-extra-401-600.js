@@ -70,7 +70,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que La canción de Aquiles nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. La canción de Aquiles puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 405,
@@ -106,7 +106,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Circe; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Circe puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 407,
@@ -124,7 +124,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar La casa en el mar más azul, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. La casa en el mar más azul puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 408,
@@ -142,7 +142,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar La dependienta a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. La dependienta puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 409,
@@ -160,7 +160,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como El cuento de la criada."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. El cuento de la criada puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 410,
@@ -178,7 +178,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si El nombre del viento nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. El nombre del viento puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 411,
@@ -196,7 +196,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser La sombra del viento; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. La sombra del viento puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 412,
@@ -214,7 +214,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Mujercitas, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Mujercitas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 413,
@@ -232,7 +232,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que El océano al final del camino nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. El océano al final del camino puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 414,
@@ -268,7 +268,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que La ridícula idea de no volver a verte nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. La ridícula idea de no volver a verte puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 416,
@@ -286,7 +286,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por El murmullo de las abejas y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. El murmullo de las abejas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 417,
@@ -304,7 +304,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a La elegancia del erizo."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. La elegancia del erizo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 418,
@@ -322,7 +322,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso El infinito en un junco está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. El infinito en un junco puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 419,
@@ -340,7 +340,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con La vida invisible de Addie LaRue; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. La vida invisible de Addie LaRue puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 420,
@@ -358,7 +358,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Persépolis nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Persépolis puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 421,
@@ -430,7 +430,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que Our Beloved Summer nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. Our Beloved Summer puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 425,
@@ -466,7 +466,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Lovely Runner; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Lovely Runner puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 427,
@@ -484,7 +484,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar Weightlifting Fairy Kim Bok-joo, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. Weightlifting Fairy Kim Bok-joo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 428,
@@ -502,7 +502,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar When Life Gives You Tangerines a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. When Life Gives You Tangerines puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 429,
@@ -520,7 +520,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Because This Is My First Life."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Because This Is My First Life puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 430,
@@ -538,7 +538,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si A Time Called You nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. A Time Called You puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 431,
@@ -556,7 +556,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser Run On; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. Run On puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 432,
@@ -574,7 +574,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Tune in for Love, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Tune in for Love puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 433,
@@ -592,7 +592,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que 20th Century Girl nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. 20th Century Girl puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 434,
@@ -628,7 +628,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que The Classic nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. The Classic puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 436,
@@ -646,7 +646,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Little Forest y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Little Forest puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 437,
@@ -664,7 +664,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Past Lives."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Past Lives puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 438,
@@ -682,7 +682,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Flipped está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Flipped puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 439,
@@ -700,7 +700,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con The Half of It; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. The Half of It puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 440,
@@ -718,7 +718,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Palm Springs nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Palm Springs puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 441,
@@ -790,7 +790,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que The Witch nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. The Witch puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 445,
@@ -826,7 +826,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con The Babadook; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. The Babadook puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 447,
@@ -844,7 +844,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar The Others, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. The Others puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 448,
@@ -862,7 +862,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar Train to Busan a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. Train to Busan puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 449,
@@ -880,7 +880,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como The Wailing."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. The Wailing puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 450,
@@ -898,7 +898,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si The Invisible Man nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. The Invisible Man puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 451,
@@ -916,7 +916,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser The Black Phone; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. The Black Phone puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 452,
@@ -934,7 +934,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a It Follows, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. It Follows puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 453,
@@ -952,7 +952,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que A Tale of Two Sisters nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. A Tale of Two Sisters puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 454,
@@ -988,7 +988,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que The Night House nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. The Night House puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 456,
@@ -1006,7 +1006,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por The Farewell y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. The Farewell puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 457,
@@ -1024,7 +1024,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Aftersun."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Aftersun puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 458,
@@ -1042,7 +1042,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso The Father está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. The Father puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 459,
@@ -1060,7 +1060,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con Room; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. Room puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 460,
@@ -1078,7 +1078,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Manchester by the Sea nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Manchester by the Sea puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 461,
@@ -1150,7 +1150,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que The Truman Show nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. The Truman Show puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 465,
@@ -1186,7 +1186,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Ex Machina; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Ex Machina puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 467,
@@ -1204,7 +1204,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar The Grand Budapest Hotel, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. The Grand Budapest Hotel puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 468,
@@ -1222,7 +1222,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar The Nice Guys a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. The Nice Guys puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 469,
@@ -1240,7 +1240,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Jojo Rabbit."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Jojo Rabbit puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 470,
@@ -1258,7 +1258,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si The Holdovers nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. The Holdovers puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 471,
@@ -1276,7 +1276,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser The Secret Life of Walter Mitty; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. The Secret Life of Walter Mitty puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 472,
@@ -1294,7 +1294,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Knives Out, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Knives Out puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 473,
@@ -1312,7 +1312,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que The Queen's Gambit nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. The Queen's Gambit puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 474,
@@ -1348,7 +1348,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que Dark nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. Dark puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 476,
@@ -1366,7 +1366,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Fleabag y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Fleabag puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 477,
@@ -1384,7 +1384,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a The Bear."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. The Bear puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 478,
@@ -1402,7 +1402,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Anne with an E está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Anne with an E puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 479,
@@ -1420,7 +1420,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con The Good Place; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. The Good Place puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 480,
@@ -1438,7 +1438,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Black Mirror nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Black Mirror puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 481,
@@ -1510,7 +1510,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que Arcane nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. Arcane puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 485,
@@ -1546,7 +1546,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Violet Evergarden; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Violet Evergarden puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 487,
@@ -1564,7 +1564,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar A Silent Voice, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. A Silent Voice puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 488,
@@ -1582,7 +1582,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar Wolf Children a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. Wolf Children puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 489,
@@ -1600,7 +1600,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Frieren: Beyond Journey's End."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Frieren: Beyond Journey's End puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 490,
@@ -1618,7 +1618,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si The Garden of Words nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. The Garden of Words puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 491,
@@ -1636,7 +1636,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser My Octopus Teacher; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. My Octopus Teacher puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 492,
@@ -1654,7 +1654,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a 13th, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. 13th puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 493,
@@ -1672,7 +1672,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que Free Solo nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. Free Solo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 494,
@@ -1708,7 +1708,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que Abstract: The Art of Design nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. Abstract: The Art of Design puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 496,
@@ -1726,7 +1726,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Nuestro pequeño club de lectura y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Nuestro pequeño club de lectura puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 497,
@@ -1744,7 +1744,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un personaje que nos cae mal."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Un personaje que nos cae mal puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 498,
@@ -1762,7 +1762,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso El final alternativo está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. El final alternativo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 499,
@@ -1780,7 +1780,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con El soundtrack de una escena; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. El soundtrack de una escena puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 500,
@@ -1798,7 +1798,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Cine en blanco y negro nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Cine en blanco y negro puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 501,
@@ -1870,7 +1870,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que Poesía de otra época nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. Poesía de otra época puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 505,
@@ -1906,7 +1906,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Un cuento de terror; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Un cuento de terror puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 507,
@@ -1924,7 +1924,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar La ciencia detrás del miedo, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. La ciencia detrás del miedo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 508,
@@ -1942,7 +1942,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar La casa encantada imaginaria a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. La casa encantada imaginaria puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 509,
@@ -1960,7 +1960,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Un thriller sin spoilers."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Un thriller sin spoilers puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 510,
@@ -1978,7 +1978,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si El monstruo que no vemos nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. El monstruo que no vemos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 511,
@@ -1996,7 +1996,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser Comedia para un mal día; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. Comedia para un mal día puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 512,
@@ -2014,7 +2014,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Un musical inesperado, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Un musical inesperado puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 513,
@@ -2032,7 +2032,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que Cine de viajes nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. Cine de viajes puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 514,
@@ -2068,7 +2068,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que El arte de la animación nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. El arte de la animación puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 516,
@@ -2086,7 +2086,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Un videojuego narrativo y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Un videojuego narrativo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 517,
@@ -2104,7 +2104,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un juego cooperativo."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Un juego cooperativo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 518,
@@ -2122,7 +2122,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Ajedrez para principiantes está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Ajedrez para principiantes puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 519,
@@ -2140,7 +2140,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con Rompecabezas de mil piezas; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. Rompecabezas de mil piezas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 520,
@@ -2158,7 +2158,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que La exposición virtual nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. La exposición virtual puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 521,
@@ -2230,7 +2230,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que Dibujo a cuatro manos nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. Dibujo a cuatro manos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 525,
@@ -2266,7 +2266,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Collage de una emoción; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Collage de una emoción puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 527,
@@ -2284,7 +2284,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar Cerámica imaginaria, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. Cerámica imaginaria puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 528,
@@ -2302,7 +2302,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar Origami modular a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. Origami modular puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 529,
@@ -2320,7 +2320,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Un jardín en miniatura."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Un jardín en miniatura puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 530,
@@ -2338,7 +2338,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si Herbario de hojas caídas nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. Herbario de hojas caídas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 531,
@@ -2356,7 +2356,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser El cielo de invierno; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. El cielo de invierno puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 532,
@@ -2374,7 +2374,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Una noche de planetas, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Una noche de planetas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 533,
@@ -2392,7 +2392,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que La vida de las abejas nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. La vida de las abejas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 534,
@@ -2428,7 +2428,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que El bosque después de la lluvia nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. El bosque después de la lluvia puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 536,
@@ -2446,7 +2446,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Cocina de otro país y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Cocina de otro país puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 537,
@@ -2464,7 +2464,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Pan hecho en casa."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Pan hecho en casa puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 538,
@@ -2482,7 +2482,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Pasta de domingo está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Pasta de domingo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 539,
@@ -2500,7 +2500,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con Desayuno de otro continente; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. Desayuno de otro continente puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 540,
@@ -2518,7 +2518,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Cata de chocolate nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Cata de chocolate puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 541,
@@ -2590,7 +2590,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que Un mercado de colores nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. Un mercado de colores puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 545,
@@ -2626,7 +2626,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con La ciudad en una postal; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. La ciudad en una postal puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 547,
@@ -2644,7 +2644,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar Un barrio desconocido, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. Un barrio desconocido puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 548,
@@ -2662,7 +2662,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar Un viaje en tren imaginario a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. Un viaje en tren imaginario puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 549,
@@ -2680,7 +2680,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Una isla en el mapa."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Una isla en el mapa puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 550,
@@ -2698,7 +2698,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si Una ciudad de noche nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. Una ciudad de noche puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 551,
@@ -2716,7 +2716,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser Un idioma nuevo; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. Un idioma nuevo puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 552,
@@ -2734,7 +2734,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Palabras intraducibles, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Palabras intraducibles puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 553,
@@ -2752,7 +2752,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que La historia de un invento nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. La historia de un invento puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 554,
@@ -2788,7 +2788,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que Un experimento seguro nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. Un experimento seguro puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 556,
@@ -2806,7 +2806,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por La memoria y los recuerdos y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. La memoria y los recuerdos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 557,
@@ -2824,7 +2824,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a La música de una década."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. La música de una década puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 558,
@@ -2842,7 +2842,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Jazz para escuchar con calma está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Jazz para escuchar con calma puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 559,
@@ -2860,7 +2860,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con Un concierto desde casa; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. Un concierto desde casa puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 560,
@@ -2878,7 +2878,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que Percusión con objetos cotidianos nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. Percusión con objetos cotidianos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 561,
@@ -2950,7 +2950,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que El museo de objetos cotidianos nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. El museo de objetos cotidianos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 565,
@@ -2986,7 +2986,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Una conversación sin consejos; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Una conversación sin consejos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 567,
@@ -3004,7 +3004,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar El mapa de nuestras fortalezas, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. El mapa de nuestras fortalezas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 568,
@@ -3022,7 +3022,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar La pregunta que cambia a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. La pregunta que cambia puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 569,
@@ -3040,7 +3040,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Un límite que cuida."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Un límite que cuida puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 570,
@@ -3058,7 +3058,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si El descanso sin culpa nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. El descanso sin culpa puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 571,
@@ -3076,7 +3076,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser Una rutina que sí funciona; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. Una rutina que sí funciona puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 572,
@@ -3094,7 +3094,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a La lista de cosas pendientes, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. La lista de cosas pendientes puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 573,
@@ -3112,7 +3112,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que Una cita con presupuesto cero nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. Una cita con presupuesto cero puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 574,
@@ -3148,7 +3148,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que Un álbum de sonidos nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. Un álbum de sonidos puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 576,
@@ -3166,7 +3166,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por La foto desde otra perspectiva y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. La foto desde otra perspectiva puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 577,
@@ -3184,7 +3184,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un autorretrato sin rostro."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. Un autorretrato sin rostro puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 578,
@@ -3202,7 +3202,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso Un día de museo personal está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. Un día de museo personal puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 579,
@@ -3220,7 +3220,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con Una lista para días grises; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. Una lista para días grises puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 580,
@@ -3238,7 +3238,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que La comedia del error nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. La comedia del error puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 581,
@@ -3310,7 +3310,7 @@ const DIAS_EXTRA_401_600 = [
       "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
       "Dejemos que La película que nos representa nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito. La película que nos representa puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 585,
@@ -3346,7 +3346,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
       "No quiero decidir por ti qué sentirás con Una miniserie para un fin de semana; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa. Una miniserie para un fin de semana puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 587,
@@ -3364,7 +3364,7 @@ const DIAS_EXTRA_401_600 = [
       "A veces cambiar de género también cambia la forma en que miramos el mundo.",
       "Hoy nos damos permiso de probar El misterio de una fotografía antigua, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses. El misterio de una fotografía antigua puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 588,
@@ -3382,7 +3382,7 @@ const DIAS_EXTRA_401_600 = [
       "No todo tiene que convertirse en un plan perfecto para tener valor.",
       "Podemos disfrutar La historia de un lugar a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad. La historia de un lugar puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 589,
@@ -3400,7 +3400,7 @@ const DIAS_EXTRA_401_600 = [
       "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
       "A veces empiezan con un simple «mira esto» y una recomendación como Un árbol con nombre."
     ],
-    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso. Un árbol con nombre puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 590,
@@ -3418,7 +3418,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay mundos imaginarios que terminan explicando algo muy real.",
       "Si La ciencia de los sueños nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo. La ciencia de los sueños puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 591,
@@ -3436,7 +3436,7 @@ const DIAS_EXTRA_401_600 = [
       "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
       "Hoy el destino puede ser El color que domina el día; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto. El color que domina el día puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 592,
@@ -3454,7 +3454,7 @@ const DIAS_EXTRA_401_600 = [
       "Cada persona encuentra un detalle distinto en la misma historia.",
       "Me gustaría conocer el tuyo cuando te acerques a Una prenda con historia, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día. Una prenda con historia puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 593,
@@ -3472,7 +3472,7 @@ const DIAS_EXTRA_401_600 = [
       "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
       "Que Un objeto reparado nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más. Un objeto reparado puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 594,
@@ -3508,7 +3508,7 @@ const DIAS_EXTRA_401_600 = [
       "La imaginación también necesita espacio para jugar.",
       "Dejemos que La crítica de cinco estrellas nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo. La crítica de cinco estrellas puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 596,
@@ -3526,7 +3526,7 @@ const DIAS_EXTRA_401_600 = [
       "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
       "Podemos empezar por Una historia que nos sorprendió y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez. Una historia que nos sorprendió puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 597,
@@ -3544,7 +3544,7 @@ const DIAS_EXTRA_401_600 = [
       "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
       "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a El personaje secundario."
     ],
-    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo. El personaje secundario puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 598,
@@ -3562,7 +3562,7 @@ const DIAS_EXTRA_401_600 = [
       "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
       "Por eso El libro que se convirtió en película está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás. El libro que se convirtió en película puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 599,
@@ -3580,7 +3580,7 @@ const DIAS_EXTRA_401_600 = [
       "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
       "Hoy añadimos un camino nuevo con El terror de lo cotidiano; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz. El terror de lo cotidiano puede esperar a otro momento; lo importante ahora es que descanses."
   },
   {
     "dia": 600,
@@ -3598,7 +3598,7 @@ const DIAS_EXTRA_401_600 = [
       "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
       "Que El romance sin clichés nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros. El romance sin clichés puede esperar a otro momento; lo importante ahora es que descanses."
   }
 ];
 if (typeof CALENDARIO === "undefined" || !Array.isArray(CALENDARIO)) throw new Error("No existe CALENDARIO; no se puede anexar la expansión 401–600.");
