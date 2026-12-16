@@ -11,12 +11,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La biblioteca de medianoche. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: La biblioteca de medianoche. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La biblioteca de medianoche. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama La biblioteca de medianoche."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La biblioteca de medianoche te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en La biblioteca de medianoche, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 402,
@@ -29,12 +29,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Antes de que se enfríe el café. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Antes de que se enfríe el café. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Antes de que se enfríe el café sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Antes de que se enfríe el café."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Antes de que se enfríe el café, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Antes de que se enfríe el café te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 403,
@@ -47,12 +47,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Pachinko. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Pachinko. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Pachinko termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Pachinko puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Pachinko puede seguir esperándonos mañana."
   },
   {
     "dia": 404,
@@ -65,12 +65,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca La canción de Aquiles. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: La canción de Aquiles es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La canción de Aquiles, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que La canción de Aquiles nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 405,
@@ -83,12 +83,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Los siete maridos de Evelyn Hugo. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Los siete maridos de Evelyn Hugo.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Los siete maridos de Evelyn Hugo. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Los siete maridos de Evelyn Hugo nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Los siete maridos de Evelyn Hugo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Los siete maridos de Evelyn Hugo, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 406,
@@ -101,12 +101,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Circe. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Circe y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Circe sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Circe; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Circe, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 407,
@@ -119,12 +119,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La casa en el mar más azul. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a La casa en el mar más azul. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar La casa en el mar más azul, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La casa en el mar más azul puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 408,
@@ -137,12 +137,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La dependienta. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo La dependienta.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La dependienta, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar La dependienta a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 409,
@@ -155,12 +155,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca El cuento de la criada. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para El cuento de la criada.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: El cuento de la criada. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como El cuento de la criada."
     ],
-    "buenasNoches": "Buenas noches. Ojalá El cuento de la criada te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 410,
@@ -173,12 +173,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El nombre del viento. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: El nombre del viento.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El nombre del viento sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si El nombre del viento nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El nombre del viento, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 411,
@@ -191,12 +191,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La sombra del viento. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con La sombra del viento.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser La sombra del viento; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La sombra del viento puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 412,
@@ -209,12 +209,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Mujercitas. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Mujercitas. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Mujercitas, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Mujercitas, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 413,
@@ -227,12 +227,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de El océano al final del camino. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo El océano al final del camino para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: El océano al final del camino. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que El océano al final del camino nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá El océano al final del camino te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 414,
@@ -245,12 +245,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Una educación. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Una educación. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Una educación sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Una educación sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Una educación, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Una educación termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 415,
@@ -263,12 +263,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La ridícula idea de no volver a verte. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: La ridícula idea de no volver a verte. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que La ridícula idea de no volver a verte nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La ridícula idea de no volver a verte puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 416,
@@ -281,12 +281,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: El murmullo de las abejas. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con El murmullo de las abejas. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para El murmullo de las abejas, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por El murmullo de las abejas y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 417,
@@ -299,12 +299,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La elegancia del erizo. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto La elegancia del erizo.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La elegancia del erizo. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a La elegancia del erizo."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La elegancia del erizo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 418,
@@ -317,12 +317,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de El infinito en un junco. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es El infinito en un junco.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El infinito en un junco sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso El infinito en un junco está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El infinito en un junco, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 419,
@@ -335,12 +335,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca La vida invisible de Addie LaRue. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que La vida invisible de Addie LaRue merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con La vida invisible de Addie LaRue; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La vida invisible de Addie LaRue puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 420,
@@ -353,12 +353,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Persépolis. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Persépolis; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Persépolis, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Persépolis nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 421,
@@ -371,12 +371,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Twenty-Five Twenty-One. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: Twenty-Five Twenty-One. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Twenty-Five Twenty-One. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama Twenty-Five Twenty-One."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Twenty-Five Twenty-One te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en Twenty-Five Twenty-One, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 422,
@@ -389,12 +389,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Veinticinco, veintiuno: el eco. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Veinticinco, veintiuno: el eco. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Veinticinco, veintiuno: el eco sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Veinticinco, veintiuno: el eco."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Veinticinco, veintiuno: el eco, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Veinticinco, veintiuno: el eco te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 423,
@@ -407,12 +407,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Reply 1988. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Reply 1988. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Reply 1988 termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Reply 1988 puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Reply 1988 puede seguir esperándonos mañana."
   },
   {
     "dia": 424,
@@ -425,12 +425,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Our Beloved Summer. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: Our Beloved Summer es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Our Beloved Summer, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que Our Beloved Summer nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 425,
@@ -443,12 +443,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Hometown Cha-Cha-Cha. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Hometown Cha-Cha-Cha.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Hometown Cha-Cha-Cha. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Hometown Cha-Cha-Cha nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Hometown Cha-Cha-Cha te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Hometown Cha-Cha-Cha, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 426,
@@ -461,12 +461,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Lovely Runner. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Lovely Runner y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Lovely Runner sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Lovely Runner; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Lovely Runner, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 427,
@@ -479,12 +479,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Weightlifting Fairy Kim Bok-joo. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a Weightlifting Fairy Kim Bok-joo. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar Weightlifting Fairy Kim Bok-joo, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Weightlifting Fairy Kim Bok-joo puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 428,
@@ -497,12 +497,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de When Life Gives You Tangerines. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo When Life Gives You Tangerines.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para When Life Gives You Tangerines, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar When Life Gives You Tangerines a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 429,
@@ -515,12 +515,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Because This Is My First Life. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Because This Is My First Life.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Because This Is My First Life. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Because This Is My First Life."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Because This Is My First Life te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 430,
@@ -533,12 +533,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: A Time Called You. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: A Time Called You.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que A Time Called You sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si A Time Called You nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó A Time Called You, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 431,
@@ -551,12 +551,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Run On. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con Run On.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser Run On; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Run On puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 432,
@@ -569,12 +569,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Tune in for Love. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Tune in for Love. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Tune in for Love, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Tune in for Love, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 433,
@@ -587,12 +587,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de 20th Century Girl. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo 20th Century Girl para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: 20th Century Girl. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que 20th Century Girl nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá 20th Century Girl te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 434,
@@ -605,12 +605,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca On Your Wedding Day. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: On Your Wedding Day. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que On Your Wedding Day sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá On Your Wedding Day sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó On Your Wedding Day, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si On Your Wedding Day termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 435,
@@ -623,12 +623,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: The Classic. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: The Classic. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que The Classic nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Classic puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 436,
@@ -641,12 +641,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Little Forest. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Little Forest. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Little Forest, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Little Forest y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 437,
@@ -659,12 +659,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Past Lives. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Past Lives.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Past Lives. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Past Lives."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Past Lives te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 438,
@@ -677,12 +677,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Flipped. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Flipped.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Flipped sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Flipped está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Flipped, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 439,
@@ -695,12 +695,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca The Half of It. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que The Half of It merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con The Half of It; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Half of It puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 440,
@@ -713,12 +713,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Palm Springs. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Palm Springs; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Palm Springs, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Palm Springs nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 441,
@@ -731,12 +731,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Big Sick. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: The Big Sick. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: The Big Sick. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama The Big Sick."
     ],
-    "buenasNoches": "Buenas noches. Ojalá The Big Sick te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en The Big Sick, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 442,
@@ -749,12 +749,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Hereditary. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Hereditary. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Hereditary sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Hereditary."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Hereditary, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Hereditary te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 443,
@@ -767,12 +767,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Get Out. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Get Out. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Get Out termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Get Out puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Get Out puede seguir esperándonos mañana."
   },
   {
     "dia": 444,
@@ -785,12 +785,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca The Witch. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: The Witch es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para The Witch, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que The Witch nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 445,
@@ -803,12 +803,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Talk to Me. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Talk to Me.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Talk to Me. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Talk to Me nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Talk to Me te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Talk to Me, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 446,
@@ -821,12 +821,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Babadook. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de The Babadook y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que The Babadook sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con The Babadook; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó The Babadook, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 447,
@@ -839,12 +839,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con The Others. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a The Others. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar The Others, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Others puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 448,
@@ -857,12 +857,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Train to Busan. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo Train to Busan.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Train to Busan, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar Train to Busan a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 449,
@@ -875,12 +875,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca The Wailing. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para The Wailing.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: The Wailing. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como The Wailing."
     ],
-    "buenasNoches": "Buenas noches. Ojalá The Wailing te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 450,
@@ -893,12 +893,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: The Invisible Man. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: The Invisible Man.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que The Invisible Man sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si The Invisible Man nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó The Invisible Man, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 451,
@@ -911,12 +911,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Black Phone. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con The Black Phone.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser The Black Phone; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Black Phone puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 452,
@@ -929,12 +929,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con It Follows. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: It Follows. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para It Follows, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a It Follows, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 453,
@@ -947,12 +947,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de A Tale of Two Sisters. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo A Tale of Two Sisters para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: A Tale of Two Sisters. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que A Tale of Two Sisters nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá A Tale of Two Sisters te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 454,
@@ -965,12 +965,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Gonjiam: Haunted Asylum. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Gonjiam: Haunted Asylum. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Gonjiam: Haunted Asylum sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Gonjiam: Haunted Asylum sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Gonjiam: Haunted Asylum, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Gonjiam: Haunted Asylum termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 455,
@@ -983,12 +983,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: The Night House. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: The Night House. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que The Night House nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Night House puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 456,
@@ -1001,12 +1001,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Farewell. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con The Farewell. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para The Farewell, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por The Farewell y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 457,
@@ -1019,12 +1019,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Aftersun. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Aftersun.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Aftersun. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Aftersun."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Aftersun te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 458,
@@ -1037,12 +1037,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de The Father. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es The Father.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que The Father sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso The Father está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó The Father, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 459,
@@ -1055,12 +1055,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Room. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que Room merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con Room; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Room puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 460,
@@ -1073,12 +1073,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Manchester by the Sea. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Manchester by the Sea; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Manchester by the Sea, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Manchester by the Sea nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 461,
@@ -1091,12 +1091,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Whale. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: The Whale. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: The Whale. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama The Whale."
     ],
-    "buenasNoches": "Buenas noches. Ojalá The Whale te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en The Whale, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 462,
@@ -1109,12 +1109,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Minari. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Minari. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Minari sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Minari."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Minari, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Minari te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 463,
@@ -1127,12 +1127,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de The Pursuit of Happyness. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a The Pursuit of Happyness. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá The Pursuit of Happyness termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Pursuit of Happyness puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. The Pursuit of Happyness puede seguir esperándonos mañana."
   },
   {
     "dia": 464,
@@ -1145,12 +1145,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca The Truman Show. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: The Truman Show es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para The Truman Show, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que The Truman Show nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 465,
@@ -1163,12 +1163,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Arrival. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Arrival.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Arrival. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Arrival nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Arrival te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Arrival, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 466,
@@ -1181,12 +1181,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Ex Machina. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Ex Machina y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Ex Machina sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Ex Machina; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Ex Machina, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 467,
@@ -1199,12 +1199,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con The Grand Budapest Hotel. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a The Grand Budapest Hotel. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar The Grand Budapest Hotel, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Grand Budapest Hotel puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 468,
@@ -1217,12 +1217,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de The Nice Guys. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo The Nice Guys.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para The Nice Guys, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar The Nice Guys a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 469,
@@ -1235,12 +1235,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Jojo Rabbit. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Jojo Rabbit.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Jojo Rabbit. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Jojo Rabbit."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Jojo Rabbit te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 470,
@@ -1253,12 +1253,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: The Holdovers. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: The Holdovers.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que The Holdovers sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si The Holdovers nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó The Holdovers, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 471,
@@ -1271,12 +1271,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: The Secret Life of Walter Mitty. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con The Secret Life of Walter Mitty.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser The Secret Life of Walter Mitty; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Secret Life of Walter Mitty puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 472,
@@ -1289,12 +1289,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Knives Out. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Knives Out. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Knives Out, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Knives Out, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 473,
@@ -1307,12 +1307,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de The Queen's Gambit. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo The Queen's Gambit para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: The Queen's Gambit. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que The Queen's Gambit nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá The Queen's Gambit te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 474,
@@ -1325,12 +1325,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Severance. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Severance. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Severance sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Severance sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Severance, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Severance termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 475,
@@ -1343,12 +1343,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Dark. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: Dark. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que Dark nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Dark puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 476,
@@ -1361,12 +1361,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Fleabag. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Fleabag. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Fleabag, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Fleabag y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 477,
@@ -1379,12 +1379,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con The Bear. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto The Bear.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: The Bear. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a The Bear."
     ],
-    "buenasNoches": "Buenas noches. Ojalá The Bear te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 478,
@@ -1397,12 +1397,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Anne with an E. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Anne with an E.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Anne with an E sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Anne with an E está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Anne with an E, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 479,
@@ -1415,12 +1415,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca The Good Place. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que The Good Place merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con The Good Place; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Good Place puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 480,
@@ -1433,12 +1433,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Black Mirror. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Black Mirror; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Black Mirror, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Black Mirror nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 481,
@@ -1451,12 +1451,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Chernobyl. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: Chernobyl. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Chernobyl. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama Chernobyl."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Chernobyl te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en Chernobyl, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 482,
@@ -1469,12 +1469,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Sherlock. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Sherlock. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Sherlock sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Sherlock."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Sherlock, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Sherlock te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 483,
@@ -1487,12 +1487,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de The Last of Us. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a The Last of Us. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá The Last of Us termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. The Last of Us puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. The Last of Us puede seguir esperándonos mañana."
   },
   {
     "dia": 484,
@@ -1505,12 +1505,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Arcane. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: Arcane es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Arcane, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que Arcane nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 485,
@@ -1523,12 +1523,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Blue Eye Samurai. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Blue Eye Samurai.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Blue Eye Samurai. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Blue Eye Samurai nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Blue Eye Samurai te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Blue Eye Samurai, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 486,
@@ -1541,12 +1541,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Violet Evergarden. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Violet Evergarden y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Violet Evergarden sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Violet Evergarden; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Violet Evergarden, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 487,
@@ -1559,12 +1559,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con A Silent Voice. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a A Silent Voice. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar A Silent Voice, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. A Silent Voice puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 488,
@@ -1577,12 +1577,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Wolf Children. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo Wolf Children.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Wolf Children, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar Wolf Children a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 489,
@@ -1595,12 +1595,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Frieren: Beyond Journey's End. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Frieren: Beyond Journey's End.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Frieren: Beyond Journey's End. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Frieren: Beyond Journey's End."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Frieren: Beyond Journey's End te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 490,
@@ -1613,12 +1613,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: The Garden of Words. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: The Garden of Words.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que The Garden of Words sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si The Garden of Words nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó The Garden of Words, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 491,
@@ -1631,12 +1631,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: My Octopus Teacher. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con My Octopus Teacher.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser My Octopus Teacher; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. My Octopus Teacher puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 492,
@@ -1649,12 +1649,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con 13th. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: 13th. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para 13th, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a 13th, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 493,
@@ -1667,12 +1667,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Free Solo. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo Free Solo para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Free Solo. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que Free Solo nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Free Solo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 494,
@@ -1685,12 +1685,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Jiro Dreams of Sushi. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Jiro Dreams of Sushi. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Jiro Dreams of Sushi sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Jiro Dreams of Sushi sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Jiro Dreams of Sushi, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Jiro Dreams of Sushi termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 495,
@@ -1703,12 +1703,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Abstract: The Art of Design. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: Abstract: The Art of Design. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que Abstract: The Art of Design nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Abstract: The Art of Design puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 496,
@@ -1721,12 +1721,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Nuestro pequeño club de lectura. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Nuestro pequeño club de lectura. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Nuestro pequeño club de lectura, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Nuestro pequeño club de lectura y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 497,
@@ -1739,12 +1739,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un personaje que nos cae mal. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Un personaje que nos cae mal.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un personaje que nos cae mal. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un personaje que nos cae mal."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un personaje que nos cae mal te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 498,
@@ -1757,12 +1757,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de El final alternativo. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es El final alternativo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El final alternativo sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso El final alternativo está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El final alternativo, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 499,
@@ -1775,12 +1775,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca El soundtrack de una escena. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que El soundtrack de una escena merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con El soundtrack de una escena; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El soundtrack de una escena puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 500,
@@ -1793,12 +1793,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Cine en blanco y negro. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Cine en blanco y negro; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Cine en blanco y negro, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Cine en blanco y negro nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 501,
@@ -1811,12 +1811,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La fotografía de una película. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: La fotografía de una película. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La fotografía de una película. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama La fotografía de una película."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La fotografía de una película te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en La fotografía de una película, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 502,
@@ -1829,12 +1829,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con El libro que regalaríamos. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: El libro que regalaríamos. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El libro que regalaríamos sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: El libro que regalaríamos."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El libro que regalaríamos, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá El libro que regalaríamos te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 503,
@@ -1847,12 +1847,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Una librería para perdernos. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Una librería para perdernos. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Una librería para perdernos termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Una librería para perdernos puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Una librería para perdernos puede seguir esperándonos mañana."
   },
   {
     "dia": 504,
@@ -1865,12 +1865,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Poesía de otra época. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: Poesía de otra época es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Poesía de otra época, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que Poesía de otra época nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 505,
@@ -1883,12 +1883,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Cómic y novela gráfica. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Cómic y novela gráfica.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Cómic y novela gráfica. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Cómic y novela gráfica nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Cómic y novela gráfica te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Cómic y novela gráfica, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 506,
@@ -1901,12 +1901,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Un cuento de terror. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Un cuento de terror y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Un cuento de terror sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Un cuento de terror; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Un cuento de terror, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 507,
@@ -1919,12 +1919,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La ciencia detrás del miedo. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a La ciencia detrás del miedo. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar La ciencia detrás del miedo, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La ciencia detrás del miedo puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 508,
@@ -1937,12 +1937,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La casa encantada imaginaria. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo La casa encantada imaginaria.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La casa encantada imaginaria, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar La casa encantada imaginaria a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 509,
@@ -1955,12 +1955,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un thriller sin spoilers. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Un thriller sin spoilers.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un thriller sin spoilers. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Un thriller sin spoilers."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un thriller sin spoilers te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 510,
@@ -1973,12 +1973,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El monstruo que no vemos. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: El monstruo que no vemos.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El monstruo que no vemos sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si El monstruo que no vemos nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El monstruo que no vemos, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 511,
@@ -1991,12 +1991,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Comedia para un mal día. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con Comedia para un mal día.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser Comedia para un mal día; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Comedia para un mal día puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 512,
@@ -2009,12 +2009,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un musical inesperado. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Un musical inesperado. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Un musical inesperado, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Un musical inesperado, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 513,
@@ -2027,12 +2027,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Cine de viajes. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo Cine de viajes para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Cine de viajes. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que Cine de viajes nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Cine de viajes te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 514,
@@ -2045,12 +2045,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Una historia basada en hechos reales. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Una historia basada en hechos reales. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Una historia basada en hechos reales sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Una historia basada en hechos reales sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Una historia basada en hechos reales, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Una historia basada en hechos reales termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 515,
@@ -2063,12 +2063,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El arte de la animación. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: El arte de la animación. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que El arte de la animación nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El arte de la animación puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 516,
@@ -2081,12 +2081,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Un videojuego narrativo. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Un videojuego narrativo. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Un videojuego narrativo, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Un videojuego narrativo y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 517,
@@ -2099,12 +2099,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un juego cooperativo. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Un juego cooperativo.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un juego cooperativo. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un juego cooperativo."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un juego cooperativo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 518,
@@ -2117,12 +2117,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Ajedrez para principiantes. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Ajedrez para principiantes.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Ajedrez para principiantes sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Ajedrez para principiantes está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Ajedrez para principiantes, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 519,
@@ -2135,12 +2135,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Rompecabezas de mil piezas. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que Rompecabezas de mil piezas merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con Rompecabezas de mil piezas; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Rompecabezas de mil piezas puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 520,
@@ -2153,12 +2153,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La exposición virtual. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a La exposición virtual; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La exposición virtual, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que La exposición virtual nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 521,
@@ -2171,12 +2171,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Un museo de ciencia. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: Un museo de ciencia. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un museo de ciencia. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama Un museo de ciencia."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un museo de ciencia te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en Un museo de ciencia, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 522,
@@ -2189,12 +2189,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Arquitectura que cuenta historias. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Arquitectura que cuenta historias. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Arquitectura que cuenta historias sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Arquitectura que cuenta historias."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Arquitectura que cuenta historias, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Arquitectura que cuenta historias te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 523,
@@ -2207,12 +2207,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Fotografía callejera. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Fotografía callejera. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Fotografía callejera termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Fotografía callejera puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Fotografía callejera puede seguir esperándonos mañana."
   },
   {
     "dia": 524,
@@ -2225,12 +2225,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Dibujo a cuatro manos. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: Dibujo a cuatro manos es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Dibujo a cuatro manos, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que Dibujo a cuatro manos nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 525,
@@ -2243,12 +2243,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Acuarela sin boceto. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Acuarela sin boceto.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Acuarela sin boceto. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Acuarela sin boceto nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Acuarela sin boceto te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Acuarela sin boceto, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 526,
@@ -2261,12 +2261,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Collage de una emoción. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Collage de una emoción y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Collage de una emoción sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Collage de una emoción; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Collage de una emoción, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 527,
@@ -2279,12 +2279,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Cerámica imaginaria. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a Cerámica imaginaria. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar Cerámica imaginaria, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Cerámica imaginaria puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 528,
@@ -2297,12 +2297,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Origami modular. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo Origami modular.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Origami modular, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar Origami modular a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 529,
@@ -2315,12 +2315,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un jardín en miniatura. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Un jardín en miniatura.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un jardín en miniatura. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Un jardín en miniatura."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un jardín en miniatura te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 530,
@@ -2333,12 +2333,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Herbario de hojas caídas. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: Herbario de hojas caídas.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Herbario de hojas caídas sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si Herbario de hojas caídas nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Herbario de hojas caídas, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 531,
@@ -2351,12 +2351,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: El cielo de invierno. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con El cielo de invierno.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser El cielo de invierno; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El cielo de invierno puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 532,
@@ -2369,12 +2369,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Una noche de planetas. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Una noche de planetas. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Una noche de planetas, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Una noche de planetas, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 533,
@@ -2387,12 +2387,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La vida de las abejas. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo La vida de las abejas para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La vida de las abejas. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que La vida de las abejas nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La vida de las abejas te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 534,
@@ -2405,12 +2405,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un océano por descubrir. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Un océano por descubrir. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Un océano por descubrir sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Un océano por descubrir sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Un océano por descubrir, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Un océano por descubrir termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 535,
@@ -2423,12 +2423,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El bosque después de la lluvia. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: El bosque después de la lluvia. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que El bosque después de la lluvia nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El bosque después de la lluvia puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 536,
@@ -2441,12 +2441,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Cocina de otro país. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Cocina de otro país. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Cocina de otro país, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Cocina de otro país y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 537,
@@ -2459,12 +2459,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Pan hecho en casa. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Pan hecho en casa.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Pan hecho en casa. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Pan hecho en casa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Pan hecho en casa te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 538,
@@ -2477,12 +2477,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Pasta de domingo. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Pasta de domingo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Pasta de domingo sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Pasta de domingo está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Pasta de domingo, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 539,
@@ -2495,12 +2495,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Desayuno de otro continente. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que Desayuno de otro continente merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con Desayuno de otro continente; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Desayuno de otro continente puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 540,
@@ -2513,12 +2513,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Cata de chocolate. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Cata de chocolate; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Cata de chocolate, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Cata de chocolate nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 541,
@@ -2531,12 +2531,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Té para cada estado de ánimo. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: Té para cada estado de ánimo. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Té para cada estado de ánimo. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama Té para cada estado de ánimo."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Té para cada estado de ánimo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en Té para cada estado de ánimo, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 542,
@@ -2549,12 +2549,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un menú de película. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Un menú de película. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Un menú de película sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Un menú de película."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Un menú de película, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Un menú de película te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 543,
@@ -2567,12 +2567,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La receta heredada. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a La receta heredada. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá La receta heredada termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La receta heredada puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. La receta heredada puede seguir esperándonos mañana."
   },
   {
     "dia": 544,
@@ -2585,12 +2585,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un mercado de colores. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: Un mercado de colores es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Un mercado de colores, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que Un mercado de colores nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 545,
@@ -2603,12 +2603,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Un picnic bajo techo. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es Un picnic bajo techo.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un picnic bajo techo. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy Un picnic bajo techo nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un picnic bajo techo te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos Un picnic bajo techo, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 546,
@@ -2621,12 +2621,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La ciudad en una postal. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de La ciudad en una postal y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que La ciudad en una postal sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con La ciudad en una postal; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó La ciudad en una postal, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 547,
@@ -2639,12 +2639,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un barrio desconocido. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a Un barrio desconocido. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar Un barrio desconocido, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un barrio desconocido puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 548,
@@ -2657,12 +2657,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Un viaje en tren imaginario. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo Un viaje en tren imaginario.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Un viaje en tren imaginario, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar Un viaje en tren imaginario a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 549,
@@ -2675,12 +2675,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Una isla en el mapa. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Una isla en el mapa.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Una isla en el mapa. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Una isla en el mapa."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Una isla en el mapa te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 550,
@@ -2693,12 +2693,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Una ciudad de noche. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: Una ciudad de noche.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Una ciudad de noche sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si Una ciudad de noche nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Una ciudad de noche, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 551,
@@ -2711,12 +2711,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Un idioma nuevo. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con Un idioma nuevo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser Un idioma nuevo; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un idioma nuevo puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 552,
@@ -2729,12 +2729,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Palabras intraducibles. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Palabras intraducibles. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Palabras intraducibles, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Palabras intraducibles, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 553,
@@ -2747,12 +2747,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La historia de un invento. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo La historia de un invento para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La historia de un invento. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que La historia de un invento nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La historia de un invento te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 554,
@@ -2765,12 +2765,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Mujeres que cambiaron la ciencia. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: Mujeres que cambiaron la ciencia. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Mujeres que cambiaron la ciencia sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá Mujeres que cambiaron la ciencia sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Mujeres que cambiaron la ciencia, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si Mujeres que cambiaron la ciencia termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 555,
@@ -2783,12 +2783,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Un experimento seguro. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: Un experimento seguro. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que Un experimento seguro nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un experimento seguro puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 556,
@@ -2801,12 +2801,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La memoria y los recuerdos. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con La memoria y los recuerdos. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La memoria y los recuerdos, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por La memoria y los recuerdos y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 557,
@@ -2819,12 +2819,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La música de una década. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto La música de una década.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La música de una década. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a La música de una década."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La música de una década te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 558,
@@ -2837,12 +2837,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Jazz para escuchar con calma. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Jazz para escuchar con calma.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Jazz para escuchar con calma sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Jazz para escuchar con calma está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Jazz para escuchar con calma, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 559,
@@ -2855,12 +2855,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un concierto desde casa. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que Un concierto desde casa merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con Un concierto desde casa; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un concierto desde casa puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 560,
@@ -2873,12 +2873,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Percusión con objetos cotidianos. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a Percusión con objetos cotidianos; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Percusión con objetos cotidianos, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que Percusión con objetos cotidianos nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 561,
@@ -2891,12 +2891,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Una canción en otro idioma. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: Una canción en otro idioma. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Una canción en otro idioma. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama Una canción en otro idioma."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Una canción en otro idioma te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en Una canción en otro idioma, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 562,
@@ -2909,12 +2909,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La voz de un personaje. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: La voz de un personaje. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que La voz de un personaje sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: La voz de un personaje."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó La voz de un personaje, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá La voz de un personaje te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 563,
@@ -2927,12 +2927,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Un poema visual. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a Un poema visual. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá Un poema visual termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un poema visual puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. Un poema visual puede seguir esperándonos mañana."
   },
   {
     "dia": 564,
@@ -2945,12 +2945,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca El museo de objetos cotidianos. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: El museo de objetos cotidianos es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para El museo de objetos cotidianos, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que El museo de objetos cotidianos nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 565,
@@ -2963,12 +2963,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La carta que no enviamos. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es La carta que no enviamos.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La carta que no enviamos. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy La carta que no enviamos nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La carta que no enviamos te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos La carta que no enviamos, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 566,
@@ -2981,12 +2981,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Una conversación sin consejos. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Una conversación sin consejos y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Una conversación sin consejos sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Una conversación sin consejos; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Una conversación sin consejos, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 567,
@@ -2999,12 +2999,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con El mapa de nuestras fortalezas. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a El mapa de nuestras fortalezas. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar El mapa de nuestras fortalezas, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El mapa de nuestras fortalezas puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 568,
@@ -3017,12 +3017,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La pregunta que cambia. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo La pregunta que cambia.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La pregunta que cambia, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar La pregunta que cambia a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 569,
@@ -3035,12 +3035,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un límite que cuida. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Un límite que cuida.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un límite que cuida. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Un límite que cuida."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un límite que cuida te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 570,
@@ -3053,12 +3053,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El descanso sin culpa. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: El descanso sin culpa.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El descanso sin culpa sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si El descanso sin culpa nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El descanso sin culpa, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 571,
@@ -3071,12 +3071,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Una rutina que sí funciona. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con Una rutina que sí funciona.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser Una rutina que sí funciona; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Una rutina que sí funciona puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 572,
@@ -3089,12 +3089,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con La lista de cosas pendientes. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: La lista de cosas pendientes. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La lista de cosas pendientes, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a La lista de cosas pendientes, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 573,
@@ -3107,12 +3107,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Una cita con presupuesto cero. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo Una cita con presupuesto cero para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Una cita con presupuesto cero. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que Una cita con presupuesto cero nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Una cita con presupuesto cero te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 574,
@@ -3125,12 +3125,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca La cápsula del tiempo. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: La cápsula del tiempo. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que La cápsula del tiempo sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá La cápsula del tiempo sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó La cápsula del tiempo, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si La cápsula del tiempo termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 575,
@@ -3143,12 +3143,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: Un álbum de sonidos. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: Un álbum de sonidos. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que Un álbum de sonidos nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Un álbum de sonidos puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 576,
@@ -3161,12 +3161,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La foto desde otra perspectiva. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con La foto desde otra perspectiva. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La foto desde otra perspectiva, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por La foto desde otra perspectiva y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 577,
@@ -3179,12 +3179,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un autorretrato sin rostro. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto Un autorretrato sin rostro.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un autorretrato sin rostro. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a Un autorretrato sin rostro."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un autorretrato sin rostro te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 578,
@@ -3197,12 +3197,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Un día de museo personal. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es Un día de museo personal.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Un día de museo personal sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso Un día de museo personal está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Un día de museo personal, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 579,
@@ -3215,12 +3215,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Una lista para días grises. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que Una lista para días grises merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con Una lista para días grises; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. Una lista para días grises puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 580,
@@ -3233,12 +3233,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La comedia del error. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a La comedia del error; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La comedia del error, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que La comedia del error nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   },
   {
     "dia": 581,
@@ -3251,12 +3251,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: La teoría más absurda. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy te propongo abrir una ventana distinta: La teoría más absurda. No hay prisa por terminar ni obligación de que nos guste lo mismo; basta con darle una oportunidad.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: La teoría más absurda. No necesitamos coincidir en todo para disfrutar el camino."
+      "Una historia puede abrir una ventana donde antes solo había pared.",
+      "A veces basta mirar desde otro lugar para descubrir algo que ya estaba ahí. Hoy esa ventana se llama La teoría más absurda."
     ],
-    "buenasNoches": "Buenas noches. Ojalá La teoría más absurda te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. Si hoy encontraste algo especial en La teoría más absurda, guárdalo; si no hubo tiempo, no pasa nada. Las buenas historias saben esperar."
   },
   {
     "dia": 582,
@@ -3269,12 +3269,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Un debate sin ganador. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Entre tantas cosas que pasan, quería dejarte una recomendación que merece un espacio: Un debate sin ganador. Ojalá te regale un rato solo para disfrutar.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Un debate sin ganador sea hoy una excusa para mirar un poco más lejos."
+      "No tenemos que compartir todos los gustos para compartir el entusiasmo de descubrir.",
+      "Me gusta conocer lo que te emociona y mostrarte también aquello que me despierta curiosidad: Un debate sin ganador."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Un debate sin ganador, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Que descanses. Ojalá Un debate sin ganador te haya dejado una imagen, una idea o una sonrisa para llevarte a la noche."
   },
   {
     "dia": 583,
@@ -3287,12 +3287,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de El ranking imposible. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hoy cambiamos un poco de paisaje y nos acercamos a El ranking imposible. Me gusta pensar que todavía hay muchísimas cosas que podemos descubrir.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Hay recuerdos que nacen de grandes viajes y otros de una tarde cualquiera.",
+      "Ojalá El ranking imposible termine siendo una de esas pequeñas experiencias que recordemos con una sonrisa."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El ranking imposible puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Antes de dormir, recuerda que no todo lo valioso tiene que quedar terminado hoy. El ranking imposible puede seguir esperándonos mañana."
   },
   {
     "dia": 584,
@@ -3305,12 +3305,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca La película que nos representa. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Guarda un momento para la curiosidad: La película que nos representa es la propuesta de hoy. Si te llama la atención, luego me cuentas qué fue lo primero que te atrapó.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La película que nos representa, con libertad para disfrutarlo a nuestra manera."
+      "La curiosidad no exige respuestas inmediatas; solo pide que no cerremos la puerta.",
+      "Dejemos que La película que nos representa nos sorprenda, incluso si al final pensamos distinto."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Me gusta que tengamos nuevas cosas por descubrir y conversaciones que todavía no hemos tenido. Descansa bonito."
   },
   {
     "dia": 585,
@@ -3323,12 +3323,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El episodio perfecto. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. No todos los regalos vienen envueltos; a veces son una historia, una idea o un plan. Hoy el pequeño regalo es El episodio perfecto.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: El episodio perfecto. No necesitamos coincidir en todo para disfrutar el camino."
+      "Un libro, una escena o una idea pueden acompañarnos mucho después de haberlos encontrado.",
+      "Quizá hoy El episodio perfecto nos deje una pregunta que merezca quedarse un rato más."
     ],
-    "buenasNoches": "Buenas noches. Ojalá El episodio perfecto te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que el descanso te encuentre sin pendientes. Si hoy compartimos El episodio perfecto, ya tenemos otra pequeña historia para recordar."
   },
   {
     "dia": 586,
@@ -3341,12 +3341,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Una miniserie para un fin de semana. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy no hace falta tener todo organizado. Podemos empezar por algo sencillo: conocer un poco más de Una miniserie para un fin de semana y ver a dónde nos lleva.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que Una miniserie para un fin de semana sea hoy una excusa para mirar un poco más lejos."
+      "Lo bonito de recomendar algo es imaginar qué encontrará la otra persona en ello.",
+      "No quiero decidir por ti qué sentirás con Una miniserie para un fin de semana; quiero descubrirlo cuando me lo cuentes."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó Una miniserie para un fin de semana, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Deja que el día se cierre despacio; mañana habrá tiempo para otra recomendación y otra sorpresa."
   },
   {
     "dia": 587,
@@ -3359,12 +3359,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con El misterio de una fotografía antigua. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Te dejo una invitación sin horario ni presión: acercarnos a El misterio de una fotografía antigua. Si hoy no se puede, quedará esperando un día más tranquilo.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "A veces cambiar de género también cambia la forma en que miramos el mundo.",
+      "Hoy nos damos permiso de probar El misterio de una fotografía antigua, sin expectativas demasiado altas ni juicios anticipados."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El misterio de una fotografía antigua puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Si algo de hoy te hizo bien, aunque fuera pequeño, ya merece un lugar en la memoria. Que descanses."
   },
   {
     "dia": 588,
@@ -3377,12 +3377,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de La historia de un lugar. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Hay cosas que uno descubre por casualidad y termina recomendando con cariño. Hoy quiero compartir contigo La historia de un lugar.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para La historia de un lugar, con libertad para disfrutarlo a nuestra manera."
+      "No todo tiene que convertirse en un plan perfecto para tener valor.",
+      "Podemos disfrutar La historia de un lugar a nuestra manera, con pausas, comentarios y libertad para cambiar de opinión."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. No hay que coincidir en cada opinión para disfrutar el intercambio. Gracias por darle espacio a la curiosidad."
   },
   {
     "dia": 589,
@@ -3395,12 +3395,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca Un árbol con nombre. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Que el día tenga al menos una pausa que se sienta tuya. Si te apetece, esa pausa puede ser para Un árbol con nombre.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un árbol con nombre. No necesitamos coincidir en todo para disfrutar el camino."
+      "Las mejores conversaciones no siempre empiezan con una gran pregunta.",
+      "A veces empiezan con un simple «mira esto» y una recomendación como Un árbol con nombre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un árbol con nombre te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Que tengas una noche tranquila. Las páginas, películas y planes pueden esperar; tu descanso no necesita permiso."
   },
   {
     "dia": 590,
@@ -3413,12 +3413,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La ciencia de los sueños. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Hoy toca salir de lo conocido, aunque sea desde el sofá o desde una página: La ciencia de los sueños.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que La ciencia de los sueños sea hoy una excusa para mirar un poco más lejos."
+      "Hay mundos imaginarios que terminan explicando algo muy real.",
+      "Si La ciencia de los sueños nos deja pensando, guardemos esa idea para conversar sin prisa."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó La ciencia de los sueños, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Buenas noches. Ojalá mañana despiertes con ganas de seguir descubriendo cosas, pero sin sentir que tienes que hacerlo todo."
   },
   {
     "dia": 591,
@@ -3431,12 +3431,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: El color que domina el día. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Me gusta imaginar nuestras conversaciones después de descubrir algo nuevo. La próxima puede empezar con El color que domina el día.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "Aprender algo nuevo también es una forma de viajar sin moverse del sitio.",
+      "Hoy el destino puede ser El color que domina el día; lo importante es la atención con la que llegamos."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El color que domina el día puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Guarda lo que te haya gustado y deja ir lo que no conectó contigo. También así se descubre el propio gusto."
   },
   {
     "dia": 592,
@@ -3449,12 +3449,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con Una prenda con historia. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. No te traigo una lista de pendientes, sino una posibilidad: Una prenda con historia. Elige el momento en que te apetezca y disfrútala a tu ritmo.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Una prenda con historia, con libertad para disfrutarlo a nuestra manera."
+      "Cada persona encuentra un detalle distinto en la misma historia.",
+      "Me gustaría conocer el tuyo cuando te acerques a Una prenda con historia, incluso si no coincide con el mío."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que esta noche sea una pausa amable. Lo que hoy quedó pendiente puede convertirse en el plan de otro día."
   },
   {
     "dia": 593,
@@ -3467,12 +3467,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f5d7e4",
       "oscuro": "#24101b"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de Un objeto reparado. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. A veces una buena historia acompaña mejor que cualquier consejo. Hoy te dejo Un objeto reparado para que la descubras cuando quieras.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: Un objeto reparado. No necesitamos coincidir en todo para disfrutar el camino."
+      "No hay una única manera correcta de disfrutar el arte o el entretenimiento.",
+      "Que Un objeto reparado nos encuentre con la mente abierta y el gusto libre."
     ],
-    "buenasNoches": "Buenas noches. Ojalá Un objeto reparado te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Buenas noches. A veces el mejor final es una conversación que nos deja pensando un poquito más."
   },
   {
     "dia": 594,
@@ -3485,12 +3485,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#c9e2ea",
       "oscuro": "#0a1a20"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca La biblioteca de recomendaciones. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. Hoy la curiosidad tiene una dirección nueva: La biblioteca de recomendaciones. Ojalá encuentres en ella un detalle que quieras compartir conmigo.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que La biblioteca de recomendaciones sea hoy una excusa para mirar un poco más lejos."
+      "A veces una pausa pequeña cambia el tono de toda una jornada.",
+      "Ojalá La biblioteca de recomendaciones sea hoy esa pausa que llega sin exigir nada a cambio."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó La biblioteca de recomendaciones, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Descansa. No importa si La biblioteca de recomendaciones termina siendo favorito o no; lo bonito también está en habernos dado la oportunidad."
   },
   {
     "dia": 595,
@@ -3503,12 +3503,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e7dff0",
       "oscuro": "#1b1425"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: La crítica de cinco estrellas. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Si el día viene demasiado lleno, deja esta idea guardada para después: La crítica de cinco estrellas. Las cosas bonitas no tienen que hacerse deprisa.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "La imaginación también necesita espacio para jugar.",
+      "Dejemos que La crítica de cinco estrellas nos lleve un rato fuera de la rutina y nos devuelva con alguna idea nueva."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. La crítica de cinco estrellas puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Que mañana llegue con espacio para algo que te entusiasme. Por ahora, deja que la noche haga su trabajo."
   },
   {
     "dia": 596,
@@ -3521,12 +3521,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#dcebdc",
       "oscuro": "#122217"
     },
-    "buenosDias": "Buenos días. Hoy te guardé una pequeña puerta hacia algo distinto: Una historia que nos sorprendió. No hay que hacerlo todo de una vez; basta con dejar que la curiosidad nos lleve un rato.",
+    "buenosDias": "Buenos días. Hoy podemos aprender, reír, emocionarnos o simplemente probar algo distinto con Una historia que nos sorprendió. Esa es toda la invitación.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para Una historia que nos sorprendió, con libertad para disfrutarlo a nuestra manera."
+      "Lo que compartimos no tiene que ser idéntico para convertirse en algo nuestro.",
+      "Podemos empezar por Una historia que nos sorprendió y construir cada uno una experiencia distinta."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Buenas noches. Gracias por seguir abriendo estas pequeñas puertas conmigo, una a la vez."
   },
   {
     "dia": 597,
@@ -3539,12 +3539,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#eadcc7",
       "oscuro": "#21170d"
     },
-    "buenosDias": "Buenos días. Para hoy se me ocurrió salir un poquito de la rutina con El personaje secundario. Me gusta que todavía tengamos historias, ideas y lugares nuevos por descubrir.",
+    "buenosDias": "Buenos días. Hay recomendaciones que se disfrutan más cuando luego se comentan. Por eso hoy te comparto El personaje secundario.",
     "poema": [
-      "Hay mundos que se descubren mirando con atención, y otros que aparecen cuando nos damos permiso de probar algo nuevo.",
-      "Hoy la curiosidad tiene nombre: El personaje secundario. No necesitamos coincidir en todo para disfrutar el camino."
+      "Hay descubrimientos que se vuelven favoritos y otros que simplemente nos enseñan algo.",
+      "Cualquiera de las dos cosas será suficiente si hoy nos acercamos a El personaje secundario."
     ],
-    "buenasNoches": "Buenas noches. Ojalá El personaje secundario te haya dejado una idea, una sonrisa o simplemente un rato agradable. Descansa; mañana habrá otra pequeña cosa por descubrir."
+    "buenasNoches": "Hoy sumamos una idea a nuestra colección. Que el resto de la noche sea ligero y tranquilo."
   },
   {
     "dia": 598,
@@ -3557,12 +3557,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#e2daf0",
       "oscuro": "#171128"
     },
-    "buenosDias": "Buenos días. Ojalá hoy encuentres un momento tranquilo para disfrutar de El libro que se convirtió en película. No es una tarea ni una obligación: es una invitación a descubrir algo por gusto.",
+    "buenosDias": "Buenos días. Que hoy encuentres algo que te saque por un momento del piloto automático. Mi propuesta es El libro que se convirtió en película.",
     "poema": [
-      "Una historia puede acompañarnos incluso después de terminarse; una idea puede quedarse haciendo preguntas mucho tiempo.",
-      "Que El libro que se convirtió en película sea hoy una excusa para mirar un poco más lejos."
+      "Una buena recomendación no obliga: invita, despierta curiosidad y deja elegir.",
+      "Por eso El libro que se convirtió en película está aquí como posibilidad, no como tarea."
     ],
-    "buenasNoches": "Que esta noche puedas soltar el ritmo del día. Si hoy te acompañó El libro que se convirtió en película, me alegra; y si no hubo tiempo, la curiosidad puede esperar. Buenas noches."
+    "buenasNoches": "Si el día fue largo, no tienes que sacarle más provecho. Mereces descansar tal como estás."
   },
   {
     "dia": 599,
@@ -3575,12 +3575,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#f3d8ce",
       "oscuro": "#28140f"
     },
-    "buenosDias": "Buenos días. Hoy cambiamos de escenario: toca El terror de lo cotidiano. A veces una recomendación, una pregunta o un plan pequeño basta para darle otro color al día.",
+    "buenosDias": "Buenos días. No sé si será una nueva favorita, pero sí creo que El terror de lo cotidiano merece que le demos una oportunidad.",
     "poema": [
-      "No todos los días necesitan un acontecimiento enorme. A veces basta una conversación, una página o una escena que nos encuentre en el momento justo.",
-      "Quiero que sigamos acumulando descubrimientos, no por obligación, sino porque todavía nos sorprende el mundo."
+      "El mundo es demasiado amplio para quedarnos siempre con las mismas historias.",
+      "Hoy añadimos un camino nuevo con El terror de lo cotidiano; mañana veremos qué otra puerta aparece."
     ],
-    "buenasNoches": "Antes de dormir, quédate con algo que te haya gustado de hoy, por pequeño que sea. El terror de lo cotidiano puede quedarse en nuestra lista para otro momento. Descansa bonito."
+    "buenasNoches": "Buenas noches. Las historias continúan, pero por hoy podemos cerrar el libro y dormir en paz."
   },
   {
     "dia": 600,
@@ -3593,12 +3593,12 @@ const DIAS_EXTRA_401_600 = [
       "suave": "#d3eadf",
       "oscuro": "#0f241c"
     },
-    "buenosDias": "Buenos días. Te dejo una idea para guardar entre las cosas bonitas de hoy: El romance sin clichés. Si te llama la atención, podemos compartirla y construir nuestro propio recuerdo.",
+    "buenosDias": "Buenos días. Otro día, otra puerta. Esta vez nos lleva a El romance sin clichés; me encantará saber qué encuentras al otro lado.",
     "poema": [
-      "Lo nuevo no siempre llega haciendo ruido. A veces aparece en una recomendación pequeña y se queda porque nos hizo sentir algo.",
-      "Hoy abrimos un espacio para El romance sin clichés, con libertad para disfrutarlo a nuestra manera."
+      "Cuando algo nos conmueve, nos divierte o nos sorprende, vale la pena detenerse un momento.",
+      "Que El romance sin clichés nos regale una razón sencilla para hacerlo."
     ],
-    "buenasNoches": "Buenas noches. No hace falta terminar todas las historias hoy. Algunas se disfrutan despacio, y otras apenas empiezan cuando cerramos los ojos."
+    "buenasNoches": "Que descanses con el corazón liviano. Mañana nos espera otro día para descubrir algo sin apuros."
   }
 ];
 if (typeof CALENDARIO === "undefined" || !Array.isArray(CALENDARIO)) throw new Error("No existe CALENDARIO; no se puede anexar la expansión 401–600.");
