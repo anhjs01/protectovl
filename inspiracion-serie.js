@@ -49,6 +49,7 @@
         <li><span>Capítulo 15</span><b>30:00</b></li>
         <li><span>Capítulo 15</span><b>57:14</b></li>
         <li><span>Capítulo 15</span><b>1:05:13</b></li>
+        <li><span>Capítulo 16</span><b>22:50</b></li>
       </ul>
       <p class="inspo-foot">Eso es todo. Espero que lo disfrutes tanto como yo disfruté encontrar esta nueva inspiración para nuestro calendario. ♡</p>
       <div class="inspo-actions">
