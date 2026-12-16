@@ -45,7 +45,7 @@
       <div class="inspo-feature"><strong>La primera parte que quiero que mires</strong><span>Capítulo 15 · 1:01:19</span></div>
       <h3 class="inspo-list-title">Los otros momentos que quiero compartir contigo</h3>
       <ul class="inspo-moments">
-        <li><span>Capítulo 13</span><b>1:12:56</b></li>
+        <li><span>Capítulo 15</span><b>1:12:56</b></li>
         <li><span>Capítulo 15</span><b>30:00</b></li>
         <li><span>Capítulo 15</span><b>57:14</b></li>
         <li><span>Capítulo 15</span><b>1:05:13</b></li>
